@@ -1,0 +1,4 @@
+build/
+dist/
+preview/*.ppm
+preview/quiz_host
