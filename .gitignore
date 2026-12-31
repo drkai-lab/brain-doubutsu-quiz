@@ -2,3 +2,10 @@ build/
 dist/
 preview/*.ppm
 preview/quiz_host
+photos/candidates.json
+photos/candidates2.json
+photos/thumbs/
+photos/thumbs2/
+photos/sheet*.png
+photos/selected_sheet.png
+photos/selected/*_raw.jpg

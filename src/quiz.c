@@ -26,6 +26,7 @@ static const char *animal_names[NANIMALS] = {
     "いぬ", "ねこ", "ぞう", "らいおん", "ぱんだ", "うさぎ",
     "ぶた", "かえる", "くま", "ぺんぎん", "きりん", "さる"
 };
+#include "photos.h" /* PD/CC0 animal photos, 192x192 RGB565 */
 
 /* ---------------- game state ---------------- */
 enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2 };
@@ -36,6 +37,8 @@ typedef struct {
     int target[NQUESTIONS];
     int other[NQUESTIONS];
     int correct_side[NQUESTIONS]; /* 0 = left, 1 = right */
+    int photo_target[NQUESTIONS]; /* photo index, == photo_count: illustration */
+    int photo_other[NQUESTIONS];
     int qindex;
     int phase;
     int last_correct;
@@ -70,6 +73,8 @@ static void new_game(Game *g, uint32_t seed)
         if (side == run_side && run_len >= 3) side ^= 1; /* avoid long runs */
         if (side == run_side) run_len++; else { run_side = side; run_len = 1; }
         g->correct_side[i] = side;
+        g->photo_target[i] = rnd_below(g, photo_count[g->target[i]] + 1);
+        g->photo_other[i] = rnd_below(g, photo_count[o] + 1);
     }
     g->qindex = 0;
     g->phase = PHASE_QUESTION;
@@ -517,6 +522,49 @@ static void draw_animal(int id, int cx, int cy, int s)
     }
 }
 
+/* ---------------- photos ---------------- */
+static uint32_t photo_sample(const uint16_t *img, int fx, int fy) /* fx,fy: 8.8 fixed */
+{
+    int x0 = fx >> 8, y0 = fy >> 8, tx = fx & 255, ty = fy & 255;
+    int x1 = x0 + 1 < PHOTO_SIZE ? x0 + 1 : x0;
+    int y1 = y0 + 1 < PHOTO_SIZE ? y0 + 1 : y0;
+    uint32_t p00 = img[y0 * PHOTO_SIZE + x0], p10 = img[y0 * PHOTO_SIZE + x1];
+    uint32_t p01 = img[y1 * PHOTO_SIZE + x0], p11 = img[y1 * PHOTO_SIZE + x1];
+    int r = (int)(((p00 >> 11) & 31) * (256 - tx) * (256 - ty) + ((p10 >> 11) & 31) * tx * (256 - ty)
+                + ((p01 >> 11) & 31) * (256 - tx) * ty + ((p11 >> 11) & 31) * tx * ty) >> 16;
+    int gg = (int)(((p00 >> 5) & 63) * (256 - tx) * (256 - ty) + ((p10 >> 5) & 63) * tx * (256 - ty)
+                + ((p01 >> 5) & 63) * (256 - tx) * ty + ((p11 >> 5) & 63) * tx * ty) >> 16;
+    int b = (int)((p00 & 31) * (256 - tx) * (256 - ty) + (p10 & 31) * tx * (256 - ty)
+                + (p01 & 31) * (256 - tx) * ty + (p11 & 31) * tx * ty) >> 16;
+    return RGB(r * 255 / 31, gg * 255 / 63, b * 255 / 31);
+}
+static void draw_photo(int animal, int idx, int cx, int cy, int size)
+{
+    const uint16_t *img = photo_data + (photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE;
+    int half = size / 2, rad = size / 8, dx, dy;
+    round_rect_d(cx - half - 8, cy - half - 8, cx + half + 8, cy + half + 8, rad + 8, C_WHITE);
+    for (dy = -half; dy < half; dy++)
+        for (dx = -half; dx < half; dx++) {
+            int ax = dx < 0 ? -dx : dx, ay = dy < 0 ? -dy : dy;
+            int fx, fy;
+            if (ax > half - rad && ay > half - rad) {
+                int ex = ax - (half - rad), ey = ay - (half - rad);
+                if (ex * ex + ey * ey > rad * rad) continue;
+            }
+            fx = (dx + half) * (PHOTO_SIZE - 1) * 256 / (size - 1);
+            fy = (dy + half) * (PHOTO_SIZE - 1) * 256 / (size - 1);
+            px(SX(cx + dx), SY(cy + dy), photo_sample(img, fx, fy));
+        }
+}
+/* big=1: main choice (photo 330px / illustration), big=0: question pill */
+static void draw_choice(int animal, int photo_idx, int cx, int cy, int big)
+{
+    if (photo_idx < photo_count[animal])
+        draw_photo(animal, photo_idx, cx, cy, big ? 330 : 80);
+    else
+        draw_animal(animal, cx, cy, big ? 178 : 40);
+}
+
 /* ---------------- screens ---------------- */
 static void draw_exit_button(void)
 {
@@ -550,10 +598,11 @@ static void render(Game *g, uint32_t *buf, int w, int h)
     fill_rect_d(0, 0, DW / 2, DH, RGB(210, 235, 255));
     fill_rect_d(DW / 2, 0, DW, DH, RGB(255, 238, 190));
     {
-        int left = g->correct_side[g->qindex] == 0 ? g->target[g->qindex] : g->other[g->qindex];
-        int right = g->correct_side[g->qindex] == 1 ? g->target[g->qindex] : g->other[g->qindex];
-        draw_animal(left, 213, 288, 178);
-        draw_animal(right, 640, 288, 178);
+        int cs = g->correct_side[g->qindex];
+        draw_choice(cs == 0 ? g->target[g->qindex] : g->other[g->qindex],
+                    cs == 0 ? g->photo_target[g->qindex] : g->photo_other[g->qindex], 213, 284, 1);
+        draw_choice(cs == 1 ? g->target[g->qindex] : g->other[g->qindex],
+                    cs == 1 ? g->photo_target[g->qindex] : g->photo_other[g->qindex], 640, 284, 1);
     }
 
     /* question pill overlay at the top center */
@@ -567,7 +616,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         pill_w = lw + 130;
         pill_x = (DW - pill_w) / 2;
         round_rect_d(pill_x, 8, pill_x + pill_w, 100, 44, RGB(255, 255, 255));
-        draw_animal(t, pill_x + 52, 54, 40);
+        draw_choice(t, g->photo_target[g->qindex], pill_x + 52, 54, 0);
         draw_text(label, pill_x + 108, 24, 58, RGB(70, 50, 40));
     }
 
@@ -652,9 +701,9 @@ int main(void)
         fb = host_fb; fb_w = DW; fb_h = DH;
         fill_rect_d(0, 0, DW, DH, RGB(255, 248, 230));
         for (a = 0; a < NANIMALS; a++) {
-            int cx = 107 + (a % 4) * 213, cy = 80 + (a / 4) * 160;
-            draw_animal(a, cx, cy, 72);
-            draw_text_centered(animal_names[a], cx, cy + 74, 26, RGB(70, 50, 40));
+            int cx = 107 + (a % 4) * 213, cy = 72 + (a / 4) * 160;
+            draw_photo(a, 0, cx, cy, 124);
+            draw_text_centered(animal_names[a], cx, cy + 68, 26, RGB(70, 50, 40));
         }
         save_ppm("preview/animals.ppm");
     }
