@@ -29,7 +29,7 @@ static const char *animal_names[NANIMALS] = {
 #include "photos.h" /* PD/CC0 animal photos, 192x192 RGB565 */
 
 /* ---------------- game state ---------------- */
-enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2 };
+enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3 };
 enum { SOUND_NONE = 0, SOUND_PINPON = 1, SOUND_BUBU = 2 };
 
 typedef struct {
@@ -102,11 +102,17 @@ static int game_tap(Game *g, int x, int y)
     return SOUND_NONE;
 }
 
+/* after answering: 1.5s maru/batsu, then the next question stays
+ * grayed out and unanswerable until 5s from the answer */
 static void game_feedback_done(Game *g)
 {
     if (g->phase != PHASE_FEEDBACK) return;
     g->qindex++;
-    g->phase = (g->qindex >= NQUESTIONS) ? PHASE_END : PHASE_QUESTION;
+    g->phase = (g->qindex >= NQUESTIONS) ? PHASE_END : PHASE_LOCKED;
+}
+static void game_lock_done(Game *g)
+{
+    if (g->phase == PHASE_LOCKED) g->phase = PHASE_QUESTION;
 }
 
 /* ---------------- rasterizer ---------------- */
@@ -238,6 +244,19 @@ static void blend_white(int amount) /* amount 0..256 */
         g += (255 - g) * amount / 256;
         b += (255 - b) * amount / 256;
         fb[i] = RGB(r, g, b);
+    }
+}
+static void blend_gray(int amount) /* desaturate + darken whole frame */
+{
+    int i;
+    for (i = 0; i < fb_w * fb_h; i++) {
+        uint32_t c = fb[i];
+        int r = (c >> 16) & 255, gg = (c >> 8) & 255, b = c & 255;
+        int gray = (r * 3 + gg * 6 + b) / 10 * 3 / 4;
+        r += (gray - r) * amount / 256;
+        gg += (gray - gg) * amount / 256;
+        b += (gray - b) * amount / 256;
+        fb[i] = RGB(r, gg, b);
     }
 }
 
@@ -644,14 +663,15 @@ static void render(Game *g, uint32_t *buf, int w, int h)
             thick_line_d(642, 28, 212, 452, 60, RGB(40, 90, 220));
         }
     }
-    {   /* version "1.2" drawn with segments (no ASCII glyphs embedded) */
+    if (g->phase == PHASE_LOCKED) blend_gray(200);
+    {   /* version "1.3" drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
         thick_line_d(802, 454, 802, 472, 4, vc);                    /* 1 */
         fill_circle_d(814, 470, 3, vc);                             /* . */
         thick_line_d(824, 454, 838, 454, 4, vc);                    /* 2 top */
         thick_line_d(838, 454, 838, 463, 4, vc);
         thick_line_d(824, 463, 838, 463, 4, vc);
-        thick_line_d(824, 463, 824, 472, 4, vc);
+        thick_line_d(838, 463, 838, 472, 4, vc);
         thick_line_d(824, 472, 838, 472, 4, vc);
     }
     draw_exit_button();
@@ -690,15 +710,22 @@ int main(void)
     if (!g.last_correct) { printf("FAIL correct tap judged wrong\n"); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/maru.ppm");
     game_feedback_done(&g);
+    if (g.phase != PHASE_LOCKED) { printf("FAIL not locked after answer\n"); return 1; }
+    render(&g, host_fb, DW, DH); save_ppm("preview/locked.ppm");
+    game_tap(&g, 213, 263); /* must be ignored while grayed out */
+    if (g.phase != PHASE_LOCKED || g.qindex != 1) { printf("FAIL tap accepted while locked\n"); return 1; }
+    game_lock_done(&g);
     /* wrong tap */
     game_tap(&g, g.correct_side[1] ? 213 : 640, 263);
     if (g.last_correct) { printf("FAIL wrong tap judged correct\n"); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/batsu.ppm");
     game_feedback_done(&g);
+    game_lock_done(&g);
     /* finish remaining 8 */
     for (i = 2; i < NQUESTIONS; i++) {
         game_tap(&g, 213, 263);
         game_feedback_done(&g);
+        game_lock_done(&g);
     }
     if (g.phase != PHASE_END) { printf("FAIL not end after 10, phase=%d q=%d\n", g.phase, g.qindex); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/end.ppm");
@@ -801,7 +828,13 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
             return 0;
         }
         KillTimer(hwnd, 1);
-        game_feedback_done(&game);
+        if (game.phase == PHASE_FEEDBACK) {
+            game_feedback_done(&game);
+            if (game.phase == PHASE_LOCKED)
+                SetTimer(hwnd, 1, 3500, NULL); /* total 5s from the answer */
+        } else {
+            game_lock_done(&game);
+        }
         redraw();
         return 0;
     case WM_KEYDOWN:
