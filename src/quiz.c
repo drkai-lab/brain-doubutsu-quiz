@@ -357,10 +357,10 @@ static void draw_text_centered(const char *s, int cx, int y, int size, uint32_t 
 #include "stb_image.h"
 #define PHOTO_SIZE 384
 #define BIN_HEADER 16
-static uint8_t photo_buf[2][PHOTO_SIZE * PHOTO_SIZE * 3];
+static uint8_t photo_buf[4][PHOTO_SIZE * PHOTO_SIZE * 3];
 static uint8_t jpeg_buf[512 * 1024];
-static int photo_cache_animal[2] = {-1, -1};
-static int photo_cache_idx[2] = {-1, -1};
+static int photo_cache_animal[4] = {-1, -1, -1, -1};
+static int photo_cache_idx[4] = {-1, -1, -1, -1};
 static int photo_cache_lru;
 #ifdef HOST_PREVIEW
 #include <stdio.h>
@@ -382,9 +382,9 @@ static const uint8_t *get_photo(int mode, int animal, int idx)
     int slot;
     if (sp_count(mode, animal) <= 0) return 0;
     if (idx >= sp_count(mode, animal)) idx = 0;
-    for (slot = 0; slot < 2; slot++)
+    for (slot = 0; slot < 4; slot++)
         if (photo_cache_animal[slot] == animal + mode * 1000 && photo_cache_idx[slot] == idx) {
-            photo_cache_lru = slot ^ 1;
+            photo_cache_lru = (slot + 1) & 3;
             return photo_buf[slot];
         }
     slot = photo_cache_lru;
@@ -413,7 +413,7 @@ static const uint8_t *get_photo(int mode, int animal, int idx)
     }
     photo_cache_animal[slot] = animal + mode * 1000;
     photo_cache_idx[slot] = idx;
-    photo_cache_lru = slot ^ 1;
+    photo_cache_lru = (slot + 1) & 3;
     return photo_buf[slot];
 }
 
@@ -633,18 +633,20 @@ static void render(Game *g, uint32_t *buf, int w, int h)
             }
         }
     }
+    if (g->phase == PHASE_FEEDBACK && g->qindex + 1 < NQUESTIONS) {
+        /* preload next question so its photos are ready the moment it shows */
+        get_photo(g->mode, g->target[g->qindex + 1], g->photo_target[g->qindex + 1]);
+        get_photo(g->mode, g->other[g->qindex + 1], g->photo_other[g->qindex + 1]);
+    }
     if (g->phase == PHASE_LOCKED) blend_gray(200);
-    {   /* version "3.0" drawn with segments (no ASCII glyphs embedded) */
+    {   /* version "3.1" drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
         thick_line_d(790, 454, 804, 454, 4, vc);                    /* 3 */
         thick_line_d(790, 463, 804, 463, 4, vc);
         thick_line_d(790, 472, 804, 472, 4, vc);
         thick_line_d(804, 454, 804, 472, 4, vc);
         fill_circle_d(812, 470, 3, vc);                             /* . */
-        thick_line_d(822, 454, 836, 454, 4, vc);                    /* 0 */
-        thick_line_d(822, 472, 836, 472, 4, vc);
-        thick_line_d(822, 454, 822, 472, 4, vc);
-        thick_line_d(836, 454, 836, 472, 4, vc);
+        thick_line_d(829, 454, 829, 472, 4, vc);                    /* 1 */
     }
     draw_exit_button();
 }
@@ -781,8 +783,14 @@ static void go_fullscreen(void)
 
 static void redraw(void)
 {
+    HDC dc;
     render(&game, dib_bits, scr_w, scr_h);
-    InvalidateRect(hwnd_main, NULL, FALSE);
+    dc = GetDC(hwnd_main);
+    if (dc) {
+        BitBlt(dc, 0, 0, scr_w, scr_h, mem_dc, 0, 0, SRCCOPY);
+        ReleaseDC(hwnd_main, dc);
+    }
+    ValidateRect(hwnd_main, NULL);
 }
 
 static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
