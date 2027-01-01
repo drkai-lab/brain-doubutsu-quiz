@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # Build photos/photos.bin (320x320 RGB565), src/species.h, PHOTO_CREDITS.md
 # from photos/ueno/*.json collected by collect_ueno_photos.py.
-import json, glob, os, struct, hashlib, re
+import json, glob, os, struct, hashlib, re, io
 BAD = re.compile(r'(plate|book|page|building|entrance|habitat|landscape|BHL|archive|scan|print|illustration|drawing|painting|engraving|map|diagram|skeleton|skull|stamp|coin|logo|museum|specimen|taxidermy)', re.I)
 from PIL import Image
 
-SIZE = 320
+SIZE = 384
+QUALITY = 93
 MAX_BYTES = 965 * 1000 * 1000
 
 def hiragana(name):
@@ -63,52 +64,53 @@ for i, sp in enumerate(species):
 
 total = sum(len(k) for _, k in entries)
 per_photo = SIZE * SIZE * 2
-print("species", len(entries), "photos", total, "bin MB", total * per_photo / 1e6)
+print("species", len(entries), "photos", total)
 for sp, k in entries:
     if len(k) < 5:
         print("few:", sp["name"], len(k))
 
-# trim evenly from the largest species if over budget
-while total * per_photo > MAX_BYTES:
-    sp, k = max(entries, key=lambda e: len(e[1]))
-    k.pop()
-    total -= 1
-print("after trim", total, total * per_photo / 1e6, "MB")
 
 os.makedirs("photos", exist_ok=True)
+# encode all photos first, then write header + index + JPEG blobs
+blobs = []          # per species list of jpeg bytes
+for sp, kept in entries:
+    lst = []
+    for p in kept:
+        try:
+            img = Image.open(p["file"]).convert("RGB")
+        except Exception as e:
+            print("bad image", p["file"], e)
+            continue
+        w, h = img.size
+        side = min(w, h)
+        img = img.crop(((w - side) // 2, (h - side) // 2,
+                        (w + side) // 2, (h + side) // 2))
+        img = img.resize((SIZE, SIZE), Image.LANCZOS)
+        buf = io.BytesIO()
+        img.save(buf, "JPEG", quality=QUALITY, optimize=True)
+        lst.append(buf.getvalue())
+        p["_included"] = True
+    blobs.append(lst)
+    print(sp["name"], len(lst))
+total = sum(len(x) for x in blobs)
 offsets, counts = [], []
+idx = 0
+for lst in blobs:
+    offsets.append(idx)
+    counts.append(len(lst))
+    idx += len(lst)
+header = 16
+index_bytes = total * 8
 with open("photos/photos.bin", "wb") as binf:
-    binf.write(b"DBQZ" + struct.pack("<III", len(entries), SIZE, total))
-    idx = 0
-    for sp, kept in entries:
-        offsets.append(idx)
-        ok = 0
-        for p in kept:
-            try:
-                img = Image.open(p["file"]).convert("RGB")
-            except Exception as e:
-                print("bad image", p["file"], e)
-                continue
-            w, h = img.size
-            side = min(w, h)
-            img = img.crop(((w - side) // 2, (h - side) // 2,
-                            (w + side) // 2, (h + side) // 2))
-            img = img.resize((SIZE, SIZE), Image.LANCZOS)
-            px = img.load()
-            buf = bytearray()
-            for y in range(SIZE):
-                for x in range(SIZE):
-                    r, g, b = px[x, y]
-                    buf += struct.pack("<H", ((r >> 3) << 11) | ((g >> 2) << 5) | (b >> 3))
-            binf.write(buf)
-            p["_included"] = True
-            ok += 1
-            idx += 1
-        counts.append(ok)
-        print(sp["name"], ok)
-    # fix total in header if some images failed
-    binf.seek(12)
-    binf.write(struct.pack("<I", idx))
+    binf.write(b"DBQJ" + struct.pack("<III", len(entries), SIZE, total))
+    pos = header + index_bytes
+    for lst in blobs:
+        for b in lst:
+            binf.write(struct.pack("<II", pos, len(b)))
+            pos += len(b)
+    for lst in blobs:
+        for b in lst:
+            binf.write(b)
 print("bin bytes", os.path.getsize("photos/photos.bin"))
 
 names = [hiragana(sp["name"]) for sp, _ in entries]

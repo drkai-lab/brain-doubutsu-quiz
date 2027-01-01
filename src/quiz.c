@@ -321,34 +321,48 @@ static void draw_text_centered(const char *s, int cx, int y, int size, uint32_t 
 }
 
 /* ---------------- photos (photos.bin beside the exe) ----------------
- * Raw 320x320 RGB565 photos (PD/CC0/CC BY/CC BY-SA, Wikimedia Commons).
- * Header 16 bytes: "DBQZ", u32 species, u32 photo_size, u32 total.
- * Only the two photos on screen are loaded, so the data file can
- * approach 1GB without loading it into memory. */
-#define PHOTO_SIZE 320
+ * 384x384 JPEG quality 93 (PD/CC0/CC BY/CC BY-SA, Wikimedia Commons),
+ * decoded with stb_image (public domain). About 1/3 the size of raw
+ * RGB565 at higher resolution than the 330px display size.
+ * Header 16 bytes: "DBQJ", u32 species, u32 photo_size, u32 total,
+ * then total index entries of {u32 offset, u32 length}, then JPEGs.
+ * Only the two photos on screen are loaded. */
+#define STB_IMAGE_IMPLEMENTATION
+#define STBI_NO_STDIO
+#define STBI_NO_PNG
+#define STBI_NO_BMP
+#define STBI_NO_GIF
+#define STBI_NO_PSD
+#define STBI_NO_TGA
+#define STBI_NO_HDR
+#define STBI_NO_PIC
+#define STBI_NO_PNM
+#define STBI_NO_LINEAR
+#include "stb_image.h"
+#define PHOTO_SIZE 384
 #define BIN_HEADER 16
-static uint16_t photo_buf[2][PHOTO_SIZE * PHOTO_SIZE];
+static uint8_t photo_buf[2][PHOTO_SIZE * PHOTO_SIZE * 3];
+static uint8_t jpeg_buf[512 * 1024];
 static int photo_cache_animal[2] = {-1, -1};
 static int photo_cache_idx[2] = {-1, -1};
 static int photo_cache_lru;
 #ifdef HOST_PREVIEW
 #include <stdio.h>
-static int load_photo_raw(int animal, int idx, uint16_t *dst)
+static int read_bin(long off, void *dst, long len)
 {
     FILE *f = fopen("photos/photos.bin", "rb");
-    long off;
     if (!f) f = fopen("build/photos.bin", "rb");
     if (!f) return 0;
-    off = BIN_HEADER + (long)(photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE * 2;
-    if (fseek(f, off, SEEK_SET) != 0) { fclose(f); return 0; }
-    if (fread(dst, 2, PHOTO_SIZE * PHOTO_SIZE, f) != PHOTO_SIZE * PHOTO_SIZE) { fclose(f); return 0; }
+    if (fseek(f, off, SEEK_SET) != 0 || fread(dst, 1, len, f) != (size_t)len) {
+        fclose(f); return 0;
+    }
     fclose(f);
     return 1;
 }
 #else
-static int load_photo_raw(int animal, int idx, uint16_t *dst);
+static int read_bin(long off, void *dst, long len);
 #endif
-static const uint16_t *get_photo(int animal, int idx)
+static const uint8_t *get_photo(int animal, int idx)
 {
     int slot;
     if (photo_count[animal] <= 0) return 0;
@@ -359,31 +373,55 @@ static const uint16_t *get_photo(int animal, int idx)
             return photo_buf[slot];
         }
     slot = photo_cache_lru;
-    if (!load_photo_raw(animal, idx, photo_buf[slot])) return 0;
+    {
+        uint32_t ent[2];
+        int w, h, comp;
+        unsigned char *dec;
+        if (!read_bin(BIN_HEADER + (long)(photo_offset[animal] + idx) * 8, ent, 8))
+            return 0;
+        if (ent[1] > sizeof(jpeg_buf)) return 0;
+        if (!read_bin(ent[0], jpeg_buf, ent[1])) return 0;
+        dec = stbi_load_from_memory(jpeg_buf, ent[1], &w, &h, &comp, 3);
+        if (!dec) return 0;
+        if (w == PHOTO_SIZE && h == PHOTO_SIZE)
+            memcpy(photo_buf[slot], dec, PHOTO_SIZE * PHOTO_SIZE * 3);
+        else {
+            int x, y;
+            for (y = 0; y < PHOTO_SIZE; y++)
+                for (x = 0; x < PHOTO_SIZE; x++) {
+                    const unsigned char *sp = dec + ((y * h / PHOTO_SIZE) * w + x * w / PHOTO_SIZE) * 3;
+                    uint8_t *dp = photo_buf[slot] + (y * PHOTO_SIZE + x) * 3;
+                    dp[0] = sp[0]; dp[1] = sp[1]; dp[2] = sp[2];
+                }
+        }
+        stbi_image_free(dec);
+    }
     photo_cache_animal[slot] = animal;
     photo_cache_idx[slot] = idx;
     photo_cache_lru = slot ^ 1;
     return photo_buf[slot];
 }
 
-static uint32_t photo_sample(const uint16_t *img, int fx, int fy) /* fx,fy: 8.8 fixed */
+static uint32_t photo_sample(const uint8_t *img, int fx, int fy) /* fx,fy: 8.8 fixed */
 {
     int x0 = fx >> 8, y0 = fy >> 8, tx = fx & 255, ty = fy & 255;
     int x1 = x0 + 1 < PHOTO_SIZE ? x0 + 1 : x0;
     int y1 = y0 + 1 < PHOTO_SIZE ? y0 + 1 : y0;
-    uint32_t p00 = img[y0 * PHOTO_SIZE + x0], p10 = img[y0 * PHOTO_SIZE + x1];
-    uint32_t p01 = img[y1 * PHOTO_SIZE + x0], p11 = img[y1 * PHOTO_SIZE + x1];
-    int r = (int)(((p00 >> 11) & 31) * (256 - tx) * (256 - ty) + ((p10 >> 11) & 31) * tx * (256 - ty)
-                + ((p01 >> 11) & 31) * (256 - tx) * ty + ((p11 >> 11) & 31) * tx * ty) >> 16;
-    int gg = (int)(((p00 >> 5) & 63) * (256 - tx) * (256 - ty) + ((p10 >> 5) & 63) * tx * (256 - ty)
-                + ((p01 >> 5) & 63) * (256 - tx) * ty + ((p11 >> 5) & 63) * tx * ty) >> 16;
-    int b = (int)((p00 & 31) * (256 - tx) * (256 - ty) + (p10 & 31) * tx * (256 - ty)
-                + (p01 & 31) * (256 - tx) * ty + (p11 & 31) * tx * ty) >> 16;
-    return RGB(r * 255 / 31, gg * 255 / 63, b * 255 / 31);
+    const uint8_t *p00 = img + (y0 * PHOTO_SIZE + x0) * 3;
+    const uint8_t *p10 = img + (y0 * PHOTO_SIZE + x1) * 3;
+    const uint8_t *p01 = img + (y1 * PHOTO_SIZE + x0) * 3;
+    const uint8_t *p11 = img + (y1 * PHOTO_SIZE + x1) * 3;
+    int r = (p00[0] * (256 - tx) * (256 - ty) + p10[0] * tx * (256 - ty)
+           + p01[0] * (256 - tx) * ty + p11[0] * tx * ty) >> 16;
+    int gg = (p00[1] * (256 - tx) * (256 - ty) + p10[1] * tx * (256 - ty)
+            + p01[1] * (256 - tx) * ty + p11[1] * tx * ty) >> 16;
+    int b = (p00[2] * (256 - tx) * (256 - ty) + p10[2] * tx * (256 - ty)
+           + p01[2] * (256 - tx) * ty + p11[2] * tx * ty) >> 16;
+    return RGB(r, gg, b);
 }
 static void draw_photo(int animal, int idx, int cx, int cy, int size)
 {
-    const uint16_t *img = get_photo(animal, idx);
+    const uint8_t *img = get_photo(animal, idx);
     if (!img) { /* data file missing: name panel instead of a photo */
         int half = size / 2;
         round_rect_d(cx - half - 8, cy - half - 8, cx + half + 8, cy + half + 8, size / 8 + 8, C_WHITE);
@@ -553,7 +591,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         }
     }
     if (g->phase == PHASE_LOCKED) blend_gray(200);
-    {   /* version "2.0" drawn with segments (no ASCII glyphs embedded) */
+    {   /* version "2.1" drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
         thick_line_d(790, 454, 804, 454, 4, vc);                    /* 2 */
         thick_line_d(804, 454, 804, 463, 4, vc);
@@ -561,10 +599,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         thick_line_d(790, 463, 790, 472, 4, vc);
         thick_line_d(790, 472, 804, 472, 4, vc);
         fill_circle_d(812, 470, 3, vc);                             /* . */
-        thick_line_d(822, 454, 836, 454, 4, vc);                    /* 0 */
-        thick_line_d(822, 472, 836, 472, 4, vc);
-        thick_line_d(822, 454, 822, 472, 4, vc);
-        thick_line_d(836, 454, 836, 472, 4, vc);
+        thick_line_d(829, 454, 829, 472, 4, vc);                    /* 1 */
     }
     draw_exit_button();
 }
@@ -650,24 +685,20 @@ int main(void)
 #include <windows.h>
 #include <mmsystem.h>
 
-static int load_photo_raw(int animal, int idx, uint16_t *dst)
+static int read_bin(long off, void *dst, long len)
 {
     WCHAR path[MAX_PATH];
     DWORD n = GetModuleFileNameW(NULL, path, MAX_PATH);
     HANDLE fh;
-    DWORD got = 0, want = PHOTO_SIZE * PHOTO_SIZE * 2;
-    LONG off;
+    DWORD got = 0;
     if (!n) return 0;
     while (n > 0 && path[n - 1] != L'\\') n--;
     lstrcpyW(path + n, L"photos.bin");
     fh = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, NULL,
                      OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
     if (fh == INVALID_HANDLE_VALUE) return 0;
-    off = BIN_HEADER + (LONG)(photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE * 2;
-    if (SetFilePointer(fh, off, NULL, FILE_BEGIN) == INVALID_SET_FILE_POINTER) {
-        CloseHandle(fh); return 0;
-    }
-    if (!ReadFile(fh, dst, want, &got, NULL) || got != want) {
+    if (SetFilePointer(fh, off, NULL, FILE_BEGIN) == INVALID_SET_FILE_POINTER ||
+        !ReadFile(fh, dst, len, &got, NULL) || got != (DWORD)len) {
         CloseHandle(fh); return 0;
     }
     CloseHandle(fh);

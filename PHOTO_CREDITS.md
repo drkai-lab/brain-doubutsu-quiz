@@ -51,7 +51,7 @@ Agence Rol. Agen
 - [Ayeaye, Daubentonia madagascariensis, Joseph Wolf.jpg](https://commons.wikimedia.org/wiki/File:Ayeaye,_Daubentonia_madagascariensis,_Joseph_Wolf.jpg) — Public domain
 - [The American journal of science (1903) (18125493066).jpg](https://commons.wikimedia.org/wiki/File:The_American_journal_of_science_(1903)_(18125493066).jpg) — No restrictions, Internet Archive Book Images
 
-## アオダイショウ（50枚）
+## アオダイショウ（53枚）
 
 - [Elaphe climacophora 521724127.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_521724127.jpg) — CC BY 4.0, (c) Gen Bon, some rights reserved (CC BY)
 - [Elaphe climacophora 521724129.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_521724129.jpg) — CC BY 4.0, (c) Gen Bon, some rights reserved (CC BY)
@@ -103,6 +103,9 @@ Agence Rol. Agen
 - [Elaphe climacophora in Yokohama.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_in_Yokohama.jpg) — Public domain, Takahashi
 - [Elaphe climacophora on rock 1.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_on_rock_1.jpg) — CC BY-SA 4.0, harumkoh
 - [Elaphe climacophora on rock 2.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_on_rock_2.jpg) — CC BY-SA 4.0, harumkoh
+- [Elaphe climacophora young 01.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_young_01.jpg) — CC BY 4.0, se1
+- [Elaphe climacophora young 01 august.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_young_01_august.jpg) — CC BY 4.0, se1
+- [Elaphe climacophora young 02.jpg](https://commons.wikimedia.org/wiki/File:Elaphe_climacophora_young_02.jpg) — CC BY 4.0, se1
 
 ## アカハライモリ（45枚）
 
@@ -253,7 +256,7 @@ Agence Rol. Agen
 - [Asian Elephants (48753961713).jpg](https://commons.wikimedia.org/wiki/File:Asian_Elephants_(48753961713).jpg) — CC BY 2.0, Mike Prince from Bangalore, India
 - [Bull injured by gun shot being fed by ACF Verma, Rajaji NP, AJT Johnsingh.jpg](https://commons.wikimedia.org/wiki/File:Bull_injured_by_gun_shot_being_fed_by_ACF_Verma,_Rajaji_NP,_AJT_Johnsingh.jpg) — CC BY-SA 4.0, A. J. T. Johnsingh, WWF-India and NCF
 
-## アズマヒキガエル（50枚）
+## アズマヒキガエル（54枚）
 
 - [Bufo formosus - iNaturalist 738584998.jpg](https://commons.wikimedia.org/wiki/File:Bufo_formosus_-_iNaturalist_738584998.jpg) — CC BY 4.0, leechuck (via iNaturalist, (c) Robert Hoehndorf, some rights reserved (CC BY))
 - [B. j. formosus in Gifu World Fresh Water Aquarium.jpg](https://commons.wikimedia.org/wiki/File:B._j._formosus_in_Gifu_World_Fresh_Water_Aquarium.jpg) — CC BY-SA 4.0, KKPCW
@@ -305,8 +308,12 @@ Agence Rol. Agen
 - [Bufo japonicus formosus mating s5.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_mating_s5.jpg) — CC BY-SA 4.0, Alpsdake
 - [Bufo japonicus formosus s10.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s10.jpg) — CC BY-SA 4.0, Alpsdake
 - [Bufo japonicus formosus s11.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s11.jpg) — CC BY-SA 4.0, Alpsdake
+- [Bufo japonicus formosus s12.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s12.jpg) — CC BY-SA 4.0, Alpsdake
+- [Bufo japonicus formosus s13.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s13.jpg) — CC BY-SA 4.0, Alpsdake
+- [Bufo japonicus formosus s14.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s14.jpg) — CC BY-SA 4.0, Alpsdake
+- [Bufo japonicus formosus s15.jpg](https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s15.jpg) — CC BY-SA 4.0, Alpsdake
 
-## アナカタマイマイ（50枚）
+## アナカタマイマイ（55枚）
 
 - [Achatina-fulica-Jerusalem-Biblical-Zoo-IZE-938a.jpg](https://commons.wikimedia.org/wiki/File:Achatina-fulica-Jerusalem-Biblical-Zoo-IZE-938a.jpg) — CC BY 4.0, MathKnight and Dr. Zachi Evenor
 - [Achatina fulica "White Jade".jpg](https://commons.wikimedia.org/wiki/File:Achatina_fulica_%22White_Jade%22.jpg) — CC0, MGC7589
@@ -359,8 +366,13 @@ derivative work: Tom Meijer (talk)
 - [Land snail photos.jpg](https://commons.wikimedia.org/wiki/File:Land_snail_photos.jpg) — CC BY-SA 4.0, Rickymactal
 - [Landouria (10.5852-ejt.2019.526) Figures 60-62.png](https://commons.wikimedia.org/wiki/File:Landouria_(10.5852-ejt.2019.526)_Figures_60-62.png) — CC BY 4.0, Nurinsiyah, A. S., Neiber, M. T., &amp; Hausdorf, B. (2019). Revision of the land snail genus Landouria Godwin-Austen, 1
 - [Liguus fasciatus dryas (Florida tree snail) (24436666576).jpg](https://commons.wikimedia.org/wiki/File:Liguus_fasciatus_dryas_(Florida_tree_snail)_(24436666576).jpg) — CC BY 2.0, James St. John
+- [Liguus fasciatus farnumi (Florida tree snail) 1 (24355661872).jpg](https://commons.wikimedia.org/wiki/File:Liguus_fasciatus_farnumi_(Florida_tree_snail)_1_(24355661872).jpg) — CC BY 2.0, James St. John
+- [Liguus fasciatus kennethi (Florida tree snail) (23836887684).jpg](https://commons.wikimedia.org/wiki/File:Liguus_fasciatus_kennethi_(Florida_tree_snail)_(23836887684).jpg) — CC BY 2.0, James St. John
+- [Liguus fasciatus miamiensis (Florida tree snail) 2 (23838433204).jpg](https://commons.wikimedia.org/wiki/File:Liguus_fasciatus_miamiensis_(Florida_tree_snail)_2_(23838433204).jpg) — CC BY 2.0, James St. John
+- [LobosculumPustula1.jpg](https://commons.wikimedia.org/wiki/File:LobosculumPustula1.jpg) — Public domain, Tim Ross
+- [MA I037485 TePapa Climocella-pukanui-Goulstone full.jpg](https://commons.wikimedia.org/wiki/File:MA_I037485_TePapa_Climocella-pukanui-Goulstone_full.jpg) — CC BY 4.0, Museum of New Zealand Te Papa Tongarewa
 
-## アビシニアコロブス（50枚）
+## アビシニアコロブス（53枚）
 
 - [2012-04-18 USA Trip 1334 - New York (7611288604).jpg](https://commons.wikimedia.org/wiki/File:2012-04-18_USA_Trip_1334_-_New_York_(7611288604).jpg) — CC BY-SA 2.0, Luiyo
 - [2021 sep kenia-110 (51676164417).jpg](https://commons.wikimedia.org/wiki/File:2021_sep_kenia-110_(51676164417).jpg) — CC BY 2.0, leopoldo de castro
@@ -413,8 +425,11 @@ derivative work: Hic et nunc (talk)
 - [ColobusMonkeyOregonZoo.jpg](https://commons.wikimedia.org/wiki/File:ColobusMonkeyOregonZoo.jpg) — CC BY 2.5, User:Cacophony
 - [Colobus guereza (8671670800).jpg](https://commons.wikimedia.org/wiki/File:Colobus_guereza_(8671670800).jpg) — CC BY-SA 2.0, Maarten Visser from Capelle aan den IJssel, Nederland
 - [Colobus guereza 0zz.jpg](https://commons.wikimedia.org/wiki/File:Colobus_guereza_0zz.jpg) — CC BY-SA 4.0, Photo by David J. Stang
+- [Colobus guereza Kilimanjaro.jpg](https://commons.wikimedia.org/wiki/File:Colobus_guereza_Kilimanjaro.jpg) — CC BY 2.0, mitchpa1984
+- [Colobus guereza Mantelaffen.JPG](https://commons.wikimedia.org/wiki/File:Colobus_guereza_Mantelaffen.JPG) — CC BY-SA 3.0, Yoky
+- [Colubus Monkey 003.jpg](https://commons.wikimedia.org/wiki/File:Colubus_Monkey_003.jpg) — CC BY-SA 3.0, No machine-readable author provided. Kabir assumed (based on copyright claims).
 
-## アフリカクロトキ（50枚）
+## アフリカクロトキ（53枚）
 
 - ["Stranieri".jpg](https://commons.wikimedia.org/wiki/File:%22Stranieri%22.jpg) — CC BY-SA 4.0, Robyribo
 - [2024-06-06 Tarangire birds 0878.JPG](https://commons.wikimedia.org/wiki/File:2024-06-06_Tarangire_birds_0878.JPG) — CC BY-SA 4.0, Bärbel Miemietz
@@ -466,6 +481,9 @@ derivative work: Hic et nunc (talk)
 - [African Sacred Ibis; October 2015.jpg](https://commons.wikimedia.org/wiki/File:African_Sacred_Ibis;_October_2015.jpg) — CC BY-SA 2.0, Lip Kee from Singapore, Republic of Singapore
 - [African Sacred Ibises - Nakuru Lake Kenya (19496881624).jpg](https://commons.wikimedia.org/wiki/File:African_Sacred_Ibises_-_Nakuru_Lake_Kenya_(19496881624).jpg) — CC BY 2.0, Esin Üstün from Istanbul, Turkey
 - [African Sacred ibis.jpg](https://commons.wikimedia.org/wiki/File:African_Sacred_ibis.jpg) — CC BY-SA 2.0, Stuart Orford
+- [African sacred ibis in Zimbabwe 01.jpg](https://commons.wikimedia.org/wiki/File:African_sacred_ibis_in_Zimbabwe_01.jpg) — CC BY-SA 4.0, Bernard Gagnon
+- [Bird - Hadada Ibis found at Dunga Beach Kisumu, Kenya.jpg](https://commons.wikimedia.org/wiki/File:Bird_-_Hadada_Ibis_found_at_Dunga_Beach_Kisumu,_Kenya.jpg) — CC BY-SA 4.0, Mutesa Edward
+- [FMIB 36512 Cape Cormorants, with Sacred Ibises in the Background, at Dassen Island.jpeg](https://commons.wikimedia.org/wiki/File:FMIB_36512_Cape_Cormorants,_with_Sacred_Ibises_in_the_Background,_at_Dassen_Island.jpeg) — Public domain, Michael John Nicoll
 
 ## アフリカタテガミヤマアラシ（49枚）
 
@@ -519,7 +537,7 @@ derivative work: Hic et nunc (talk)
 - [Istrice (Hystrix cristata).jpg](https://commons.wikimedia.org/wiki/File:Istrice_(Hystrix_cristata).jpg) — CC BY-SA 4.0, Ensahequ
 - [Photo Porcupines 1930 - Touring Club Italiano 2 4926.jpg](https://commons.wikimedia.org/wiki/File:Photo_Porcupines_1930_-_Touring_Club_Italiano_2_4926.jpg) — CC BY-SA 4.0, Unknown authorUnknown author
 
-## アメリカドクトカゲ（50枚）
+## アメリカドクトカゲ（51枚）
 
 - [2018-05-31 AT Wien 13 Hietzing, Wüstenhaus, Heloderma suspectum (48799420678).jpg](https://commons.wikimedia.org/wiki/File:2018-05-31_AT_Wien_13_Hietzing,_W%C3%BCstenhaus,_Heloderma_suspectum_(48799420678).jpg) — CC BY-SA 2.0, Paul Korecky
 - [AZ Gila Monster 01.jpg](https://commons.wikimedia.org/wiki/File:AZ_Gila_Monster_01.jpg) — CC BY 4.0, Josh Olander
@@ -571,8 +589,9 @@ derivative work: Hic et nunc (talk)
 - [Gelege-Heloderma.jpg](https://commons.wikimedia.org/wiki/File:Gelege-Heloderma.jpg) — CC BY-SA 4.0, MonsterDoc
 - [GilaMonsterAZ05.jpg](https://commons.wikimedia.org/wiki/File:GilaMonsterAZ05.jpg) — CC BY-SA 4.0, Donteiser
 - [GilaMonsterAZ07.jpg](https://commons.wikimedia.org/wiki/File:GilaMonsterAZ07.jpg) — CC BY-SA 4.0, Donteiser
+- [Gila Monster (PSF).png](https://commons.wikimedia.org/wiki/File:Gila_Monster_(PSF).png) — Public domain, Pearson Scott Foresman
 
-## アメリカバイソン（50枚）
+## アメリカバイソン（52枚）
 
 - [American Bison 10.jpg](https://commons.wikimedia.org/wiki/File:American_Bison_10.jpg) — CC0, Kurt Kaiser
 - [American Bison 7.jpg](https://commons.wikimedia.org/wiki/File:American_Bison_7.jpg) — CC0, Kurt Kaiser
@@ -624,8 +643,10 @@ derivative work: Hic et nunc (talk)
 - [Bison on the North Rim - May 30 2025 - 54555348832.jpg](https://commons.wikimedia.org/wiki/File:Bison_on_the_North_Rim_-_May_30_2025_-_54555348832.jpg) — Public domain, Grand Canyon Conservancy
 - [Bison on the North Rim - May 30 2025 - 54555351597.jpg](https://commons.wikimedia.org/wiki/File:Bison_on_the_North_Rim_-_May_30_2025_-_54555351597.jpg) — Public domain, Grand Canyon Conservancy
 - [Bison on the North Rim - May 30 2025 - 54555358462.jpg](https://commons.wikimedia.org/wiki/File:Bison_on_the_North_Rim_-_May_30_2025_-_54555358462.jpg) — Public domain, Grand Canyon Conservancy
+- [Bison on the North Rim - May 30 2025 - 54556214246.jpg](https://commons.wikimedia.org/wiki/File:Bison_on_the_North_Rim_-_May_30_2025_-_54556214246.jpg) — Public domain, Grand Canyon Conservancy
+- [Bison on the North Rim - May 30 2025 - 54556225751.jpg](https://commons.wikimedia.org/wiki/File:Bison_on_the_North_Rim_-_May_30_2025_-_54556225751.jpg) — Public domain, Grand Canyon Conservancy
 
-## アメリカバク（50枚）
+## アメリカバク（54枚）
 
 - [Artis Tapirs (36406631611).jpg](https://commons.wikimedia.org/wiki/File:Artis_Tapirs_(36406631611).jpg) — CC BY-SA 2.0, Eric de Redelijkheid from Utrecht, Netherlands
 - [BrazilianTapirLondonNHM.jpg](https://commons.wikimedia.org/wiki/File:BrazilianTapirLondonNHM.jpg) — CC BY-SA 4.0, Lusanaherandraton
@@ -677,8 +698,12 @@ derivative work: Hic et nunc (talk)
 - [Brazilian - Lowland tapir.jpg](https://commons.wikimedia.org/wiki/File:Brazilian_-_Lowland_tapir.jpg) — CC BY 2.0, Kabacchi
 - [Brazilian tapir swimming in water - DPLA - 3d393e510f861380d8e1b76732de3a3c.jpg](https://commons.wikimedia.org/wiki/File:Brazilian_tapir_swimming_in_water_-_DPLA_-_3d393e510f861380d8e1b76732de3a3c.jpg) — CC BY-SA 4.0, Garst, Warren, 1922-2016, photographer
 - [Danta en Canaima.jpg](https://commons.wikimedia.org/wiki/File:Danta_en_Canaima.jpg) — CC BY-SA 4.0, Stratokumulus
+- [Embarque Transporte de Antas no Zoo. Marcos Morelli SMCS. 19-01-2023 (52636210677).jpg](https://commons.wikimedia.org/wiki/File:Embarque_Transporte_de_Antas_no_Zoo._Marcos_Morelli_SMCS._19-01-2023_(52636210677).jpg) — CC BY 2.0, Prefeitura São José do Rio Preto from São José do Rio Preto SP, Brasil
+- [Embarque Transporte de Antas no Zoo. Marcos Morelli SMCS. 19-01-2023 (52636721616).jpg](https://commons.wikimedia.org/wiki/File:Embarque_Transporte_de_Antas_no_Zoo._Marcos_Morelli_SMCS._19-01-2023_(52636721616).jpg) — CC BY 2.0, Prefeitura São José do Rio Preto from São José do Rio Preto SP, Brasil
+- [Embarque Transporte de Antas no Zoo. Marcos Morelli SMCS. 19-01-2023 (52637203428).jpg](https://commons.wikimedia.org/wiki/File:Embarque_Transporte_de_Antas_no_Zoo._Marcos_Morelli_SMCS._19-01-2023_(52637203428).jpg) — CC BY 2.0, Prefeitura São José do Rio Preto from São José do Rio Preto SP, Brasil
+- [F10 Terrasos - Tapirus terrestris.jpg](https://commons.wikimedia.org/wiki/File:F10_Terrasos_-_Tapirus_terrestris.jpg) — CC BY-SA 4.0, Terrasos
 
-## アルパカ（50枚）
+## アルパカ（54枚）
 
 - [.00 2647 Alpaka (Lama pacos) - Chile.jpg](https://commons.wikimedia.org/wiki/File:.00_2647_Alpaka_(Lama_pacos)_-_Chile.jpg) — CC BY-SA 4.0, W. Bulach
 - [Alpaca, clicked in Jiri Nepal.jpg](https://commons.wikimedia.org/wiki/File:Alpaca,_clicked_in_Jiri_Nepal.jpg) — CC BY-SA 4.0, Rupesh Das
@@ -730,8 +755,12 @@ derivative work: Hic et nunc (talk)
 - [Alpaca (27958364295).jpg](https://commons.wikimedia.org/wiki/File:Alpaca_(27958364295).jpg) — CC BY-SA 2.0, Susanne Nilsson
 - [Alpaca 2 - Indiana State Fair.jpg](https://commons.wikimedia.org/wiki/File:Alpaca_2_-_Indiana_State_Fair.jpg) — CC0, Dominic
 - [Alpaca grazing, Far Enough Farm, Toronto 2026.jpg](https://commons.wikimedia.org/wiki/File:Alpaca_grazing,_Far_Enough_Farm,_Toronto_2026.jpg) — CC BY-SA 4.0, Chicken4War
+- [Alpaca group, Wild Adventures.JPG](https://commons.wikimedia.org/wiki/File:Alpaca_group,_Wild_Adventures.JPG) — CC BY-SA 4.0, Michael Rivera
+- [Alpaca in Higashiyama Zoo - 2.jpg](https://commons.wikimedia.org/wiki/File:Alpaca_in_Higashiyama_Zoo_-_2.jpg) — CC BY-SA 4.0, KKPCW
+- [Alpaca in the Toledo Zoo.jpg](https://commons.wikimedia.org/wiki/File:Alpaca_in_the_Toledo_Zoo.jpg) — CC BY 4.0, Mbrickn
+- [Alpaca in the Zoo of Yuzhno-Sakhalinsk 2.JPG](https://commons.wikimedia.org/wiki/File:Alpaca_in_the_Zoo_of_Yuzhno-Sakhalinsk_2.JPG) — Public domain, Vihljun
 
-## イリエワニ（50枚）
+## イリエワニ（53枚）
 
 - [BUAYA MUARA.jpg](https://commons.wikimedia.org/wiki/File:BUAYA_MUARA.jpg) — CC BY-SA 4.0, Ganjarmustika1904
 - [Buaya Muara (Crocodilus porosus).jpg](https://commons.wikimedia.org/wiki/File:Buaya_Muara_(Crocodilus_porosus).jpg) — CC BY-SA 4.0, Muhammad Al Fatih
@@ -783,8 +812,11 @@ derivative work: Hic et nunc (talk)
 - ["Delilah the Crocodile" (2023) 03.jpg](https://commons.wikimedia.org/wiki/File:%22Delilah_the_Crocodile%22_(2023)_03.jpg) — CC BY-SA 4.0, Pangalau
 - [ART 1199.jpg](https://commons.wikimedia.org/wiki/File:ART_1199.jpg) — CC BY-SA 4.0, Emonjnu
 - [ART 1202.jpg](https://commons.wikimedia.org/wiki/File:ART_1202.jpg) — CC BY-SA 4.0, Emonjnu
+- [Australia - Queenland - Saltwater Crocodile Warning.jpg](https://commons.wikimedia.org/wiki/File:Australia_-_Queenland_-_Saltwater_Crocodile_Warning.jpg) — CC BY-SA 4.0, Genet (Diskussion)
+- [Crocodylus porosus - Wilhelma 02.jpg](https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_-_Wilhelma_02.jpg) — CC BY-SA 3.0, H. Zell
+- [Crocodylus porosus 248308231.jpg](https://commons.wikimedia.org/wiki/File:Crocodylus_porosus_248308231.jpg) — CC0, Fernando Pérez Peralta
 
-## インカアジサシ（50枚）
+## インカアジサシ（55枚）
 
 - [016 Inkaseeschwalbe (Walsrode 1982) (15110446193).jpg](https://commons.wikimedia.org/wiki/File:016_Inkaseeschwalbe_(Walsrode_1982)_(15110446193).jpg) — CC BY-SA 2.0, Rüdiger Stehn from Kiel, Deutschland
 - [017 Inkaseeschwalbe (Walsrode 1982) (15731423302).jpg](https://commons.wikimedia.org/wiki/File:017_Inkaseeschwalbe_(Walsrode_1982)_(15731423302).jpg) — CC BY-SA 2.0, Rüdiger Stehn from Kiel, Deutschland
@@ -836,8 +868,13 @@ derivative work: Hic et nunc (talk)
 - [Inca Tern with chick (Larosterna inca) (4856307305).jpg](https://commons.wikimedia.org/wiki/File:Inca_Tern_with_chick_(Larosterna_inca)_(4856307305).jpg) — CC BY-SA 2.0, Dominic Sherony
 - [Inca tern arp.jpg](https://commons.wikimedia.org/wiki/File:Inca_tern_arp.jpg) — Public domain, Adrian Pingstone (Arpingstone)
 - [Larosterna Inca.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_Inca.jpg) — CC BY-SA 4.0, Josue Hermoza
+- [Larosterna Inca group.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_Inca_group.jpg) — CC BY-SA 4.0, Josue Hermoza
+- [Larosterna Inca wetlands.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_Inca_wetlands.jpg) — CC BY-SA 4.0, Josue Hermoza
+- [Larosterna inca, Islas Ballestas 1.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_inca,_Islas_Ballestas_1.jpg) — CC BY-SA 2.0, Patrick Nouhailler from Genève, Suisse
+- [Larosterna inca, Islas Ballestas 2.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_inca,_Islas_Ballestas_2.jpg) — CC BY-SA 2.0, Patrick Nouhailler from Genève, Suisse
+- [Larosterna inca, Islas Ballestas 3.jpg](https://commons.wikimedia.org/wiki/File:Larosterna_inca,_Islas_Ballestas_3.jpg) — CC BY 2.0, Lisa Weichel
 
-## ウマ（50枚）
+## ウマ（55枚）
 
 - [Grevenbroich erntewagen.jpg](https://commons.wikimedia.org/wiki/File:Grevenbroich_erntewagen.jpg) — Public domain, Blonder1984
 - [Hello Ben-Nice to see carrots again-1 (20830553660).jpg](https://commons.wikimedia.org/wiki/File:Hello_Ben-Nice_to_see_carrots_again-1_(20830553660).jpg) — CC BY-SA 2.0, Sheba_Also 43,000 photos
@@ -889,8 +926,13 @@ derivative work: Hic et nunc (talk)
 - [Horse carriage, Quebec City, Canada.jpg](https://commons.wikimedia.org/wiki/File:Horse_carriage,_Quebec_City,_Canada.jpg) — CC BY-SA 4.0, Marc-Lautenbacher
 - [Horse portrait near Quebec City, Canada.jpg](https://commons.wikimedia.org/wiki/File:Horse_portrait_near_Quebec_City,_Canada.jpg) — CC BY-SA 4.0, Marc-Lautenbacher
 - [Horse tongue Life partner.jpg](https://commons.wikimedia.org/wiki/File:Horse_tongue_Life_partner.jpg) — CC0, Fwng3431
+- [Horse used as Transportation, Kliptown, Soweto.jpg](https://commons.wikimedia.org/wiki/File:Horse_used_as_Transportation,_Kliptown,_Soweto.jpg) — CC BY-SA 4.0, PhotoAfrica ( Ilan Ossendryver)
+- [Konikpferd - Schönerlinder Teiche.jpg](https://commons.wikimedia.org/wiki/File:Konikpferd_-_Sch%C3%B6nerlinder_Teiche.jpg) — CC BY-SA 4.0, FreelanderX65
+- [MPHN-PV-38 Equus.jpg](https://commons.wikimedia.org/wiki/File:MPHN-PV-38_Equus.jpg) — CC BY-SA 4.0, Provincial Museum of Natural History
+- [MPHN-PV-76 Equus.jpg](https://commons.wikimedia.org/wiki/File:MPHN-PV-76_Equus.jpg) — CC BY-SA 4.0, Provincial Museum of Natural History
+- [MUT-9846.jpg](https://commons.wikimedia.org/wiki/File:MUT-9846.jpg) — CC BY-SA 4.0, Wuselig
 
-## エミュー（50枚）
+## エミュー（55枚）
 
 - [,Ostrich and Emu.jpg](https://commons.wikimedia.org/wiki/File:,Ostrich_and_Emu.jpg) — CC BY 4.0, Khoshhat
 - [Bennett-Wallaby – Snow - Zurich Zoo 5.jpg](https://commons.wikimedia.org/wiki/File:Bennett-Wallaby_%E2%80%93_Snow_-_Zurich_Zoo_5.jpg) — CC BY-SA 4.0, Albinfo
@@ -942,6 +984,11 @@ derivative work: Hic et nunc (talk)
 - [Coffin Bay National Park Seven Mile Emus.jpg](https://commons.wikimedia.org/wiki/File:Coffin_Bay_National_Park_Seven_Mile_Emus.jpg) — CC BY-SA 4.0, Seaford16
 - [Donnelly River General Store, January 2023 01.jpg](https://commons.wikimedia.org/wiki/File:Donnelly_River_General_Store,_January_2023_01.jpg) — CC BY-SA 4.0, Calistemon
 - [Donnelly River General Store, January 2023 02.jpg](https://commons.wikimedia.org/wiki/File:Donnelly_River_General_Store,_January_2023_02.jpg) — CC BY-SA 4.0, Calistemon
+- [Donnelly River General Store, January 2023 03.jpg](https://commons.wikimedia.org/wiki/File:Donnelly_River_General_Store,_January_2023_03.jpg) — CC BY-SA 4.0, Calistemon
+- [Dromaius novaehollandiae, Port Campbell National Park 1.jpg](https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae,_Port_Campbell_National_Park_1.jpg) — CC BY-SA 2.0, fry_theonly
+- [Dromaius novaehollandiae (29619237017).jpg](https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(29619237017).jpg) — CC BY 2.0, Donald Hobern from Copenhagen, Denmark
+- [Dromaius novaehollandiae (head) Battersea Park Children's Zoo.jpg](https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_(head)_Battersea_Park_Children%27s_Zoo.jpg) — CC BY 2.0, William Warby
+- [Dromaius novaehollandiae - Maroparque 02.jpg](https://commons.wikimedia.org/wiki/File:Dromaius_novaehollandiae_-_Maroparque_02.jpg) — CC BY-SA 3.0, H. Zell
 
 ## エメラルドツリーボア（41枚）
 
@@ -1083,7 +1130,7 @@ Nut
 - [A. davidianus head.jpg](https://commons.wikimedia.org/wiki/File:A._davidianus_head.jpg) — CC BY-SA 4.0, Shu Chen Andrew A. Cunningham Gang Wei Jian Yang Zhiqiang Liang Jie Wang Minyao Wu Fang Yan Hanbin Xiao Xavier A. Harris
 - [A. davidianus jaw.jpg](https://commons.wikimedia.org/wiki/File:A._davidianus_jaw.jpg) — CC BY-SA 4.0, Egon Heiss, Nikolay Natchev, Michaela Gumpenberger, Anton Weissenbacher and Sam Van Wassenbergh
 
-## オオワシ（50枚）
+## オオワシ（54枚）
 
 - [Haliaeetus pelagicus, Maine, US imported from iNaturalist photo 305668745.jpg](https://commons.wikimedia.org/wiki/File:Haliaeetus_pelagicus,_Maine,_US_imported_from_iNaturalist_photo_305668745.jpg) — CC BY 4.0, (c) Matt Felperin, some rights reserved (CC BY)
 - [Haliaeetus pelagicus, Maine, US imported from iNaturalist photo 305668792.jpg](https://commons.wikimedia.org/wiki/File:Haliaeetus_pelagicus,_Maine,_US_imported_from_iNaturalist_photo_305668792.jpg) — CC BY 4.0, (c) Matt Felperin, some rights reserved (CC BY)
@@ -1135,6 +1182,10 @@ Nut
 - [オオワシ4.jpg](https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%AA%E3%83%AF%E3%82%B74.jpg) — CC BY 4.0, Tim
 - [オオワシ6.jpg](https://commons.wikimedia.org/wiki/File:%E3%82%AA%E3%82%AA%E3%83%AF%E3%82%B76.jpg) — CC BY 4.0, Tim
 - [Adult Steller's sea eagle fishing.jpg](https://commons.wikimedia.org/wiki/File:Adult_Steller%27s_sea_eagle_fishing.jpg) — CC BY-SA 4.0, Julie Edgley
+- [Eagle عقاب 01.jpg](https://commons.wikimedia.org/wiki/File:Eagle_%D8%B9%D9%82%D8%A7%D8%A8_01.jpg) — CC BY-SA 4.0, Mostafameraji
+- [Eagle عقاب 02.jpg](https://commons.wikimedia.org/wiki/File:Eagle_%D8%B9%D9%82%D8%A7%D8%A8_02.jpg) — CC BY-SA 4.0, Mostafameraji
+- [Eagle عقاب 04.jpg](https://commons.wikimedia.org/wiki/File:Eagle_%D8%B9%D9%82%D8%A7%D8%A8_04.jpg) — CC BY-SA 4.0, Mostafameraji
+- [Eagle عقاب 06.jpg](https://commons.wikimedia.org/wiki/File:Eagle_%D8%B9%D9%82%D8%A7%D8%A8_06.jpg) — CC BY-SA 4.0, Mostafameraji
 
 ## オガサワラオオコウモリ（3枚）
 
@@ -1192,7 +1243,7 @@ Nut
 - [Black nack crane By Stanzin (Stakpa).jpg](https://commons.wikimedia.org/wiki/File:Black_nack_crane_By_Stanzin_(Stakpa).jpg) — CC BY-SA 4.0, Stanzinnamgail
 - [Black necked crane at Hanle.jpg](https://commons.wikimedia.org/wiki/File:Black_necked_crane_at_Hanle.jpg) — CC BY-SA 4.0, Sumeetmoghe
 
-## オグロプレーリードッグ（50枚）
+## オグロプレーリードッグ（53枚）
 
 - [Badlands National Park, South Dakota - 49511713698.jpg](https://commons.wikimedia.org/wiki/File:Badlands_National_Park,_South_Dakota_-_49511713698.jpg) — CC BY-SA 2.0, John Manard
 - [Black-tailed praire dog, forestry farm.JPG](https://commons.wikimedia.org/wiki/File:Black-tailed_praire_dog,_forestry_farm.JPG) — CC BY-SA 3.0, Trekphiler
@@ -1248,8 +1299,11 @@ Ryan Kissinger
 - [Black-tailed prairie dog, Wingham Wildlife Park 4.jpg](https://commons.wikimedia.org/wiki/File:Black-tailed_prairie_dog,_Wingham_Wildlife_Park_4.jpg) — CC BY-SA 2.0, Keven Law from Los Angeles, USA
 - [Black-tailed prairie dog (AP4N1087 1) (21046765985).jpg](https://commons.wikimedia.org/wiki/File:Black-tailed_prairie_dog_(AP4N1087_1)_(21046765985).jpg) — CC BY 2.0, Alexandru Panoiu from Bucharest, Romania
 - [Black-tailed prairie dog at the Bergen County Zoo.jpg](https://commons.wikimedia.org/wiki/File:Black-tailed_prairie_dog_at_the_Bergen_County_Zoo.jpg) — CC0, FossilDS
+- [Black Tailed Prairie Dog Full Body Caprock Canyons SP Texas 2023.jpg](https://commons.wikimedia.org/wiki/File:Black_Tailed_Prairie_Dog_Full_Body_Caprock_Canyons_SP_Texas_2023.jpg) — CC BY 4.0, Larry D. Moore
+- [Black Tailed Prairie Dog Head Shot Caprock Canyons SP Texas 2023.jpg](https://commons.wikimedia.org/wiki/File:Black_Tailed_Prairie_Dog_Head_Shot_Caprock_Canyons_SP_Texas_2023.jpg) — CC BY 4.0, Larry D. Moore
+- [Black Tailed Prairie Dog Profile Caprock Canyons SP Texas 2023.jpg](https://commons.wikimedia.org/wiki/File:Black_Tailed_Prairie_Dog_Profile_Caprock_Canyons_SP_Texas_2023.jpg) — CC BY 4.0, Larry D. Moore
 
-## カイウサギ（50枚）
+## カイウサギ（53枚）
 
 - [6 aylık tavşan (2).jpg](https://commons.wikimedia.org/wiki/File:6_ayl%C4%B1k_tav%C5%9Fan_(2).jpg) — CC0, Lemon tart
 - [A brown domesticated rabbit.jpg](https://commons.wikimedia.org/wiki/File:A_brown_domesticated_rabbit.jpg) — CC BY-SA 4.0, Kippo44
@@ -1305,8 +1359,13 @@ Publicada por/Publish by:  Luis Miguel Bugallo Sánchez
 - [Coello GDFL000.JPG](https://commons.wikimedia.org/wiki/File:Coello_GDFL000.JPG) — CC BY-SA 3.0, Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)
 
 Publicada por/Publish by:  Luis Miguel Bugallo Sánchez
+- [Coello GDFL51.jpg](https://commons.wikimedia.org/wiki/File:Coello_GDFL51.jpg) — CC BY-SA 3.0, Luis Miguel Bugallo Sánchez (Lmbuga Commons)(Lmbuga Galipedia)
 
-## カバ（50枚）
+Publicada por/Publish by:  Luis Miguel Bugallo Sánchez
+- [Conejos en una conejera.jpg](https://commons.wikimedia.org/wiki/File:Conejos_en_una_conejera.jpg) — CC BY-SA 4.0, Camilo Gonzalez
+- [Coniglio d'angora su prato 1930.png](https://commons.wikimedia.org/wiki/File:Coniglio_d%27angora_su_prato_1930.png) — Public domain, Unknown authorUnknown author
+
+## カバ（52枚）
 
 - [048 Hippopotamus fight in the Serengeti National Park Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:048_Hippopotamus_fight_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg) — CC BY-SA 4.0, Giles Laurent
 - [117 Zoo de Barcelona, hipopòtam (Hippopotamus amphibius).jpg](https://commons.wikimedia.org/wiki/File:117_Zoo_de_Barcelona,_hipop%C3%B2tam_(Hippopotamus_amphibius).jpg) — CC BY-SA 4.0, Enric
@@ -1360,8 +1419,10 @@ Example:  © Ad
 - [Chajes at UPENN Lehmann Workshop (2019).jpg](https://commons.wikimedia.org/wiki/File:Chajes_at_UPENN_Lehmann_Workshop_(2019).jpg) — CC BY-SA 4.0, JHC1965
 - [Construção de Ponte - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Constru%C3%A7%C3%A3o_de_Ponte_-_panoramio.jpg) — CC BY 3.0, Rogério Melo
 - [Fire Viet.png](https://commons.wikimedia.org/wiki/File:Fire_Viet.png) — CC BY-SA 4.0, Ieatflower
+- [Four Worlds.jpg](https://commons.wikimedia.org/wiki/File:Four_Worlds.jpg) — CC BY-SA 4.0, Wxti.two
+- [Israel Safed Hebrew inscription none beside Him.JPG](https://commons.wikimedia.org/wiki/File:Israel_Safed_Hebrew_inscription_none_beside_Him.JPG) — CC BY-SA 4.0, Utilisateur:Djampa - User:Djampa
 
-## カヤネズミ（50枚）
+## カヤネズミ（51枚）
 
 - [Balancing Act1 (cropped).jpg](https://commons.wikimedia.org/wiki/File:Balancing_Act1_(cropped).jpg) — CC BY 2.0, Charlie Marshall
 - [Brehms thierleben, allgemeine kunde des thierreichs (8347048800).jpg](https://commons.wikimedia.org/wiki/File:Brehms_thierleben,_allgemeine_kunde_des_thierreichs_(8347048800).jpg) — Public domain, Alfred Brehm / Eduard Oscar Schmidt / Ernst Ludwig Taschenberg
@@ -1415,6 +1476,7 @@ Illustrated by Joseph Wolf.
 - [Harvest Mouse Balancing Act (54166525856) (cropped).jpg](https://commons.wikimedia.org/wiki/File:Harvest_Mouse_Balancing_Act_(54166525856)_(cropped).jpg) — CC BY 2.0, Charlie Marshall from Bristol UK, United Kingdom
 - [Harvest Mouse and Blossom.jpg](https://commons.wikimedia.org/wiki/File:Harvest_Mouse_and_Blossom.jpg) — CC BY 2.0, Charlie Marshall
 - [Harvest Mouse and Blossom (52839690533).jpg](https://commons.wikimedia.org/wiki/File:Harvest_Mouse_and_Blossom_(52839690533).jpg) — CC BY 2.0, Charlie Marshall from Bristol UK, United Kingdom
+- [Harvest Mouse and Spring Blossom.jpg](https://commons.wikimedia.org/wiki/File:Harvest_Mouse_and_Spring_Blossom.jpg) — CC BY 2.0, Charlie Marshall
 
 ## カラスバト（8枚）
 
@@ -1580,7 +1642,7 @@ Derivative work: MPF
 - [Girafes du Niger 08.jpg](https://commons.wikimedia.org/wiki/File:Girafes_du_Niger_08.jpg) — CC BY-SA 4.0, Barke11
 - [Giraffe - Parco faunistico le Cornelle.jpg](https://commons.wikimedia.org/wiki/File:Giraffe_-_Parco_faunistico_le_Cornelle.jpg) — CC BY-SA 4.0, Mannivu
 
-## キンケイ（50枚）
+## キンケイ（51枚）
 
 - [(1)Golden pheasant.jpg](https://commons.wikimedia.org/wiki/File:(1)Golden_pheasant.jpg) — CC BY-SA 4.0, Sardaka
 - [20171006145815 IMG 1206.jpg](https://commons.wikimedia.org/wiki/File:20171006145815_IMG_1206.jpg) — CC BY-SA 4.0, RAMKUMART93
@@ -1632,8 +1694,9 @@ Derivative work: MPF
 - [Gavin Newsom speaks with a CAL FIRE representative during the Kincade Fire.jpg](https://commons.wikimedia.org/wiki/File:Gavin_Newsom_speaks_with_a_CAL_FIRE_representative_during_the_Kincade_Fire.jpg) — Public domain, Government of California
 - [Golden Pheasant male RWD4.jpg](https://commons.wikimedia.org/wiki/File:Golden_Pheasant_male_RWD4.jpg) — CC BY-SA 3.0, DickDaniels  (http://theworldbirds.org/)
 - [Goldfasan.jpg](https://commons.wikimedia.org/wiki/File:Goldfasan.jpg) — CC0, Joe MiGo
+- [Guldfasan-2.jpg](https://commons.wikimedia.org/wiki/File:Guldfasan-2.jpg) — Public domain, This image was produced by me, David Castor (user:dcastor). The pictures I submit to the Wikipedia Project are released 
 
-## ギンケイ（50枚）
+## ギンケイ（54枚）
 
 - [2017-05-21 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (50997242172).jpg](https://commons.wikimedia.org/wiki/File:2017-05-21_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(50997242172).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2017-05-25 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (50905562917).jpg](https://commons.wikimedia.org/wiki/File:2017-05-25_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(50905562917).jpg) — CC BY-SA 2.0, Paul Korecky
@@ -1686,6 +1749,10 @@ derivative work: Donkey shot (talk)
 - [2017-05-21 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (50996428228).jpg](https://commons.wikimedia.org/wiki/File:2017-05-21_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(50996428228).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2017-05-21 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (50997242507).jpg](https://commons.wikimedia.org/wiki/File:2017-05-21_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(50997242507).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2017-05-21 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (51000681622).jpg](https://commons.wikimedia.org/wiki/File:2017-05-21_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(51000681622).jpg) — CC BY-SA 2.0, Paul Korecky
+- [2017-05-21 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (51000681977).jpg](https://commons.wikimedia.org/wiki/File:2017-05-21_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(51000681977).jpg) — CC BY-SA 2.0, Paul Korecky
+- [2017-08-13 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (48809557227).jpg](https://commons.wikimedia.org/wiki/File:2017-08-13_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(48809557227).jpg) — CC BY-SA 2.0, Paul Korecky
+- [2017-08-13 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (48815840526).jpg](https://commons.wikimedia.org/wiki/File:2017-08-13_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(48815840526).jpg) — CC BY-SA 2.0, Paul Korecky
+- [2017-08-13 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Chrysolophus amherstiae (48815991997).jpg](https://commons.wikimedia.org/wiki/File:2017-08-13_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Chrysolophus_amherstiae_(48815991997).jpg) — CC BY-SA 2.0, Paul Korecky
 
 ## クビワオオコウモリ（オリイオオコウモリ）（6枚）
 
@@ -1696,7 +1763,7 @@ derivative work: Donkey shot (talk)
 - [Pteropus dasymallus inopinatus 54678967.jpg](https://commons.wikimedia.org/wiki/File:Pteropus_dasymallus_inopinatus_54678967.jpg) — CC BY 4.0, Takaaki Hattori
 - [Pteropus dasymallus inopinatus in Japan 94123289.jpg](https://commons.wikimedia.org/wiki/File:Pteropus_dasymallus_inopinatus_in_Japan_94123289.jpg) — CC BY 4.0, Takaaki Hattori
 
-## クビワペッカリー（50枚）
+## クビワペッカリー（52枚）
 
 - [069 Collared peccary in Encontro das Águas State Park Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:069_Collared_peccary_in_Encontro_das_%C3%81guas_State_Park_Photo_by_Giles_Laurent.jpg) — CC BY-SA 4.0, Giles Laurent
 - [2011-365-65 I'm So Pretty - (5504481221).jpg](https://commons.wikimedia.org/wiki/File:2011-365-65_I%27m_So_Pretty_-_(5504481221).jpg) — CC BY 2.0, cogdogblog
@@ -1748,6 +1815,8 @@ derivative work: Donkey shot (talk)
 - [A javelina in a puddle of water (50615175447).jpg](https://commons.wikimedia.org/wiki/File:A_javelina_in_a_puddle_of_water_(50615175447).jpg) — CC BY 2.0, Saguaro National Park
 - [Abbey Road, Sedona Style - Javelinas Crossing Road in Sedona, Arizona.jpg](https://commons.wikimedia.org/wiki/File:Abbey_Road,_Sedona_Style_-_Javelinas_Crossing_Road_in_Sedona,_Arizona.jpg) — CC BY 4.0, Terrie Frankel
 - [Aravaipa Canyon Wilderness (15100934866).jpg](https://commons.wikimedia.org/wiki/File:Aravaipa_Canyon_Wilderness_(15100934866).jpg) — Public domain, Bureau  of Land Management
+- [Boar at Calafia.jpg](https://commons.wikimedia.org/wiki/File:Boar_at_Calafia.jpg) — CC BY-SA 4.0, Dicklyon
+- [Collared Peccaries.jpg](https://commons.wikimedia.org/wiki/File:Collared_Peccaries.jpg) — CC BY 2.0, Brian Gratwicke
 
 ## クマタカ（50枚）
 
@@ -1802,7 +1871,7 @@ derivative work: Donkey shot (talk)
 - [Nisaetus nanus 14787809.jpg](https://commons.wikimedia.org/wiki/File:Nisaetus_nanus_14787809.jpg) — CC BY 4.0, Dan Riskin
 - [Nisaetus nanus 171248681.jpg](https://commons.wikimedia.org/wiki/File:Nisaetus_nanus_171248681.jpg) — CC BY 4.0, ꦥꦤ꧀ꦗꦶꦒꦸꦱ꧀ꦠꦶꦄꦏ꧀ꦧꦂ
 
-## クロキツネザル（50枚）
+## クロキツネザル（54枚）
 
 - [Black Lemur (Eulemur macaco) male ... (30351050127).jpg](https://commons.wikimedia.org/wiki/File:Black_Lemur_(Eulemur_macaco)_male_..._(30351050127).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Black Lemur (Eulemur macaco) male ... (31415588238).jpg](https://commons.wikimedia.org/wiki/File:Black_Lemur_(Eulemur_macaco)_male_..._(31415588238).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
@@ -1854,6 +1923,10 @@ derivative work: Donkey shot (talk)
 - [Black Lemur Lemur.jpg](https://commons.wikimedia.org/wiki/File:Black_Lemur_Lemur.jpg) — CC BY-SA 2.0, VisitingMadagascar
 - [Black Lemur on a log 2.jpg](https://commons.wikimedia.org/wiki/File:Black_Lemur_on_a_log_2.jpg) — CC BY-SA 4.0, Kacper Malina
 - [Black Lemurs-in Madagascar.jpg](https://commons.wikimedia.org/wiki/File:Black_Lemurs-in_Madagascar.jpg) — CC BY-SA 3.0, Original uploader was Brocken Inaglory
+- [Black lemur (Eulemur macaco).jpg](https://commons.wikimedia.org/wiki/File:Black_lemur_(Eulemur_macaco).jpg) — CC BY-SA 4.0, Theo Kruse Burgers' Zoo
+- [Black lemur (Eulemur macaco) female.jpg](https://commons.wikimedia.org/wiki/File:Black_lemur_(Eulemur_macaco)_female.jpg) — CC BY-SA 4.0, Charles J. Sharp
+- [Black lemur (Eulemur macaco) female 2.jpg](https://commons.wikimedia.org/wiki/File:Black_lemur_(Eulemur_macaco)_female_2.jpg) — CC BY-SA 4.0, Charles J. Sharp
+- [Black lemur (Eulemur macaco) female 3.jpg](https://commons.wikimedia.org/wiki/File:Black_lemur_(Eulemur_macaco)_female_3.jpg) — CC BY-SA 4.0, Charles J. Sharp
 
 ## クロサイ（ヒガシクロサイ）（41枚）
 
@@ -1899,7 +1972,7 @@ derivative work: Donkey shot (talk)
 - [A male Luzon Hornbill gazes out the forest in the Philippines.jpg](https://commons.wikimedia.org/wiki/File:A_male_Luzon_Hornbill_gazes_out_the_forest_in_the_Philippines.jpg) — CC BY-SA 4.0, Luke Marcos Imbong
 - [A male Luzon Hornbill snacking on palm tree fruits.jpg](https://commons.wikimedia.org/wiki/File:A_male_Luzon_Hornbill_snacking_on_palm_tree_fruits.jpg) — CC BY-SA 4.0, Luke Marcos Imbong
 
-## クロシロエリマキキツネザル（50枚）
+## クロシロエリマキキツネザル（54枚）
 
 - [At Long Island Game Farm 2024 21.jpg](https://commons.wikimedia.org/wiki/File:At_Long_Island_Game_Farm_2024_21.jpg) — CC BY-SA 4.0, Photograph by Mike Peel (www.mikepeel.net).
 - [Black and white ruffed lemur (51484575409).jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_(51484575409).jpg) — CC0, Mathias Appel
@@ -1951,8 +2024,12 @@ derivative work: Donkey shot (talk)
 - [Black and white ruffed lemur - 51483878531.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51483878531.jpg) — CC0, Mathias Appel
 - [Black and white ruffed lemur - 51483878866.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51483878866.jpg) — CC0, Mathias Appel
 - [Black and white ruffed lemur - 51484082953.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51484082953.jpg) — CC0, Mathias Appel
+- [Black and white ruffed lemur - 51484598114.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51484598114.jpg) — CC0, Mathias Appel
+- [Black and white ruffed lemur - 51484802420.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51484802420.jpg) — CC0, Mathias Appel
+- [Black and white ruffed lemur - 51695040517.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51695040517.jpg) — CC0, Mathias Appel
+- [Black and white ruffed lemur - 51695065497.jpg](https://commons.wikimedia.org/wiki/File:Black_and_white_ruffed_lemur_-_51695065497.jpg) — CC0, Mathias Appel
 
-## ケープハイラックス（50枚）
+## ケープハイラックス（54枚）
 
 - [AIMG 3948 Wilhelma Klippschliefer am Abgrund.jpg](https://commons.wikimedia.org/wiki/File:AIMG_3948_Wilhelma_Klippschliefer_am_Abgrund.jpg) — CC BY-SA 4.0, Xocolatl
 - [Cavia capensis Pallas 1766.png](https://commons.wikimedia.org/wiki/File:Cavia_capensis_Pallas_1766.png) — Public domain, A. Schoumann
@@ -2004,8 +2081,12 @@ derivative work: Donkey shot (talk)
 - [Dassie3.jpg](https://commons.wikimedia.org/wiki/File:Dassie3.jpg) — CC BY-SA 3.0, Andreas Tusche
 - [Dassie4.jpg](https://commons.wikimedia.org/wiki/File:Dassie4.jpg) — CC BY-SA 3.0, Andreas Tusche
 - [Dassie (42960675524).jpg](https://commons.wikimedia.org/wiki/File:Dassie_(42960675524).jpg) — CC BY-SA 2.0, Chris Koerner from St. Louis, USA
+- [Dassie 2.jpg](https://commons.wikimedia.org/wiki/File:Dassie_2.jpg) — Public domain, Anthony Steele
+- [Dassie and bird on Table Mountain, Cape Town, South Africa 03.jpg](https://commons.wikimedia.org/wiki/File:Dassie_and_bird_on_Table_Mountain,_Cape_Town,_South_Africa_03.jpg) — CC BY-SA 4.0, Lovemedead
+- [Ein Gedi 16340 (11824234165).jpg](https://commons.wikimedia.org/wiki/File:Ein_Gedi_16340_(11824234165).jpg) — CC BY-SA 2.0, Sarah Murray from South Bend, IN, USA
+- [Ein Gedi 16344 (11824638024).jpg](https://commons.wikimedia.org/wiki/File:Ein_Gedi_16344_(11824638024).jpg) — CC BY-SA 2.0, Sarah Murray from South Bend, IN, USA
 
-## ケープペンギン（50枚）
+## ケープペンギン（55枚）
 
 - [AHI Treasures of Southern Africa 3-07 0689 N (567018526).jpg](https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_3-07_0689_N_(567018526).jpg) — CC BY-SA 2.0, Joe Ross from Lansing, Michigan
 - [A penguin at Boulders Beach on the Cape Peninsula, in Simon's Town, a suburb of Cape Town in the Western Cape province of South Africa IMG 0261.JPG](https://commons.wikimedia.org/wiki/File:A_penguin_at_Boulders_Beach_on_the_Cape_Peninsula,_in_Simon%27s_Town,_a_suburb_of_Cape_Town_in_the_Western_Cape_province_of_South_Africa_IMG_0261.JPG) — CC BY-SA 4.0, Deror Avi
@@ -2067,8 +2148,13 @@ Example:  © Ad
 - [A penguin at Boulders Beach on the Cape Peninsula, in Simon's Town, a suburb of Cape Town in the Western Cape province of South Africa IMG 0281.JPG](https://commons.wikimedia.org/wiki/File:A_penguin_at_Boulders_Beach_on_the_Cape_Peninsula,_in_Simon%27s_Town,_a_suburb_of_Cape_Town_in_the_Western_Cape_province_of_South_Africa_IMG_0281.JPG) — CC BY-SA 4.0, Deror Avi
 - [A penguin at Boulders Beach on the Cape Peninsula, in Simon's Town, a suburb of Cape Town in the Western Cape province of South Africa IMG 0287.JPG](https://commons.wikimedia.org/wiki/File:A_penguin_at_Boulders_Beach_on_the_Cape_Peninsula,_in_Simon%27s_Town,_a_suburb_of_Cape_Town_in_the_Western_Cape_province_of_South_Africa_IMG_0287.JPG) — CC BY-SA 4.0, Deror Avi
 - [African Penguin at Boulders Beach 1.jpg](https://commons.wikimedia.org/wiki/File:African_Penguin_at_Boulders_Beach_1.jpg) — CC BY-SA 2.0, shi zhao
+- [African Penguins at Boulders Beach (20).jpg](https://commons.wikimedia.org/wiki/File:African_Penguins_at_Boulders_Beach_(20).jpg) — CC BY-SA 4.0, Nurunnaby Chowdhury (Hasive)
+- [African Penguins at Boulders Beach (37).jpg](https://commons.wikimedia.org/wiki/File:African_Penguins_at_Boulders_Beach_(37).jpg) — CC BY-SA 4.0, Nurunnaby Chowdhury (Hasive)
+- [African penguin, Cape Town (P1050570) (cropped).jpg](https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(P1050570)_(cropped).jpg) — CC BY-SA 4.0, Matti Blume
+- [African penguin, Cape Town (P1050585).jpg](https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(P1050585).jpg) — CC BY-SA 4.0, Matti Blume
+- [African penguin, Cape Town ( 1050598).jpg](https://commons.wikimedia.org/wiki/File:African_penguin,_Cape_Town_(_1050598).jpg) — CC BY-SA 4.0, Matti Blume
 
-## コサンケイ（50枚）
+## コサンケイ（53枚）
 
 - [Bažant Edwardsův.jpg](https://commons.wikimedia.org/wiki/File:Ba%C5%BEant_Edwards%C5%AFv.jpg) — CC BY-SA 4.0, Václav Šilha
 - [Bažant Edwardsův 2.jpg](https://commons.wikimedia.org/wiki/File:Ba%C5%BEant_Edwards%C5%AFv_2.jpg) — CC BY-SA 4.0, Václav Šilha
@@ -2120,8 +2206,11 @@ Example:  © Ad
 - [Edwards's pheasant, Tennōji Zoo (32552751714).jpg](https://commons.wikimedia.org/wiki/File:Edwards%27s_pheasant,_Tenn%C5%8Dji_Zoo_(32552751714).jpg) — CC BY 2.0, Jin Kemoole
 - [Edwards's pheasant, Tennōji Zoo (32922058534).jpg](https://commons.wikimedia.org/wiki/File:Edwards%27s_pheasant,_Tenn%C5%8Dji_Zoo_(32922058534).jpg) — CC BY 2.0, Jin Kemoole
 - [Edwards's pheasant, Tennōji Zoo (33571059902).jpg](https://commons.wikimedia.org/wiki/File:Edwards%27s_pheasant,_Tenn%C5%8Dji_Zoo_(33571059902).jpg) — CC BY 2.0, Jin Kemoole
+- [Edwards's pheasant, Tennōji Zoo (33571061312).jpg](https://commons.wikimedia.org/wiki/File:Edwards%27s_pheasant,_Tenn%C5%8Dji_Zoo_(33571061312).jpg) — CC BY 2.0, Jin Kemoole
+- [Edwards's pheasant at the Toronto Zoo, July 30 2026.jpg](https://commons.wikimedia.org/wiki/File:Edwards%27s_pheasant_at_the_Toronto_Zoo,_July_30_2026.jpg) — CC BY-SA 4.0, Dillan Payne
+- [Gà lôi lam mào trắng.jpg](https://commons.wikimedia.org/wiki/File:G%C3%A0_l%C3%B4i_lam_m%C3%A0o_tr%E1%BA%AFng.jpg) — CC BY-SA 4.0, Khoitran1957
 
-## コシジロハゲワシ（50枚）
+## コシジロハゲワシ（55枚）
 
 - [AHI Treasures of Southern Africa 3-07 1688 N (688298032).jpg](https://commons.wikimedia.org/wiki/File:AHI_Treasures_of_Southern_Africa_3-07_1688_N_(688298032).jpg) — CC BY-SA 2.0, Joe Ross from Lansing, Michigan
 - [African Vulture 2.jpg](https://commons.wikimedia.org/wiki/File:African_Vulture_2.jpg) — CC BY 2.0, Tony Hisgett
@@ -2175,6 +2264,11 @@ Example:  © Ad
 - [Kruger Park White backed vulture.jpg](https://commons.wikimedia.org/wiki/File:Kruger_Park_White_backed_vulture.jpg) — CC BY-SA 4.0, Ad Meskens
 You are free to use this picture for any purpose as long as you credit its author, Ad Meskens.
 Example:  © Ad
+- [Vautour africain MHNT.jpg](https://commons.wikimedia.org/wiki/File:Vautour_africain_MHNT.jpg) — CC BY-SA 4.0, Didier Descouens
+- [Vulture eat gnu.jpg](https://commons.wikimedia.org/wiki/File:Vulture_eat_gnu.jpg) — CC BY-SA 4.0, Byrdyak
+- [White-backed Vulture, Gyps africanus, at Kgalagadi Transfrontier Park, Northern Cape, South Africa. (44346497180).jpg](https://commons.wikimedia.org/wiki/File:White-backed_Vulture,_Gyps_africanus,_at_Kgalagadi_Transfrontier_Park,_Northern_Cape,_South_Africa._(44346497180).jpg) — CC BY 2.0, Derek Keats from Johannesburg, South Africa
+- [White-backed Vulture (Gyps africanus) (32467673583).jpg](https://commons.wikimedia.org/wiki/File:White-backed_Vulture_(Gyps_africanus)_(32467673583).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
+- [White-backed Vulture (Gyps africanus) festing on impala carcass ... (54101216062).jpg](https://commons.wikimedia.org/wiki/File:White-backed_Vulture_(Gyps_africanus)_festing_on_impala_carcass_..._(54101216062).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 
 ## コジュケイ（43枚）
 
@@ -2222,7 +2316,7 @@ Example:  © Ad
 - [Mountain Bamboo-partridge ( Bambusicola fytchii) RWD.jpg](https://commons.wikimedia.org/wiki/File:Mountain_Bamboo-partridge_(_Bambusicola_fytchii)_RWD.jpg) — CC BY-SA 3.0, Dick Daniels (http://theworldbirds.org/)
 - [Mountain Bamboo Patridge.jpg](https://commons.wikimedia.org/wiki/File:Mountain_Bamboo_Patridge.jpg) — CC BY 2.0, Jason Thompson
 
-## コツメカワウソ（50枚）
+## コツメカワウソ（52枚）
 
 - [2017-08-11 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Aonyx cinereus (48920365226).jpg](https://commons.wikimedia.org/wiki/File:2017-08-11_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Aonyx_cinereus_(48920365226).jpg) — CC BY-SA 2.0, Paul Korecky
 - [A Little Otter (2740953563).jpg](https://commons.wikimedia.org/wiki/File:A_Little_Otter_(2740953563).jpg) — CC BY 2.0, Garry Knight from London, England
@@ -2274,8 +2368,10 @@ Example:  © Ad
 - [Belfast Zoo Otter.JPG](https://commons.wikimedia.org/wiki/File:Belfast_Zoo_Otter.JPG) — Public domain, Quichot
 - [Burgers' Zoo (20190622153955).jpg](https://commons.wikimedia.org/wiki/File:Burgers%27_Zoo_(20190622153955).jpg) — CC BY-SA 4.0, Robin van der Vliet
 - [Kaisergarten, Oberhausen, 04.05.2013 - panoramio.jpg](https://commons.wikimedia.org/wiki/File:Kaisergarten,_Oberhausen,_04.05.2013_-_panoramio.jpg) — CC BY-SA 3.0, Sebastian “sebrem” B…
+- [Kaisergarten, Oberhausen, 04.05.2013 - panoramio (1).jpg](https://commons.wikimedia.org/wiki/File:Kaisergarten,_Oberhausen,_04.05.2013_-_panoramio_(1).jpg) — CC BY-SA 3.0, Sebastian “sebrem” B…
+- [Kebun Binatang Surabaya.jpg](https://commons.wikimedia.org/wiki/File:Kebun_Binatang_Surabaya.jpg) — CC BY-SA 4.0, Sifaul Nietzsche
 
-## コハクチョウ（50枚）
+## コハクチョウ（52枚）
 
 - [Bewick's Swan, London Wetland Centre, Barnes, London - geograph.org.uk - 3204391.jpg](https://commons.wikimedia.org/wiki/File:Bewick%27s_Swan,_London_Wetland_Centre,_Barnes,_London_-_geograph.org.uk_-_3204391.jpg) — CC BY-SA 2.0, Christine Matthews
 - [Bewick's swan - Kleine zwaan - Cygnus bewickii.jpg](https://commons.wikimedia.org/wiki/File:Bewick%27s_swan_-_Kleine_zwaan_-_Cygnus_bewickii.jpg) — CC BY-SA 4.0, Bouke ten Cate
@@ -2327,8 +2423,10 @@ Example:  © Ad
 - [Bewick Swan 2 (6353878279).jpg](https://commons.wikimedia.org/wiki/File:Bewick_Swan_2_(6353878279).jpg) — CC BY 2.0, Tony Hisgett from Birmingham, UK
 - [Bewick on Water (12585892864).jpg](https://commons.wikimedia.org/wiki/File:Bewick_on_Water_(12585892864).jpg) — CC BY 2.0, Jacob  Spinks from Northamptonshire, England
 - [Bewick swan (Cygnus columbianus) (1).JPG](https://commons.wikimedia.org/wiki/File:Bewick_swan_(Cygnus_columbianus)_(1).JPG) — CC BY-SA 3.0, Ken Billington
+- [Bewicks.head.arp.jpg](https://commons.wikimedia.org/wiki/File:Bewicks.head.arp.jpg) — Public domain, Arpingstone
+- [Cygnus bewickii - WWT Slimbridge - DSCF5786.jpg](https://commons.wikimedia.org/wiki/File:Cygnus_bewickii_-_WWT_Slimbridge_-_DSCF5786.jpg) — CC BY-SA 4.0, Tadeusz Hare
 
-## コビトカバ（50枚）
+## コビトカバ（55枚）
 
 - ["Hexaprotodon liberiensis" adult male.jpg](https://commons.wikimedia.org/wiki/File:%22Hexaprotodon_liberiensis%22_adult_male.jpg) — Public domain, A. C. Tatarinov
 - [Badak air di Zoo Negara, Malaysia (2).JPG](https://commons.wikimedia.org/wiki/File:Badak_air_di_Zoo_Negara,_Malaysia_(2).JPG) — Public domain, Kerina yin at ms.wikipedia
@@ -2380,8 +2478,13 @@ Example:  © Ad
 - [Des hippopotames Fleuve Niger 01.jpg](https://commons.wikimedia.org/wiki/File:Des_hippopotames_Fleuve_Niger_01.jpg) — CC BY-SA 4.0, Abdoul Baki
 - [Des hippopotames du Fleuve Niger 02.jpg](https://commons.wikimedia.org/wiki/File:Des_hippopotames_du_Fleuve_Niger_02.jpg) — CC BY-SA 4.0, Abdoul Baki
 - [Mars the Pygmy Hippo Up Close at Tanganyika Wildlife Park.jpg](https://commons.wikimedia.org/wiki/File:Mars_the_Pygmy_Hippo_Up_Close_at_Tanganyika_Wildlife_Park.jpg) — CC BY-SA 4.0, Lschmidttwp
+- [Mars the Pygmy Hippo at Tanganyika Wildlife Park.jpg](https://commons.wikimedia.org/wiki/File:Mars_the_Pygmy_Hippo_at_Tanganyika_Wildlife_Park.jpg) — CC BY-SA 4.0, Lschmidttwp
+- [Mars the Pygmy Hippo in the water at Tanganyika Wildlife Park.jpg](https://commons.wikimedia.org/wiki/File:Mars_the_Pygmy_Hippo_in_the_water_at_Tanganyika_Wildlife_Park.jpg) — CC BY-SA 4.0, Lschmidttwp
+- [Mars the Pygmy Hippo open mouth at Tanganyika Wildlife Park.jpg](https://commons.wikimedia.org/wiki/File:Mars_the_Pygmy_Hippo_open_mouth_at_Tanganyika_Wildlife_Park.jpg) — CC BY-SA 4.0, Lschmidttwp
+- [Mars the pygmy hippo at Tanganyika Wildlife Park.jpg](https://commons.wikimedia.org/wiki/File:Mars_the_pygmy_hippo_at_Tanganyika_Wildlife_Park.jpg) — CC BY-SA 4.0, Lschmidttwp
+- [Moo Deng หมูเด้ง (2024-09-12) - img 01.jpg](https://commons.wikimedia.org/wiki/File:Moo_Deng_%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%80%E0%B8%94%E0%B9%89%E0%B8%87_(2024-09-12)_-_img_01.jpg) — CC BY 3.0, เรื่องเด่นทั่วไทย / MGR Online Video
 
-## コンドル（50枚）
+## コンドル（55枚）
 
 - [204 - Canyon de Colca - Condor des Andes - Juin 2010.JPG](https://commons.wikimedia.org/wiki/File:204_-_Canyon_de_Colca_-_Condor_des_Andes_-_Juin_2010.JPG) — CC BY-SA 3.0, Martin St-Amant (S23678)
 - [AVES CONVIVIENDO EN EL CAÑON DEL COLCA.jpg](https://commons.wikimedia.org/wiki/File:AVES_CONVIVIENDO_EN_EL_CA%C3%91ON_DEL_COLCA.jpg) — CC BY-SA 4.0, Brigitte Colque
@@ -2433,8 +2536,13 @@ Example:  © Ad
 - [D-AIAF AIRCRAFT Airbus A321-211 (1a).jpg](https://commons.wikimedia.org/wiki/File:D-AIAF_AIRCRAFT_Airbus_A321-211_(1a).jpg) — CC BY-SA 4.0, Sg1959
 - [D-AICG AIRCRAFT Airbus A320-212.jpg](https://commons.wikimedia.org/wiki/File:D-AICG_AIRCRAFT_Airbus_A320-212.jpg) — CC BY-SA 4.0, Sg1959
 - [D-AICG AIRCRAFT Airbus A320-212 (1).jpg](https://commons.wikimedia.org/wiki/File:D-AICG_AIRCRAFT_Airbus_A320-212_(1).jpg) — CC BY-SA 4.0, Sg1959
+- [D-AICH AIRCRAFT Airbus A320-212 (2).jpg](https://commons.wikimedia.org/wiki/File:D-AICH_AIRCRAFT_Airbus_A320-212_(2).jpg) — CC BY-SA 4.0, Sg1959
+- [D-AICI AIRCRAFT Airbus A320-212 (1a).jpg](https://commons.wikimedia.org/wiki/File:D-AICI_AIRCRAFT_Airbus_A320-212_(1a).jpg) — CC BY-SA 4.0, Sg1959
+- [D-AICI AIRCRAFT Airbus A320-212 (1c).jpg](https://commons.wikimedia.org/wiki/File:D-AICI_AIRCRAFT_Airbus_A320-212_(1c).jpg) — CC BY-SA 4.0, Sg1959
+- [D-AIWJ 1757414527 b282ef70-1.jpg](https://commons.wikimedia.org/wiki/File:D-AIWJ_1757414527_b282ef70-1.jpg) — CC BY-SA 4.0, Sg1959
+- [D-ANCZ AIRCRAFT Airbus A320-271N (1).jpg](https://commons.wikimedia.org/wiki/File:D-ANCZ_AIRCRAFT_Airbus_A320-271N_(1).jpg) — CC BY-SA 4.0, Sg1959
 
-## ジェフロイクモザル（50枚）
+## ジェフロイクモザル（53枚）
 
 - [16.01b.JRA.jpg](https://commons.wikimedia.org/wiki/File:16.01b.JRA.jpg) — CC BY-SA 3.0, Joxerra aihartza
 - [Ateles geoffroyi 253095166.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_253095166.jpg) — CC0, Zygy
@@ -2486,8 +2594,11 @@ Example:  © Ad
 - [Ateles geoffroyi 210986461.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_210986461.jpg) — CC0, Thomas Hirsch
 - [Ateles geoffroyi 210986524.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_210986524.jpg) — CC0, Thomas Hirsch
 - [Ateles geoffroyi 210986563.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_210986563.jpg) — CC0, Thomas Hirsch
+- [Ateles geoffroyi 216610095.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_216610095.jpg) — CC0, Thomas Hirsch
+- [Ateles geoffroyi 247721550.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_247721550.jpg) — CC BY 4.0, Roger A. Morales-Flores
+- [Ateles geoffroyi 357732775.jpg](https://commons.wikimedia.org/wiki/File:Ateles_geoffroyi_357732775.jpg) — CC BY 4.0, Juan Rafael Rodríguez Razgado
 
-## シジュウカラガン（50枚）
+## シジュウカラガン（53枚）
 
 - ["Richardson's" Cackling Goose, Walker, MI, September 4, 2005 (6484963983).jpg](https://commons.wikimedia.org/wiki/File:%22Richardson%27s%22_Cackling_Goose,_Walker,_MI,_September_4,_2005_(6484963983).jpg) — CC BY 2.0, Caleb Putnam
 - [016 - CACKLING GOOSE (3-16-07) leucopareia, sloco, ca (1) (8708303070).jpg](https://commons.wikimedia.org/wiki/File:016_-_CACKLING_GOOSE_(3-16-07)_leucopareia,_sloco,_ca_(1)_(8708303070).jpg) — CC0, ALAN SCHMIERER
@@ -2539,8 +2650,11 @@ Example:  © Ad
 - [20240614 gosling wethersfield cove PD200507.jpg](https://commons.wikimedia.org/wiki/File:20240614_gosling_wethersfield_cove_PD200507.jpg) — CC BY-SA 4.0, Paul Danese
 - [20240727 canada goose beaver brook open space PD207966.jpg](https://commons.wikimedia.org/wiki/File:20240727_canada_goose_beaver_brook_open_space_PD207966.jpg) — CC BY-SA 4.0, Paul Danese
 - [20240727 canada goose beaver brook open space PD207974.jpg](https://commons.wikimedia.org/wiki/File:20240727_canada_goose_beaver_brook_open_space_PD207974.jpg) — CC BY-SA 4.0, Paul Danese
+- [20240817 canada goose beaver brook open space PD200725.jpg](https://commons.wikimedia.org/wiki/File:20240817_canada_goose_beaver_brook_open_space_PD200725.jpg) — CC BY-SA 4.0, Paul Danese
+- [20241123 canada goose cedar hill cemetery PD204286.jpg](https://commons.wikimedia.org/wiki/File:20241123_canada_goose_cedar_hill_cemetery_PD204286.jpg) — CC BY-SA 4.0, Paul Danese
+- [20241123 canada goose cedar hill cemetery PD204303.jpg](https://commons.wikimedia.org/wiki/File:20241123_canada_goose_cedar_hill_cemetery_PD204303.jpg) — CC BY-SA 4.0, Paul Danese
 
-## シマスカンク（50枚）
+## シマスカンク（55枚）
 
 - [Cokeville Meadows National Wildlife Refuge (12910473183).jpg](https://commons.wikimedia.org/wiki/File:Cokeville_Meadows_National_Wildlife_Refuge_(12910473183).jpg) — CC BY 2.0, USFWS Mountain-Prairie
 - [Daniel P. Mannix - The Outcasts - dustjacket by Leonard Shortall - 1965.jpg](https://commons.wikimedia.org/wiki/File:Daniel_P._Mannix_-_The_Outcasts_-_dustjacket_by_Leonard_Shortall_-_1965.jpg) — Public domain, Leonard Shortall
@@ -2594,6 +2708,11 @@ Ryan Kissinger
 - [2023-05-23 18 46 48 Skunk in the forest within Ann M. Banchoff Park in the Mountainview section of Ewing Township, Mercer County, New Jersey.jpg](https://commons.wikimedia.org/wiki/File:2023-05-23_18_46_48_Skunk_in_the_forest_within_Ann_M._Banchoff_Park_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg) — CC BY-SA 4.0, Famartin
 - [A dead Porcupine that's actually a skunk! (3749989173).jpg](https://commons.wikimedia.org/wiki/File:A_dead_Porcupine_that%27s_actually_a_skunk!_(3749989173).jpg) — CC BY-SA 2.0, Leonora (Ellie) Enking from East Preston, United Kingdom
 - [American types of animal life (1894) (18135318226).jpg](https://commons.wikimedia.org/wiki/File:American_types_of_animal_life_(1894)_(18135318226).jpg) — No restrictions, Internet Archive Book Images
+- [Annual report (7506929390).jpg](https://commons.wikimedia.org/wiki/File:Annual_report_(7506929390).jpg) — Public domain, New York (State).
+- [Baby skunk Sonic.jpg](https://commons.wikimedia.org/wiki/File:Baby_skunk_Sonic.jpg) — CC BY 2.0, oswaldo
+- [Back of striped skunk mephitis mephitis.jpg](https://commons.wikimedia.org/wiki/File:Back_of_striped_skunk_mephitis_mephitis.jpg) — Public domain, Collins John, U.S. Fish and Wildlife Service
+- [Histoire naturelle, générale et particulière (microforme) (1770) (20011708644).jpg](https://commons.wikimedia.org/wiki/File:Histoire_naturelle,_g%C3%A9n%C3%A9rale_et_particuli%C3%A8re_(microforme)_(1770)_(20011708644).jpg) — No restrictions, Internet Archive Book Images
+- [Iconographie du règne animal de G. Cuvier, ou, Représentation d'après nature de l'une des espèces les plus et souvent non encore figurées de chaque genre d'animaux - avec un texte descriptif mis au (14804887063).jpg](https://commons.wikimedia.org/wiki/File:Iconographie_du_r%C3%A8gne_animal_de_G._Cuvier,_ou,_Repr%C3%A9sentation_d%27apr%C3%A8s_nature_de_l%27une_des_esp%C3%A8ces_les_plus_et_souvent_non_encore_figur%C3%A9es_de_chaque_genre_d%27animaux_-_avec_un_texte_descriptif_mis_au_(14804887063).jpg) — No restrictions, Internet Archive Book Images
 
 ## ショウガラゴ（42枚）
 
@@ -2643,7 +2762,7 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Greater Bush Baby.jpg](https://commons.wikimedia.org/wiki/File:Greater_Bush_Baby.jpg) — CC BY-SA 3.0, Buecherfresser at German Wikipedia
 - [Lesser Galago (Galago moholi) coming to drink ... (33264684981).jpg](https://commons.wikimedia.org/wiki/File:Lesser_Galago_(Galago_moholi)_coming_to_drink_..._(33264684981).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 
-## シラコバト（50枚）
+## シラコバト（53枚）
 
 - [2017-05-10 Streptopelia decaocto, Plovdiv, Bulgaria 1.jpg](https://commons.wikimedia.org/wiki/File:2017-05-10_Streptopelia_decaocto,_Plovdiv,_Bulgaria_1.jpg) — CC BY-SA 4.0, george7cal
 - [20210924 Streptopelia decaocto.jpg](https://commons.wikimedia.org/wiki/File:20210924_Streptopelia_decaocto.jpg) — CC BY-SA 4.0, Cezar Popescu
@@ -2695,8 +2814,11 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Горлица-standard.jpg](https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%BB%D0%B8%D1%86%D0%B0-standard.jpg) — CC BY-SA 4.0, Денис Пронин 57
 - [0 Streptopelia decaocto.jpg](https://commons.wikimedia.org/wiki/File:0_Streptopelia_decaocto.jpg) — CC BY 4.0, Ligocsicnarf89
 - [A Eurasian collared dove (Streptopelia decaocto) on a stone structure.jpg](https://commons.wikimedia.org/wiki/File:A_Eurasian_collared_dove_(Streptopelia_decaocto)_on_a_stone_structure.jpg) — CC BY-SA 4.0, Godwin Borg
+- [Arc-lès-Gray (Haute-Saône) Nature tourterelle hdsr VLux5 tl0.jpg](https://commons.wikimedia.org/wiki/File:Arc-l%C3%A8s-Gray_(Haute-Sa%C3%B4ne)_Nature_tourterelle_hdsr_VLux5_tl0.jpg) — CC BY 4.0, Hyppolyte de Saint-Rambert
+- [CollaredDoveLisburn.JPG](https://commons.wikimedia.org/wiki/File:CollaredDoveLisburn.JPG) — CC BY-SA 4.0, Notafly
+- [Collared Dove.jpg](https://commons.wikimedia.org/wiki/File:Collared_Dove.jpg) — CC BY-SA 2.5, Andreas Trepte
 
-## シロテテナガザル（50枚）
+## シロテテナガザル（51枚）
 
 - [2017-07-09 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Hylobates lar (49490553963).jpg](https://commons.wikimedia.org/wiki/File:2017-07-09_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Hylobates_lar_(49490553963).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2018-05-20 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Hylobates lar (48056759112).jpg](https://commons.wikimedia.org/wiki/File:2018-05-20_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Hylobates_lar_(48056759112).jpg) — CC BY-SA 2.0, Paul Korecky
@@ -2748,6 +2870,7 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [2018-05-20 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Hylobates lar (48056758972).jpg](https://commons.wikimedia.org/wiki/File:2018-05-20_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Hylobates_lar_(48056758972).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2021-07-08 Opel-Zoo 284.jpg](https://commons.wikimedia.org/wiki/File:2021-07-08_Opel-Zoo_284.jpg) — CC BY-SA 4.0, Geoprofi Lars
 - [2024-08-30 11 47 49 White-handed gibbons at the Philadelphia Zoo in Philadelphia, Pennsylvania.jpg](https://commons.wikimedia.org/wiki/File:2024-08-30_11_47_49_White-handed_gibbons_at_the_Philadelphia_Zoo_in_Philadelphia,_Pennsylvania.jpg) — CC BY-SA 4.0, Famartin
+- [Anthropogenie; oder, Entwickelungs-geschichte des Menschen (1910) (19181746460).jpg](https://commons.wikimedia.org/wiki/File:Anthropogenie;_oder,_Entwickelungs-geschichte_des_Menschen_(1910)_(19181746460).jpg) — No restrictions, Internet Archive Book Images
 
 ## シロフクロウ（34枚）
 
@@ -2786,7 +2909,7 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Snowy owl sax-zim bog 2.17.24 DSC 2039-topaz-denoiseraw.jpg](https://commons.wikimedia.org/wiki/File:Snowy_owl_sax-zim_bog_2.17.24_DSC_2039-topaz-denoiseraw.jpg) — CC BY 2.0, lwolfartist
 - [SNOWY OWL, Canada.jpg](https://commons.wikimedia.org/wiki/File:SNOWY_OWL,_Canada.jpg) — CC BY-SA 4.0, Peter K Burian
 
-## スンダスローロリス（50枚）
+## スンダスローロリス（53枚）
 
 - [Captive N. bengalensis from Laos with 6-week baby.JPG](https://commons.wikimedia.org/wiki/File:Captive_N._bengalensis_from_Laos_with_6-week_baby.JPG) — CC BY-SA 3.0, Helena Snyder
 - [Em - Nycticebus coucang - 3.jpg](https://commons.wikimedia.org/wiki/File:Em_-_Nycticebus_coucang_-_3.jpg) — CC BY-SA 4.0, Emőke Dénes
@@ -2838,8 +2961,11 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Kukang sunda di aliran listrik.jpg](https://commons.wikimedia.org/wiki/File:Kukang_sunda_di_aliran_listrik.jpg) — CC BY-SA 4.0, Denny Skeep
 - [Kukang sunda di sebuah alat di jalur listrik.jpg](https://commons.wikimedia.org/wiki/File:Kukang_sunda_di_sebuah_alat_di_jalur_listrik.jpg) — CC BY-SA 4.0, Denny Skeep
 - [Memanjat Pohon.jpg](https://commons.wikimedia.org/wiki/File:Memanjat_Pohon.jpg) — CC BY-SA 4.0, Jefri Tarigan
+- [Merangkak.jpg](https://commons.wikimedia.org/wiki/File:Merangkak.jpg) — CC BY-SA 4.0, Jefri Tarigan
+- [Nycticebus coucang, the Sunda Slow Loris (11662803076).jpg](https://commons.wikimedia.org/wiki/File:Nycticebus_coucang,_the_Sunda_Slow_Loris_(11662803076).jpg) — CC BY 2.0, Dick Culbert from Gibsons, B.C., Canada
+- [Nycticebus coucang 001.jpg](https://commons.wikimedia.org/wiki/File:Nycticebus_coucang_001.jpg) — CC BY-SA 3.0, David Haring / Duke Lemur Center
 
-## ゼニガタアザラシ（50枚）
+## ゼニガタアザラシ（55枚）
 
 - [020 Wild harbor seal at Jökulsárlón (Iceland) Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:020_Wild_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg) — CC BY-SA 4.0, Giles Laurent
 - [021 Wild smiling harbor seal at Jökulsárlón (Iceland) Photo by Giles Laurent.jpg](https://commons.wikimedia.org/wiki/File:021_Wild_smiling_harbor_seal_at_J%C3%B6kuls%C3%A1rl%C3%B3n_(Iceland)_Photo_by_Giles_Laurent.jpg) — CC BY-SA 4.0, Giles Laurent
@@ -2891,6 +3017,11 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Seehunde auf einer Sandbank 01.jpg](https://commons.wikimedia.org/wiki/File:Seehunde_auf_einer_Sandbank_01.jpg) — CC BY 4.0, SimonWaldherr
 - [Seehunde auf einer Sandbank 02.jpg](https://commons.wikimedia.org/wiki/File:Seehunde_auf_einer_Sandbank_02.jpg) — CC BY 4.0, SimonWaldherr
 - [Seehunde auf einer Sandbank 03.jpg](https://commons.wikimedia.org/wiki/File:Seehunde_auf_einer_Sandbank_03.jpg) — CC BY 4.0, SimonWaldherr
+- [Seehunde auf einer Sandbank 04.jpg](https://commons.wikimedia.org/wiki/File:Seehunde_auf_einer_Sandbank_04.jpg) — CC BY 4.0, SimonWaldherr
+- [20200526 Phoca vitulina 02.jpg](https://commons.wikimedia.org/wiki/File:20200526_Phoca_vitulina_02.jpg) — CC BY 4.0, Flocci Nivis
+- [A young common seal at Mablethorpe Seal Sanctuary in 2017.jpg](https://commons.wikimedia.org/wiki/File:A_young_common_seal_at_Mablethorpe_Seal_Sanctuary_in_2017.jpg) — CC BY-SA 4.0, Regularuk
+- [Berck Baie de Somme Phoca vitulina hdsr 1DMkIV 011.jpg](https://commons.wikimedia.org/wiki/File:Berck_Baie_de_Somme_Phoca_vitulina_hdsr_1DMkIV_011.jpg) — CC BY 4.0, Hyppolyte de Saint-Rambert
+- [Berck Baie de Somme Phoca vitulina hdsr 1DMkIV 014.jpg](https://commons.wikimedia.org/wiki/File:Berck_Baie_de_Somme_Phoca_vitulina_hdsr_1DMkIV_014.jpg) — CC BY 4.0, Hyppolyte de Saint-Rambert
 
 ## ダルマガエル（トウキョウダルマガエル）（39枚）
 
@@ -2934,7 +3065,7 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Teichfrosch (Garten) 05.jpg](https://commons.wikimedia.org/wiki/File:Teichfrosch_(Garten)_05.jpg) — CC BY-SA 4.0, Georgfotoart
 - [Teichfrosch (Juni 2024).jpg](https://commons.wikimedia.org/wiki/File:Teichfrosch_(Juni_2024).jpg) — CC0, Romzig
 
-## タンチョウ（50枚）
+## タンチョウ（53枚）
 
 - [Grus japonensis, Tanchozuru Nature Park, 2005-10-06.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis,_Tanchozuru_Nature_Park,_2005-10-06.jpg) — CC BY-SA 4.0, Alankang
 - [Grus japonensis-tokyosealifepark-2019-1-8.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis-tokyosealifepark-2019-1-8.jpg) — CC BY 4.0, Nesnad
@@ -2986,6 +3117,9 @@ Socilinnnne de Bordeaux. Bulletin d'histoire naturelle de la Socilinnnne de Bord
 - [Grus japonensis 102480624.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480624.jpg) — CC BY 4.0, Christoph Moning
 - [Grus japonensis 102480695.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480695.jpg) — CC BY 4.0, Christoph Moning
 - [Grus japonensis 102480722.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480722.jpg) — CC BY 4.0, Christoph Moning
+- [Grus japonensis 102480851.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480851.jpg) — CC BY 4.0, Christoph Moning
+- [Grus japonensis 102480896.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480896.jpg) — CC BY 4.0, Christoph Moning
+- [Grus japonensis 102480906.jpg](https://commons.wikimedia.org/wiki/File:Grus_japonensis_102480906.jpg) — CC BY 4.0, Christoph Moning
 
 ## ツキノワグマ（ニホンツキノワグマ）（41枚）
 
@@ -3087,7 +3221,7 @@ japanbearandforestsociety
 - [Orycteropus afer 01 MWNH 147.JPG](https://commons.wikimedia.org/wiki/File:Orycteropus_afer_01_MWNH_147.JPG) — CC BY-SA 3.0, Klaus Rassinger und Gerhard Cammerer, Museum Wiesbaden
 - [Orycteropus afer I.jpg](https://commons.wikimedia.org/wiki/File:Orycteropus_afer_I.jpg) — CC0, Kelly Abram
 
-## デマレルーセットオオコウモリ（50枚）
+## デマレルーセットオオコウモリ（54枚）
 
 - [Leschenault's rousette Fulvous Fruit Bat Sikkim India.jpg](https://commons.wikimedia.org/wiki/File:Leschenault%27s_rousette_Fulvous_Fruit_Bat_Sikkim_India.jpg) — CC BY-SA 4.0, Dibyendu Ash
 - [Naturalis Biodiversity Center - RMNH.MAM.14938.b reg - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.14938.b_reg_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
@@ -3139,8 +3273,12 @@ japanbearandforestsociety
 - [Naturalis Biodiversity Center - RMNH.MAM.15001.b gen - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15001.b_gen_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
 - [Naturalis Biodiversity Center - RMNH.MAM.15001.b reg - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15001.b_reg_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
 - [Naturalis Biodiversity Center - RMNH.MAM.15002.b gen - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15002.b_gen_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
+- [Naturalis Biodiversity Center - RMNH.MAM.15002.b reg - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15002.b_reg_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
+- [Naturalis Biodiversity Center - RMNH.MAM.15003.b gen - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15003.b_gen_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
+- [Naturalis Biodiversity Center - RMNH.MAM.15003.b reg - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15003.b_reg_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
+- [Naturalis Biodiversity Center - RMNH.MAM.15192.b gen - Rousettus leschenaultii shortridgei - skin.jpeg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center_-_RMNH.MAM.15192.b_gen_-_Rousettus_leschenaultii_shortridgei_-_skin.jpeg) — CC0
 
-## テンジクネズミ（モルモット）（50枚）
+## テンジクネズミ（モルモット）（53枚）
 
 - [Acure en el Zoológico de Paraguaná.jpg](https://commons.wikimedia.org/wiki/File:Acure_en_el_Zool%C3%B3gico_de_Paraguan%C3%A1.jpg) — CC0, Faunaram
 - [American Crested Guinea Pig.jpg](https://commons.wikimedia.org/wiki/File:American_Crested_Guinea_Pig.jpg) — CC0, AnthonyW1254
@@ -3194,6 +3332,9 @@ Ryan Kissinger
 - [Cattle tyrant (Machetornis rixosa) on Capybara.jpg](https://commons.wikimedia.org/wiki/File:Cattle_tyrant_(Machetornis_rixosa)_on_Capybara.jpg) — CC BY-SA 4.0, Charles J. Sharp
 - [Cavia Kerala 2014 P3.jpg](https://commons.wikimedia.org/wiki/File:Cavia_Kerala_2014_P3.jpg) — CC BY-SA 4.0, Vis M
 - [Cavia porcellus on bed.jpg](https://commons.wikimedia.org/wiki/File:Cavia_porcellus_on_bed.jpg) — CC BY-SA 4.0, Rex tremendae majestatis
+- [Cavia porcellus resting.jpg](https://commons.wikimedia.org/wiki/File:Cavia_porcellus_resting.jpg) — CC BY-SA 4.0, Rex tremendae majestatis
+- [Colourful guinea pigs domesticated.jpg](https://commons.wikimedia.org/wiki/File:Colourful_guinea_pigs_domesticated.jpg) — CC BY-SA 4.0, Rex tremendae majestatis
+- [Cute guinea pig domesticated.jpg](https://commons.wikimedia.org/wiki/File:Cute_guinea_pig_domesticated.jpg) — CC BY-SA 4.0, Rex tremendae majestatis
 
 ## トウキョウサンショウウオ（34枚）
 
@@ -3232,7 +3373,7 @@ Ryan Kissinger
 - [Hynobius notialis 1523232.jpg](https://commons.wikimedia.org/wiki/File:Hynobius_notialis_1523232.jpg) — CC BY 4.0, Kim, Hyun-tae
 - [Hynobius notialis 2814886.jpg](https://commons.wikimedia.org/wiki/File:Hynobius_notialis_2814886.jpg) — CC BY 4.0, Kim, Hyun-tae
 
-## トラ（スマトラトラ）（50枚）
+## トラ（スマトラトラ）（55枚）
 
 - [Awkward moment of a Tiger (cropped).jpg](https://commons.wikimedia.org/wiki/File:Awkward_moment_of_a_Tiger_(cropped).jpg) — CC BY-SA 4.0, Maruf24
 - [Berlin Tierpark lub 2025-09-13 img03 Sumatra-Tiger.jpg](https://commons.wikimedia.org/wiki/File:Berlin_Tierpark_lub_2025-09-13_img03_Sumatra-Tiger.jpg) — CC BY 4.0, Lukas Beck
@@ -3284,8 +3425,13 @@ Ryan Kissinger
 - [East Croydon station MMB 17.jpg](https://commons.wikimedia.org/wiki/File:East_Croydon_station_MMB_17.jpg) — CC BY-SA 3.0, mattbuck (category)
 - [East Croydon station MMB 20 2530.jpg](https://commons.wikimedia.org/wiki/File:East_Croydon_station_MMB_20_2530.jpg) — CC BY-SA 3.0, mattbuck (category)
 - [East Croydon station MMB 22 2551.jpg](https://commons.wikimedia.org/wiki/File:East_Croydon_station_MMB_22_2551.jpg) — CC BY-SA 3.0, mattbuck (category)
+- [Hafeninsel Stralsund mit Blick auf Nikolaikirche.jpg](https://commons.wikimedia.org/wiki/File:Hafeninsel_Stralsund_mit_Blick_auf_Nikolaikirche.jpg) — CC0, Strubbl
+- [Hansagymnasium vom Strelasund aus 2006-09-30.jpg](https://commons.wikimedia.org/wiki/File:Hansagymnasium_vom_Strelasund_aus_2006-09-30.jpg) — CC BY-SA 4.0, Strubbl
+- [Kleinschmiedstraße in Richtung Nikolaikirche Stralsund 2006-07-13.jpg](https://commons.wikimedia.org/wiki/File:Kleinschmiedstra%C3%9Fe_in_Richtung_Nikolaikirche_Stralsund_2006-07-13.jpg) — CC BY-SA 4.0, Strubbl
+- [Kunstwerk Durchblick auf dem Gelände Berufsförderungswerk Stralsund 2004-11-02.jpg](https://commons.wikimedia.org/wiki/File:Kunstwerk_Durchblick_auf_dem_Gel%C3%A4nde_Berufsf%C3%B6rderungswerk_Stralsund_2004-11-02.jpg) — CC BY-SA 4.0, Strubbl
+- [Ossenreyerstraße Höhe Jesske Stralsund in Blickrichtung Süden 2022-11-27.jpg](https://commons.wikimedia.org/wiki/File:Ossenreyerstra%C3%9Fe_H%C3%B6he_Jesske_Stralsund_in_Blickrichtung_S%C3%BCden_2022-11-27.jpg) — CC BY-SA 4.0, Strubbl
 
-## ニシアフリカコガタワニ（50枚）
+## ニシアフリカコガタワニ（54枚）
 
 - [African Dwarf Crocodile in Higashiyama Zoo, Tashiro-cho Chikusa Ward Nagoya 2018.jpg](https://commons.wikimedia.org/wiki/File:African_Dwarf_Crocodile_in_Higashiyama_Zoo,_Tashiro-cho_Chikusa_Ward_Nagoya_2018.jpg) — CC BY-SA 4.0, Tomio344456
 - [Breedvoorhoofdkrokodil (41389358971).jpg](https://commons.wikimedia.org/wiki/File:Breedvoorhoofdkrokodil_(41389358971).jpg) — CC BY-SA 2.0, Eric de Redelijkheid from Utrecht, Netherlands
@@ -3337,8 +3483,12 @@ Ryan Kissinger
 - [Dentition crocodile nain 2.JPG](https://commons.wikimedia.org/wiki/File:Dentition_crocodile_nain_2.JPG) — CC BY-SA 3.0, Thesupermat
 - [Dwarf Crocodile (Osteolaemus tetraspis).jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_(Osteolaemus_tetraspis).jpg) — CC BY-SA 4.0, Bloopityboop
 - [Dwarf Crocodile (Osteolaemus tetraspis) 2.jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_(Osteolaemus_tetraspis)_2.jpg) — CC BY-SA 4.0, Bloopityboop
+- [Dwarf Crocodile (Osteolaemus tetraspis) 3.jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_(Osteolaemus_tetraspis)_3.jpg) — CC BY-SA 4.0, Bloopityboop
+- [Dwarf Crocodile (Osteolaemus tetraspis) 4.jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_(Osteolaemus_tetraspis)_4.jpg) — CC BY-SA 4.0, Bloopityboop
+- [Dwarf Crocodile - Ankasa - Ghana 14 S4E1987 (16203819095).jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_-_Ankasa_-_Ghana_14_S4E1987_(16203819095).jpg) — CC BY-SA 2.0, Francesco Veronesi from Italy
+- [Dwarf Crocodile 01.jpg](https://commons.wikimedia.org/wiki/File:Dwarf_Crocodile_01.jpg) — CC BY-SA 4.0, OkandaLizette
 
-## ニシゴリラ（ニシローランドゴリラ）（50枚）
+## ニシゴリラ（ニシローランドゴリラ）（51枚）
 
 - [11 fatou zooberlin oktober2019.jpg](https://commons.wikimedia.org/wiki/File:11_fatou_zooberlin_oktober2019.jpg) — CC BY-SA 4.0, Iwon Blum
 - [1 fatou zooberlin oktober2019.jpg](https://commons.wikimedia.org/wiki/File:1_fatou_zooberlin_oktober2019.jpg) — CC BY-SA 4.0, Iwon Blum
@@ -3390,6 +3540,7 @@ Ryan Kissinger
 - [Gorilla Male perspective 5.jpg](https://commons.wikimedia.org/wiki/File:Gorilla_Male_perspective_5.jpg) — CC BY-SA 4.0, Didier Descouens
 - [Gorilla Profile (17997840570).jpg](https://commons.wikimedia.org/wiki/File:Gorilla_Profile_(17997840570).jpg) — CC BY 2.0, Charlie Marshall from Bristol UK, United Kingdom
 - [Gorilla Thinker.jpg](https://commons.wikimedia.org/wiki/File:Gorilla_Thinker.jpg) — CC BY 2.0, Jim Bowen
+- [Gorilla gorilla & Gorilla beringei.jpg](https://commons.wikimedia.org/wiki/File:Gorilla_gorilla_%26_Gorilla_beringei.jpg) — CC BY-SA 4.0, Clément BardotAzurfrog
 
 ## ヒガシニホンアマガエル（41枚）
 
@@ -3464,7 +3615,7 @@ Ryan Kissinger
 - [馬毛島の湿地.jpg](https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E6%AF%9B%E5%B3%B6%E3%81%AE%E6%B9%BF%E5%9C%B0.jpg) — CC0, Ffish.asia
 - [Murata Seimin - Eleven Turtles - Walters 541376.jpg](https://commons.wikimedia.org/wiki/File:Murata_Seimin_-_Eleven_Turtles_-_Walters_541376.jpg) — Public domain, Murata Seimin
 
-## ニホンカモシカ（50枚）
+## ニホンカモシカ（53枚）
 
 - [Casa di Alessandro Manzoni - Lesa.jpg](https://commons.wikimedia.org/wiki/File:Casa_di_Alessandro_Manzoni_-_Lesa.jpg) — CC BY-SA 4.0, Capricornis crispus
 - [Castello Visconteo - Abbiategrasso.jpg](https://commons.wikimedia.org/wiki/File:Castello_Visconteo_-_Abbiategrasso.jpg) — CC BY-SA 4.0, Capricornis crispus
@@ -3516,6 +3667,9 @@ Ryan Kissinger
 - [Chiesa della Beata Vergine Immacolata - Vigevano.jpg](https://commons.wikimedia.org/wiki/File:Chiesa_della_Beata_Vergine_Immacolata_-_Vigevano.jpg) — CC BY-SA 4.0, Capricornis crispus
 - [Chiesa di San Giorgio in Strata con porta aperta - Vigevano.jpg](https://commons.wikimedia.org/wiki/File:Chiesa_di_San_Giorgio_in_Strata_con_porta_aperta_-_Vigevano.jpg) — CC BY-SA 4.0, Capricornis crispus
 - [Chiesa di Santa Giulia vista di lato - Noli.jpg](https://commons.wikimedia.org/wiki/File:Chiesa_di_Santa_Giulia_vista_di_lato_-_Noli.jpg) — CC BY-SA 4.0, Capricornis crispus
+- [Colonna nel cortile della Casa dell'ambasciatore Colli - Vigevano.jpg](https://commons.wikimedia.org/wiki/File:Colonna_nel_cortile_della_Casa_dell%27ambasciatore_Colli_-_Vigevano.jpg) — CC BY-SA 4.0, Capricornis crispus
+- [Fontanella - Rima (Alto Sermenza).jpg](https://commons.wikimedia.org/wiki/File:Fontanella_-_Rima_(Alto_Sermenza).jpg) — CC BY-SA 4.0, Capricornis crispus
+- [Giovanni Segantini "Vacca" - Novara.jpg](https://commons.wikimedia.org/wiki/File:Giovanni_Segantini_%22Vacca%22_-_Novara.jpg) — CC BY-SA 4.0, Capricornis crispus
 
 ## ニホンコウノトリ（41枚）
 
@@ -3561,7 +3715,7 @@ Ryan Kissinger
 - [Oriental Stork (45934338072).jpg](https://commons.wikimedia.org/wiki/File:Oriental_Stork_(45934338072).jpg) — CC BY-SA 2.0, Mike's Birds from Riverside, CA, US
 - [সীতেশ বাবুর চিড়িয়াখানা অজানা পাখি ১.jpg](https://commons.wikimedia.org/wiki/File:%E0%A6%B8%E0%A7%80%E0%A6%A4%E0%A7%87%E0%A6%B6_%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A7%81%E0%A6%B0_%E0%A6%9A%E0%A6%BF%E0%A6%A1%E0%A6%BC%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%85%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE_%E0%A6%AA%E0%A6%BE%E0%A6%96%E0%A6%BF_%E0%A7%A7.jpg) — CC BY-SA 3.0, Rahim, Abdur
 
-## ニホンザル（ホンドザル）（50枚）
+## ニホンザル（ホンドザル）（54枚）
 
 - [2016-09 zoo sauvage de Saint-Félicien - Macaca fuscata 02.jpg](https://commons.wikimedia.org/wiki/File:2016-09_zoo_sauvage_de_Saint-F%C3%A9licien_-_Macaca_fuscata_02.jpg) — CC BY-SA 4.0, 0x010C
 - [2016-09 zoo sauvage de Saint-Félicien - Macaca fuscata 04.jpg](https://commons.wikimedia.org/wiki/File:2016-09_zoo_sauvage_de_Saint-F%C3%A9licien_-_Macaca_fuscata_04.jpg) — CC BY-SA 4.0, 0x010C
@@ -3613,8 +3767,12 @@ Ryan Kissinger
 - [Editar (150227299).jpeg](https://commons.wikimedia.org/wiki/File:Editar_(150227299).jpeg) — CC BY-SA 3.0, Christian Sanchez
 - [JapaneseMacaqueM2186.jpg](https://commons.wikimedia.org/wiki/File:JapaneseMacaqueM2186.jpg) — Public domain, Fg2 (talk · contribs)
 - [Japanese macaque also called snow monkey 01.jpg](https://commons.wikimedia.org/wiki/File:Japanese_macaque_also_called_snow_monkey_01.jpg) — CC BY-SA 4.0, Lorie Shaull
+- [Japanese macaque in Jigokudani Nagano April 2018.jpg](https://commons.wikimedia.org/wiki/File:Japanese_macaque_in_Jigokudani_Nagano_April_2018.jpg) — CC BY-SA 4.0, Lupe
+- [Japanmakak im Jigokudani Yaen Kōen, November 2018.jpg](https://commons.wikimedia.org/wiki/File:Japanmakak_im_Jigokudani_Yaen_K%C5%8Den,_November_2018.jpg) — CC BY-SA 4.0, Frank Schulenburg
+- [Jigokudani 20170406052222 (33931798210).jpg](https://commons.wikimedia.org/wiki/File:Jigokudani_20170406052222_(33931798210).jpg) — CC0, Yiannis Theologos Michellis
+- [Jigokudani hotspring in Nagano Japan 001.jpg](https://commons.wikimedia.org/wiki/File:Jigokudani_hotspring_in_Nagano_Japan_001.jpg) — CC BY-SA 3.0, Yosemite
 
-## ニホンリス（50枚）
+## ニホンリス（55枚）
 
 - [Sciurus lis drinking water.jpg](https://commons.wikimedia.org/wiki/File:Sciurus_lis_drinking_water.jpg) — CC BY-SA 4.0, Alpsdake
 - [Sciurus lis drinking water - 2.jpg](https://commons.wikimedia.org/wiki/File:Sciurus_lis_drinking_water_-_2.jpg) — CC BY-SA 4.0, Kyu3
@@ -3666,8 +3824,13 @@ Ryan Kissinger
 - [Inokashira Park Zoo PC053204.jpg](https://commons.wikimedia.org/wiki/File:Inokashira_Park_Zoo_PC053204.jpg) — CC BY-SA 4.0, Kestrel
 - [Inokashira Park Zoo PC053205.jpg](https://commons.wikimedia.org/wiki/File:Inokashira_Park_Zoo_PC053205.jpg) — CC BY-SA 4.0, Kestrel
 - [Inokashira Park Zoo PC053206.jpg](https://commons.wikimedia.org/wiki/File:Inokashira_Park_Zoo_PC053206.jpg) — CC BY-SA 4.0, Kestrel
+- [Inokashira Park Zoo PC053209.jpg](https://commons.wikimedia.org/wiki/File:Inokashira_Park_Zoo_PC053209.jpg) — CC BY-SA 4.0, Kestrel
+- [Japanese Squirrel.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Squirrel.jpg) — Public domain, Ma2bara
+- [Japanese Squirrel (Sciurus lis) (31352913903).jpg](https://commons.wikimedia.org/wiki/File:Japanese_Squirrel_(Sciurus_lis)_(31352913903).jpg) — CC BY-SA 2.0, harum.koh from Kobe city, Japan
+- [Japanese Squirrel WUXGA.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Squirrel_WUXGA.jpg) — Public domain, Ma2bara, Edited by Laitche
+- [Japanese Squirrel edit.jpg](https://commons.wikimedia.org/wiki/File:Japanese_Squirrel_edit.jpg) — Public domain, Ma2bara
 
-## ハシビロコウ（50枚）
+## ハシビロコウ（55枚）
 
 - [Adult shoebill mabamba.jpg](https://commons.wikimedia.org/wiki/File:Adult_shoebill_mabamba.jpg) — CC BY-SA 4.0, Tsarivan613
 - [Balaeniceps rex (5024120567).jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_(5024120567).jpg) — CC BY 2.0, DaraKero_F
@@ -3719,6 +3882,11 @@ Ryan Kissinger
 - [Balaeniceps rex - Zoo Frankfurt 3.jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_-_Zoo_Frankfurt_3.jpg) — CC BY-SA 3.0, Jutta234
 - [Balaeniceps rex 1.jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_1.jpg) — CC BY 2.0, Just chaos
 - [Balaeniceps rex 1 (zoo Zurich).jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_1_(zoo_Zurich).jpg) — CC BY-SA 3.0, Guérin Nicolas
+- [Balaeniceps rex 2 (zoo Zurich).jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_2_(zoo_Zurich).jpg) — CC BY-SA 3.0, Guérin Nicolas
+- [Balaeniceps rex 3 (zoo Zurich).jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_3_(zoo_Zurich).jpg) — CC BY-SA 3.0, Guérin Nicolas
+- [Balaeniceps rex Zoo Zürich 1.jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_Zoo_Z%C3%BCrich_1.jpg) — CC BY-SA 3.0 ch, Leyo
+- [Balaeniceps rex qtl1.jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_qtl1.jpg) — CC BY-SA 3.0, Quartl
+- [Balaeniceps rex qtl2.jpg](https://commons.wikimedia.org/wiki/File:Balaeniceps_rex_qtl2.jpg) — CC BY-SA 3.0, Quartl
 
 ## ハダカデバネズミ（21枚）
 
@@ -3745,7 +3913,7 @@ Modifications: Cornischong at Luxembourgish Wikipedia
 - [Six spermatogenic stages of the NMR. Stages I and II and V and VI show many overlapping features and have been grouped together as Stage I-II and Stage V-VI in Heterocephalus glaber.jpg](https://commons.wikimedia.org/wiki/File:Six_spermatogenic_stages_of_the_NMR._Stages_I_and_II_and_V_and_VI_show_many_overlapping_features_and_have_been_grouped_together_as_Stage_I-II_and_Stage_V-VI_in_Heterocephalus_glaber.jpg) — CC BY 4.0, van der Horst G, Kotzé SH, O’Riain MJ and Maree L
 - [Webs180130-rat.jpg](https://commons.wikimedia.org/wiki/File:Webs180130-rat.jpg) — CC BY-SA 4.0, Kein keen
 
-## パラワンコクジャク（50枚）
+## パラワンコクジャク（52枚）
 
 - [Palawan Peacock-Pheasant - Palawan - Philippines H8O0751 (15361453469).jpg](https://commons.wikimedia.org/wiki/File:Palawan_Peacock-Pheasant_-_Palawan_-_Philippines_H8O0751_(15361453469).jpg) — CC BY-SA 2.0, Francesco Veronesi from Italy
 - [Palawan Peacock Pheasant.jpg](https://commons.wikimedia.org/wiki/File:Palawan_Peacock_Pheasant.jpg) — CC BY-SA 4.0, Ranieljosecastaneda
@@ -3797,8 +3965,10 @@ Modifications: Cornischong at Luxembourgish Wikipedia
 - [Peacock Pheasant.jpg](https://commons.wikimedia.org/wiki/File:Peacock_Pheasant.jpg) — CC BY-SA 2.0, Neil T
 - [PikiWiki Israel 48078 male Palawan peacock-pheasant at The Biblical Zoo in Jerusalem.jpg](https://commons.wikimedia.org/wiki/File:PikiWiki_Israel_48078_male_Palawan_peacock-pheasant_at_The_Biblical_Zoo_in_Jerusalem.jpg) — CC BY 2.5, אלכסנדר מובצ'ן
 - [Polyplectron emphanum.jpg](https://commons.wikimedia.org/wiki/File:Polyplectron_emphanum.jpg) — Public domain, Magalhães
+- [Polyplectron emphanum2.jpg](https://commons.wikimedia.org/wiki/File:Polyplectron_emphanum2.jpg) — Public domain, Magalhães
+- [Polyplectron emphanum - IMG 1746.JPG](https://commons.wikimedia.org/wiki/File:Polyplectron_emphanum_-_IMG_1746.JPG) — Public domain, Daderot
 
-## ハリモグラ（50枚）
+## ハリモグラ（54枚）
 
 - [An Echidna.jpg](https://commons.wikimedia.org/wiki/File:An_Echidna.jpg) — CC BY-SA 4.0, gabecollett
 - [Australia 2017-44 (42510722270).jpg](https://commons.wikimedia.org/wiki/File:Australia_2017-44_(42510722270).jpg) — CC BY 2.0, Weldon Kennedy from London, UK
@@ -3850,8 +4020,12 @@ Modifications: Cornischong at Luxembourgish Wikipedia
 - [Austrālijas ezis (cropped 4-3).jpg](https://commons.wikimedia.org/wiki/File:Austr%C4%81lijas_ezis_(cropped_4-3).jpg) — CC BY-SA 4.0, Lieldienzakis
 - [Close-up of a short-beaked echidna (Tachyglossus aculeatus), photographed in Wilks Park Wildlife Restoration Area.jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_a_short-beaked_echidna_(Tachyglossus_aculeatus),_photographed_in_Wilks_Park_Wildlife_Restoration_Area.jpg) — CC BY-SA 3.0 au, Bidgee
 - [Close-up of a short-beaked echidna (Tachyglossus aculeatus), photographed in Wilks Park Wildlife Restoration Area (1).jpg](https://commons.wikimedia.org/wiki/File:Close-up_of_a_short-beaked_echidna_(Tachyglossus_aculeatus),_photographed_in_Wilks_Park_Wildlife_Restoration_Area_(1).jpg) — CC BY-SA 3.0 au, Bidgee
+- [Devenish Echidna 001.jpg](https://commons.wikimedia.org/wiki/File:Devenish_Echidna_001.jpg) — CC BY 3.0, Mattinbgn (talk · contribs)
+- [Echidna.png](https://commons.wikimedia.org/wiki/File:Echidna.png) — CC0, Stingly
+- [Echidna (Tachyglossus aculeatus setosus).jpg](https://commons.wikimedia.org/wiki/File:Echidna_(Tachyglossus_aculeatus_setosus).jpg) — CC BY-SA 3.0, JKMelville
+- [Echidna (Tachyglossus aculeatus setosus) 3.jpg](https://commons.wikimedia.org/wiki/File:Echidna_(Tachyglossus_aculeatus_setosus)_3.jpg) — CC BY-SA 3.0, JKMelville
 
-## ビルマニシキヘビ（50枚）
+## ビルマニシキヘビ（55枚）
 
 - [2019. Крокодиловый каньон в Ейске 042.jpg](https://commons.wikimedia.org/wiki/File:2019._%D0%9A%D1%80%D0%BE%D0%BA%D0%BE%D0%B4%D0%B8%D0%BB%D0%BE%D0%B2%D1%8B%D0%B9_%D0%BA%D0%B0%D0%BD%D1%8C%D0%BE%D0%BD_%D0%B2_%D0%95%D0%B9%D1%81%D0%BA%D0%B5_042.jpg) — CC BY-SA 3.0, Andrey Butko
 - [Albino Burmese Python - Python bivittatus - Ninoy Aquino Parks & Wildlife Center 02.jpg](https://commons.wikimedia.org/wiki/File:Albino_Burmese_Python_-_Python_bivittatus_-_Ninoy_Aquino_Parks_%26_Wildlife_Center_02.jpg) — CC BY-SA 3.0, Ramon FVelasquez
@@ -3903,8 +4077,13 @@ Modifications: Cornischong at Luxembourgish Wikipedia
 - [Burmese Python (2125910875).jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_(2125910875).jpg) — CC BY 2.0, Karunakar Rayker from India
 - [Burmese Python (Python molurus bivittatus) (7807920144).jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_(Python_molurus_bivittatus)_(7807920144).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Burmese Python 02.jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_02.jpg) — CC BY 2.5, Danleo~commonswiki
+- [Burmese Python photographed at Bardiya National Park.jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_photographed_at_Bardiya_National_Park.jpg) — CC BY-SA 4.0, Shadow Ayush
+- [Burmese Python photographed at Bardiya National Park1.jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_photographed_at_Bardiya_National_Park1.jpg) — CC BY-SA 4.0, Shadow Ayush
+- [Burmese Python photographed at Bardiya National Park2.jpg](https://commons.wikimedia.org/wiki/File:Burmese_Python_photographed_at_Bardiya_National_Park2.jpg) — CC BY-SA 4.0, Shadow Ayush
+- [Gator and Python.jpg](https://commons.wikimedia.org/wiki/File:Gator_and_Python.jpg) — Public domain, Lori Oberhofer, National Park Service
+- [Kaushik Parui baby python.jpg](https://commons.wikimedia.org/wiki/File:Kaushik_Parui_baby_python.jpg) — CC BY-SA 4.0, Kaushik Parui
 
-## フクロウ（51枚）
+## フクロウ（53枚）
 
 - [2017-04-14 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Strix uralensis (51434795059).jpg](https://commons.wikimedia.org/wiki/File:2017-04-14_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Strix_uralensis_(51434795059).jpg) — CC BY-SA 2.0, Paul Korecky
 - [2017-05-07 AT Wien 22 Donaustadt, Blumengärten Hirschstetten, Strix uralensis (51159164517).jpg](https://commons.wikimedia.org/wiki/File:2017-05-07_AT_Wien_22_Donaustadt,_Blumeng%C3%A4rten_Hirschstetten,_Strix_uralensis_(51159164517).jpg) — CC BY-SA 2.0, Paul Korecky
@@ -3957,6 +4136,8 @@ Modifications: Cornischong at Luxembourgish Wikipedia
 - [Barn Owl (Tyto alba) (30769094630).jpg](https://commons.wikimedia.org/wiki/File:Barn_Owl_(Tyto_alba)_(30769094630).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Barn Owl (Tyto alba) (6564259641).jpg](https://commons.wikimedia.org/wiki/File:Barn_Owl_(Tyto_alba)_(6564259641).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Barn Owl - 50866946892.jpg](https://commons.wikimedia.org/wiki/File:Barn_Owl_-_50866946892.jpg) — CC BY 2.0, Martin Pettitt
+- [Barn Owl - RSPB Fowlmere (33530611375).jpg](https://commons.wikimedia.org/wiki/File:Barn_Owl_-_RSPB_Fowlmere_(33530611375).jpg) — CC BY-SA 2.0, Airwolfhound from  Hertfordshire, UK
+- [Barn Owl - geograph.org.uk - 1528351.jpg](https://commons.wikimedia.org/wiki/File:Barn_Owl_-_geograph.org.uk_-_1528351.jpg) — CC BY-SA 2.0, Galatas
 
 ## フサオネズミカンガルー（37枚）
 
@@ -4056,7 +4237,7 @@ derivative work: Hic et nunc (talk)
 - [Cercopiteco de brazza - Bioparc Valencia (2786664977).jpg](https://commons.wikimedia.org/wiki/File:Cercopiteco_de_brazza_-_Bioparc_Valencia_(2786664977).jpg) — CC BY 2.0, Gabriel Villena from Albacete, España
 - [Cercopithecus-neg LP05.jpg](https://commons.wikimedia.org/wiki/File:Cercopithecus-neg_LP05.jpg) — CC BY-SA 2.5, Lea Maimone
 
-## ベニイロフラミンゴ（51枚）
+## ベニイロフラミンゴ（53枚）
 
 - [102 - AMERICAN FLAMINGO (1-30-2016) lee co, fl (4) (24858806962).jpg](https://commons.wikimedia.org/wiki/File:102_-_AMERICAN_FLAMINGO_(1-30-2016)_lee_co,_fl_(4)_(24858806962).jpg) — CC0, ALAN SCHMIERER
 - [American Flamingo (Phoenicopterus ruber) (19858078611).jpg](https://commons.wikimedia.org/wiki/File:American_Flamingo_(Phoenicopterus_ruber)_(19858078611).jpg) — CC BY-SA 2.0, Lip Kee
@@ -4114,6 +4295,8 @@ This image was uploaded under a
 - [Florida Flamingo.jpg](https://commons.wikimedia.org/wiki/File:Florida_Flamingo.jpg) — CC BY-SA 4.0, Grethelgomez
 - [Fro Flamingo (232713477).jpeg](https://commons.wikimedia.org/wiki/File:Fro_Flamingo_(232713477).jpeg) — CC BY 3.0, Blair Wright
 - [Fuertes Flamingo Mural.JPG](https://commons.wikimedia.org/wiki/File:Fuertes_Flamingo_Mural.JPG) — CC BY-SA 3.0, NComparato
+- [Gettorf - Tierpark - Phoenicopterus 02 ies.jpg](https://commons.wikimedia.org/wiki/File:Gettorf_-_Tierpark_-_Phoenicopterus_02_ies.jpg) — CC BY-SA 3.0, Frank Vincentz
+- [Gettorf - Tierpark - Phoenicopterus 03 ies.jpg](https://commons.wikimedia.org/wiki/File:Gettorf_-_Tierpark_-_Phoenicopterus_03_ies.jpg) — CC BY-SA 3.0, Frank Vincentz
 
 ## ベニジュケイ（44枚）
 
@@ -4163,7 +4346,7 @@ derivative work: Frédéric (talk)
 - [Tragopan temminckii - głowa.jpg](https://commons.wikimedia.org/wiki/File:Tragopan_temminckii_-_g%C5%82owa.jpg) — CC BY-SA 4.0, Pan weterynarz
 - [Tragopan temminckii in Prague Zoo.jpg](https://commons.wikimedia.org/wiki/File:Tragopan_temminckii_in_Prague_Zoo.jpg) — CC BY-SA 3.0, Przemek Pietrak
 
-## ヘビクイワシ（51枚）
+## ヘビクイワシ（55枚）
 
 - [-Sagittarius serpentarius qtl4.jpg](https://commons.wikimedia.org/wiki/File:-Sagittarius_serpentarius_qtl4.jpg) — CC BY-SA 3.0, Quartl
 - [2021 sep kenia-182 (51677628404).jpg](https://commons.wikimedia.org/wiki/File:2021_sep_kenia-182_(51677628404).jpg) — CC BY 2.0, leopoldo de castro
@@ -4216,8 +4399,12 @@ derivative work: Frédéric (talk)
 - [Day 33 Secretarybird (Sagittarius serpentarius) foraging in tall grass ... (53589276900).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_foraging_in_tall_grass_..._(53589276900).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Day 33 Secretarybird (Sagittarius serpentarius) foraging in tall grass ... (53589405214).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_foraging_in_tall_grass_..._(53589405214).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
 - [Day 33 Secretarybird (Sagittarius serpentarius) foraging in tall grass ... (53589522225).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_foraging_in_tall_grass_..._(53589522225).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
+- [Day 33 Secretarybird (Sagittarius serpentarius) stomping on locust ... (53279292934).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_stomping_on_locust_..._(53279292934).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
+- [Day 33 Secretarybird (Sagittarius serpentarius) stomping on locust ... (53589310638).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_stomping_on_locust_..._(53589310638).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
+- [Day 33 Secretarybird (Sagittarius serpentarius) swallowing a locust ... (53589436519).jpg](https://commons.wikimedia.org/wiki/File:Day_33_Secretarybird_(Sagittarius_serpentarius)_swallowing_a_locust_..._(53589436519).jpg) — CC BY-SA 2.0, Bernard DUPONT from FRANCE
+- [Etosha, RTW 2012 (8364916044).jpg](https://commons.wikimedia.org/wiki/File:Etosha,_RTW_2012_(8364916044).jpg) — CC BY-SA 2.0, Ana Raquel S. Hernandes from Sao Paulo, Brazil
 
-## ホウシャガメ（51枚）
+## ホウシャガメ（54枚）
 
 - [Astrochelis radiata young (7 d).JPG](https://commons.wikimedia.org/wiki/File:Astrochelis_radiata_young_(7_d).JPG) — CC BY-SA 4.0, Philstone / uploaded by Titou
 - [Astrochelys radiata. Radiated Tortoise - Flickr - gailhampshire.jpg](https://commons.wikimedia.org/wiki/File:Astrochelys_radiata._Radiated_Tortoise_-_Flickr_-_gailhampshire.jpg) — CC BY 2.0, gailhampshire from Cradley, Malvern, U.K
@@ -4270,8 +4457,13 @@ derivative work: Frédéric (talk)
 - [Croc fram Tananarive.jpg](https://commons.wikimedia.org/wiki/File:Croc_fram_Tananarive.jpg) — CC BY-SA 2.0, Jean-Louis Vandevivère
 - [Geochelone radiata. Radiated Tortoise - Flickr - gailhampshire.jpg](https://commons.wikimedia.org/wiki/File:Geochelone_radiata._Radiated_Tortoise_-_Flickr_-_gailhampshire.jpg) — CC BY 2.0, gailhampshire from Cradley, Malvern, U.K
 - [Geochelone radiata. Radiated tortoise - Flickr - gailhampshire.jpg](https://commons.wikimedia.org/wiki/File:Geochelone_radiata._Radiated_tortoise_-_Flickr_-_gailhampshire.jpg) — CC BY 2.0, gailhampshire from Cradley, Malvern, U.K
+- [Geochelone radiata (aka).jpg](https://commons.wikimedia.org/wiki/File:Geochelone_radiata_(aka).jpg) — CC BY-SA 2.5, André Karwath aka Aka
+- [Geochelone radiata Beza Mahafaly.JPG](https://commons.wikimedia.org/wiki/File:Geochelone_radiata_Beza_Mahafaly.JPG) — CC BY-SA 3.0, Jose Antonio.
 
-## ホオアカトキ（51枚）
+Original uploader was Jose Antonio at it.wikipedia
+- [Geochelone radiata Madagascar.JPG](https://commons.wikimedia.org/wiki/File:Geochelone_radiata_Madagascar.JPG) — Public domain, Jose Antonio
+
+## ホオアカトキ（53枚）
 
 - [2011 Geronticus eremita (mirrored).JPG](https://commons.wikimedia.org/wiki/File:2011_Geronticus_eremita_(mirrored).JPG) — CC BY 3.0, J. Patrick Fischer
 - [2017-07-02 AT Wien 13 Hietzing, Tiergarten Schönbrunn, Geronticus eremita (49977607073).jpg](https://commons.wikimedia.org/wiki/File:2017-07-02_AT_Wien_13_Hietzing,_Tiergarten_Sch%C3%B6nbrunn,_Geronticus_eremita_(49977607073).jpg) — CC BY-SA 2.0, Paul Korecky
@@ -4324,6 +4516,8 @@ derivative work: Frédéric (talk)
 - [Geronticus eremita 154898851.png](https://commons.wikimedia.org/wiki/File:Geronticus_eremita_154898851.png) — CC BY 4.0, Edoardo Nardelli
 - [Geronticus eremita 182737176.jpg](https://commons.wikimedia.org/wiki/File:Geronticus_eremita_182737176.jpg) — CC BY 4.0, Santiago Martín-Bravo
 - [Geronticus eremita 182737205.jpg](https://commons.wikimedia.org/wiki/File:Geronticus_eremita_182737205.jpg) — CC BY 4.0, Santiago Martín-Bravo
+- [Geronticus eremita 182737217.jpg](https://commons.wikimedia.org/wiki/File:Geronticus_eremita_182737217.jpg) — CC BY 4.0, Santiago Martín-Bravo
+- [Geronticus eremita 182737241.jpg](https://commons.wikimedia.org/wiki/File:Geronticus_eremita_182737241.jpg) — CC BY 4.0, Santiago Martín-Bravo
 
 ## ホオカザリヅル（41枚）
 
@@ -4369,7 +4563,7 @@ derivative work: Frédéric (talk)
 - [On safari - big game hunting in British East Africa, with studies in bird-life (1908) (14564314730).jpg](https://commons.wikimedia.org/wiki/File:On_safari_-_big_game_hunting_in_British_East_Africa,_with_studies_in_bird-life_(1908)_(14564314730).jpg) — No restrictions, Internet Archive Book Images
 - [The Avicultural magazine (1910) (20351984895).jpg](https://commons.wikimedia.org/wiki/File:The_Avicultural_magazine_(1910)_(20351984895).jpg) — No restrictions, Internet Archive Book Images
 
-## ホッキョクグマ（51枚）
+## ホッキョクグマ（54枚）
 
 - [500px photo (188689895).jpeg](https://commons.wikimedia.org/wiki/File:500px_photo_(188689895).jpeg) — CC BY 3.0, Chi King
 - [All aboard for Wonderland (IA allaboardforwond00king) (frontispiece).jpg](https://commons.wikimedia.org/wiki/File:All_aboard_for_Wonderland_(IA_allaboardforwond00king)_(frontispiece).jpg) — Public domain
@@ -4422,8 +4616,11 @@ derivative work: Frédéric (talk)
 - [Eisbär Kap, Zoo Karlsruhe, Frühjahr 2025 1.jpg](https://commons.wikimedia.org/wiki/File:Eisb%C3%A4r_Kap,_Zoo_Karlsruhe,_Fr%C3%BChjahr_2025_1.jpg) — CC BY 4.0, Soenke-Scharnhorst
 - [Endangered arctic - starving polar bear.jpg](https://commons.wikimedia.org/wiki/File:Endangered_arctic_-_starving_polar_bear.jpg) — CC BY-SA 4.0, Andreas Weith
 - [Female polar bear (Ursus maritimus) with cub, Svalbard.jpg](https://commons.wikimedia.org/wiki/File:Female_polar_bear_(Ursus_maritimus)_with_cub,_Svalbard.jpg) — CC BY-SA 4.0, AWeith
+- [Frænkel and Strindberg with polar bear.jpg](https://commons.wikimedia.org/wiki/File:Fr%C3%A6nkel_and_Strindberg_with_polar_bear.jpg) — Public domain
+- [Hertha-159.jpg](https://commons.wikimedia.org/wiki/File:Hertha-159.jpg) — CC BY-SA 4.0, GodeNehler
+- [Hertha-59.jpg](https://commons.wikimedia.org/wiki/File:Hertha-59.jpg) — CC BY-SA 4.0, GodeNehler
 
-## マヌルネコ（51枚）
+## マヌルネコ（54枚）
 
 - [-2962- Pallas' cat (15163326055).jpg](https://commons.wikimedia.org/wiki/File:-2962-_Pallas%27_cat_(15163326055).jpg) — CC BY 2.0, zoofanatic
 - [-2981- Pallas' cat (30285643016).jpg](https://commons.wikimedia.org/wiki/File:-2981-_Pallas%27_cat_(30285643016).jpg) — CC BY 2.0, zoofanatic
@@ -4478,8 +4675,11 @@ derivative work: Patafisik
 - [Manul Figa Nogeyama Zoo 2026-02 07.jpg](https://commons.wikimedia.org/wiki/File:Manul_Figa_Nogeyama_Zoo_2026-02_07.jpg) — CC BY-SA 4.0, KQuhen
 - [Manul Figa Nogeyama Zoo 2026-02 08.jpg](https://commons.wikimedia.org/wiki/File:Manul_Figa_Nogeyama_Zoo_2026-02_08.jpg) — CC BY-SA 4.0, KQuhen
 - [Otocolobus manul Figa hiding Nogeyama Zoo 01.jpg](https://commons.wikimedia.org/wiki/File:Otocolobus_manul_Figa_hiding_Nogeyama_Zoo_01.jpg) — CC BY-SA 4.0, KQuhen
+- [Otocolobus manul Figa hiding Nogeyama Zoo 02.jpg](https://commons.wikimedia.org/wiki/File:Otocolobus_manul_Figa_hiding_Nogeyama_Zoo_02.jpg) — CC BY-SA 4.0, KQuhen
+- [Otocolobus manul in Higashiyama Zoo - 1.jpg](https://commons.wikimedia.org/wiki/File:Otocolobus_manul_in_Higashiyama_Zoo_-_1.jpg) — CC BY-SA 4.0, KKPCW（Kyu3）
+- [Otocolobus manul in Higashiyama Zoo - 2.jpg](https://commons.wikimedia.org/wiki/File:Otocolobus_manul_in_Higashiyama_Zoo_-_2.jpg) — CC BY-SA 4.0, KKPCW（Kyu3）
 
-## マレーガビアル（51枚）
+## マレーガビアル（54枚）
 
 - [0600 Bangkok Corocodile Farm.jpg](https://commons.wikimedia.org/wiki/File:0600_Bangkok_Corocodile_Farm.jpg) — CC BY-SA 4.0, Joachim Lutz
 - [Amsterdam Zoo (3798543123).jpg](https://commons.wikimedia.org/wiki/File:Amsterdam_Zoo_(3798543123).jpg) — CC BY-SA 2.0, Krzysztof Belczyński from Warsaw, POLAND
@@ -4532,6 +4732,9 @@ derivative work: Patafisik
 - [Naturalis Biodiversity Center-RMNH.RENA.35444 4-Tomistoma schlegelii.jpg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center-RMNH.RENA.35444_4-Tomistoma_schlegelii.jpg) — CC0
 - [Naturalis Biodiversity Center-RMNH.RENA.35445 20-Tomistoma schlegelii.jpg](https://commons.wikimedia.org/wiki/File:Naturalis_Biodiversity_Center-RMNH.RENA.35445_20-Tomistoma_schlegelii.jpg) — CC0
 - [Sutekhsuchus neuroanatomy.jpg](https://commons.wikimedia.org/wiki/File:Sutekhsuchus_neuroanatomy.jpg) — CC BY 4.0, Paul M. J. Burke, Philip D. Mannion
+- [Thecachampsa antiquus skeletal.png](https://commons.wikimedia.org/wiki/File:Thecachampsa_antiquus_skeletal.png) — CC BY 4.0, LiterallyMiguel
+- [Tomistoma at Singapore Zoo.jpg](https://commons.wikimedia.org/wiki/File:Tomistoma_at_Singapore_Zoo.jpg) — CC0, Gameraquai
+- [Tomistoma babies.jpg](https://commons.wikimedia.org/wiki/File:Tomistoma_babies.jpg) — CC0, Gameraquai
 
 ## ミヤコカナヘビ（45枚）
 
@@ -4581,7 +4784,7 @@ derivative work: Patafisik
 - [Takydromus tachydromoides 45294612.jpg](https://commons.wikimedia.org/wiki/File:Takydromus_tachydromoides_45294612.jpg) — CC BY-SA 4.0, Norio Nomura
 - [Takydromus tachydromoides in Imō Wetland 2011-08-24.jpg](https://commons.wikimedia.org/wiki/File:Takydromus_tachydromoides_in_Im%C5%8D_Wetland_2011-08-24.jpg) — CC BY-SA 3.0, Alpsdake
 
-## ミヤコドリ（51枚）
+## ミヤコドリ（55枚）
 
 - [Austernfischer (39613761601).jpg](https://commons.wikimedia.org/wiki/File:Austernfischer_(39613761601).jpg) — CC BY-SA 2.0, Rolf Dietrich Brecher from Germany
 - [Austernfischer (Haematopus ostralegus).jpg](https://commons.wikimedia.org/wiki/File:Austernfischer_(Haematopus_ostralegus).jpg) — CC BY-SA 3.0, Neokortex
@@ -4634,8 +4837,12 @@ derivative work: Patafisik
 - [Austernfischerschwarm 01.jpg](https://commons.wikimedia.org/wiki/File:Austernfischerschwarm_01.jpg) — CC BY-SA 4.0, Jürgen Hamann
 - [Austernfischerschwarm 03.jpg](https://commons.wikimedia.org/wiki/File:Austernfischerschwarm_03.jpg) — CC BY-SA 4.0, Jürgen Hamann
 - [Austernfischerschwarm 05.jpg](https://commons.wikimedia.org/wiki/File:Austernfischerschwarm_05.jpg) — CC BY-SA 4.0, Jürgen Hamann
+- [Breeding Eurasian oystercatcher.png](https://commons.wikimedia.org/wiki/File:Breeding_Eurasian_oystercatcher.png) — CC0, Eiderente
+- [Eurasian oystercatcher (Haematopus ostralegus).jpg](https://commons.wikimedia.org/wiki/File:Eurasian_oystercatcher_(Haematopus_ostralegus).jpg) — CC0, Hobbyfotowiki
+- [Eurasian oystercatcher (Haematopus ostralegus) in Morocco.jpg](https://commons.wikimedia.org/wiki/File:Eurasian_oystercatcher_(Haematopus_ostralegus)_in_Morocco.jpg) — CC BY 4.0, [2]
+- [Eurasian oystercatcher 2.jpg](https://commons.wikimedia.org/wiki/File:Eurasian_oystercatcher_2.jpg) — CC BY-SA 4.0, Afsarnayakkan
 
-## ヤギ（51枚）
+## ヤギ（53枚）
 
 - [A baby lamb.jpg](https://commons.wikimedia.org/wiki/File:A_baby_lamb.jpg) — CC BY-SA 4.0, Kingaustin07
 - [Cabrahispanica.JPG](https://commons.wikimedia.org/wiki/File:Cabrahispanica.JPG) — CC BY-SA 1.0, User: (WT-shared) Dario at  wts wikivoyage
@@ -4688,6 +4895,8 @@ derivative work: Patafisik
 - [20240608 132834 June 2024 in Białystok.jpg](https://commons.wikimedia.org/wiki/File:20240608_132834_June_2024_in_Bia%C5%82ystok.jpg) — CC0, Rakoon
 - [Carnita asada.jpg](https://commons.wikimedia.org/wiki/File:Carnita_asada.jpg) — CC BY-SA 4.0, Balaenicactus
 - [Don Juan's Taqueria - November 2023 - Sarah Stierch 06.jpg](https://commons.wikimedia.org/wiki/File:Don_Juan%27s_Taqueria_-_November_2023_-_Sarah_Stierch_06.jpg) — CC BY 4.0, Missvain
+- [Dream comes true for Polish soldier during military appreciation night (4673401).jpg](https://commons.wikimedia.org/wiki/File:Dream_comes_true_for_Polish_soldier_during_military_appreciation_night_(4673401).jpg) — Public domain, U.S. Army National Guard photo by Sgt. 1st Class Kimberly Calkins
+- [Dumba Karahi ready 20210605 02.jpg](https://commons.wikimedia.org/wiki/File:Dumba_Karahi_ready_20210605_02.jpg) — CC BY-SA 4.0, Shahzaib Damn Cruze
 
 ## ヨーロッパヘビトカゲ（42枚）
 
@@ -4734,7 +4943,7 @@ derivative work: Patafisik
 - [Жълтокоремник.jpg](https://commons.wikimedia.org/wiki/File:%D0%96%D1%8A%D0%BB%D1%82%D0%BE%D0%BA%D0%BE%D1%80%D0%B5%D0%BC%D0%BD%D0%B8%D0%BA.jpg) — CC BY-SA 4.0, Димитър Найденов / Dimìtar Nàydenov
 - [Dictionnaire universel d'histoire naturelle (Reptiles Pl. 6) (8715095200).jpg](https://commons.wikimedia.org/wiki/File:Dictionnaire_universel_d%27histoire_naturelle_(Reptiles_Pl._6)_(8715095200).jpg) — Public domain, Orbigny, Charles Dessalines d'
 
-## ユーラシアカワウソ（51枚）
+## ユーラシアカワウソ（55枚）
 
 - ["I can see a Keeper!" (7760626942).jpg](https://commons.wikimedia.org/wiki/File:%22I_can_see_a_Keeper!%22_(7760626942).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
 - ["Oh ..... Izzy's got more food ..... " - geograph.org.uk - 2648354.jpg](https://commons.wikimedia.org/wiki/File:%22Oh_....._Izzy%27s_got_more_food_....._%22_-_geograph.org.uk_-_2648354.jpg) — CC BY-SA 2.0, Peter Trimming
@@ -4787,8 +4996,12 @@ derivative work: Patafisik
 - ["Where's Izzy" - geograph.org.uk - 2913266.jpg](https://commons.wikimedia.org/wiki/File:%22Where%27s_Izzy%22_-_geograph.org.uk_-_2913266.jpg) — CC BY-SA 2.0, Peter Trimming
 - ['Any more?' (5474686450).jpg](https://commons.wikimedia.org/wiki/File:%27Any_more%3F%27_(5474686450).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
 - ['Elwood' Peers (11234590964).jpg](https://commons.wikimedia.org/wiki/File:%27Elwood%27_Peers_(11234590964).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
+- ['Emmy' (7278108100).jpg](https://commons.wikimedia.org/wiki/File:%27Emmy%27_(7278108100).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
+- ['Emmy' (8688515675).jpg](https://commons.wikimedia.org/wiki/File:%27Emmy%27_(8688515675).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
+- ['Emmy' - geograph.org.uk - 2485168.jpg](https://commons.wikimedia.org/wiki/File:%27Emmy%27_-_geograph.org.uk_-_2485168.jpg) — CC BY-SA 2.0, Peter Trimming
+- ['Franklin' (12021133306).jpg](https://commons.wikimedia.org/wiki/File:%27Franklin%27_(12021133306).jpg) — CC BY 2.0, Peter Trimming from Croydon, England
 
-## ライチョウ（51枚）
+## ライチョウ（54枚）
 
 - [2020-08-24 A ptarmigan (雷鳥).jpg](https://commons.wikimedia.org/wiki/File:2020-08-24_A_ptarmigan_(%E9%9B%B7%E9%B3%A5).jpg) — Public domain, irisgazer
 - [Kamikoutidake pics 2003 11 22etc.jpg](https://commons.wikimedia.org/wiki/File:Kamikoutidake_pics_2003_11_22etc.jpg) — Public domain, Alpsdake
@@ -4843,6 +5056,9 @@ derivative work: Patafisik
 
 Original uploader at en.wikipedia was Mad Tinman at en.wikipedia
 - [Bonasa umbellus (transparent bg).png](https://commons.wikimedia.org/wiki/File:Bonasa_umbellus_(transparent_bg).png) — No restrictions, Ogilvie-Grant, W. R. (William Robert), 1863-1924
+- [Bonasa umbellus 1891.jpg](https://commons.wikimedia.org/wiki/File:Bonasa_umbellus_1891.jpg) — Public domain, Amos W. Butler
+- [Bonasa umbellus 1905.jpg](https://commons.wikimedia.org/wiki/File:Bonasa_umbellus_1905.jpg) — Public domain, Unknown authorUnknown author
+- [Bonasa umbellus male 253270687.jpg](https://commons.wikimedia.org/wiki/File:Bonasa_umbellus_male_253270687.jpg) — CC BY 4.0, Noah Poropat
 
 ## ルリカケス（51枚）
 
@@ -4919,7 +5135,7 @@ Original uploader at en.wikipedia was Mad Tinman at en.wikipedia
 - [Xanthonycticebus.png](https://commons.wikimedia.org/wiki/File:Xanthonycticebus.png) — CC BY-SA 4.0, Blair M. E., Cao G. T. H., López-Nandam E. H., Veronese-Paniagua D. A., Birchette M. G., Kenyon M., Md-Zain B. M., Munds
 - [Xanthonycticebus pygmaeus 99592661.jpg](https://commons.wikimedia.org/wiki/File:Xanthonycticebus_pygmaeus_99592661.jpg) — CC BY 4.0, Long Vu
 
-## レッサーパンダ（シセンレッサーパンダ）（51枚）
+## レッサーパンダ（シセンレッサーパンダ）（55枚）
 
 - [A Kis Panda.jpg](https://commons.wikimedia.org/wiki/File:A_Kis_Panda.jpg) — CC BY-SA 3.0, Melczer Zsolt
 - [Ailurus fulgens - Karlsruhe Zoo 01.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_-_Karlsruhe_Zoo_01.jpg) — CC BY-SA 3.0, H. Zell
@@ -4973,8 +5189,12 @@ Derivative work:  UnpetitproleX
 - [Ailurus fulgens, Krefeld (DE) -- 2023 -- 0306.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens,_Krefeld_(DE)_--_2023_--_0306.jpg) — FAL, Anil Öztas
 - [Ailurus fulgens, Krefeld (DE) -- 2023 -- 0316.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens,_Krefeld_(DE)_--_2023_--_0316.jpg) — FAL, Anil Öztas
 - [Ailurus fulgens, Krefeld (DE) -- 2023 -- 0324.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens,_Krefeld_(DE)_--_2023_--_0324.jpg) — FAL, Anil Öztas
+- [Ailurus fulgens (red panda).jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_(red_panda).jpg) — CC0, Mathias Appel
+- [Ailurus fulgens - Karlsruhe Zoo 02.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_-_Karlsruhe_Zoo_02.jpg) — CC BY-SA 3.0, H. Zell
+- [Ailurus fulgens In the Beauval Zoo.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_In_the_Beauval_Zoo.jpg) — CC BY-SA 4.0, Rorolinus
+- [Ailurus fulgens RoterPanda LesserPanda-2.jpg](https://commons.wikimedia.org/wiki/File:Ailurus_fulgens_RoterPanda_LesserPanda-2.jpg) — CC BY-SA 3.0
 
-## ワオキツネザル（51枚）
+## ワオキツネザル（54枚）
 
 - [Granny Lemur (Ring-Tailed Lemur) (15507276949).jpg](https://commons.wikimedia.org/wiki/File:Granny_Lemur_(Ring-Tailed_Lemur)_(15507276949).jpg) — CC0, Mathias Appel
 - [Inseparabili (3232617176).jpg](https://commons.wikimedia.org/wiki/File:Inseparabili_(3232617176).jpg) — CC BY-SA 2.0, Andrea
@@ -5027,8 +5247,11 @@ Derivative work:  UnpetitproleX
 - [Lemur (36254433134).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36254433134).jpg) — CC0, Mathias Appel
 - [Lemur (36254437184).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36254437184).jpg) — CC0, Mathias Appel
 - [Lemur (36276424893).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36276424893).jpg) — CC0, Mathias Appel
+- [Lemur (36276426533).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36276426533).jpg) — CC0, Mathias Appel
+- [Lemur (36475904354).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36475904354).jpg) — CC0, Mathias Appel
+- [Lemur (36614914215).jpg](https://commons.wikimedia.org/wiki/File:Lemur_(36614914215).jpg) — CC0, Mathias Appel
 
-## ワタボウシタマリン（51枚）
+## ワタボウシタマリン（54枚）
 
 - [Callitrichidae Saguinus oedipus 4.jpg](https://commons.wikimedia.org/wiki/File:Callitrichidae_Saguinus_oedipus_4.jpg) — CC BY-SA 4.0, NasserHalaweh
 - [Cotton-Top Tamarin.jpg](https://commons.wikimedia.org/wiki/File:Cotton-Top_Tamarin.jpg) — CC BY 4.0, Tzim78
@@ -5081,4 +5304,7 @@ Derivative work:  UnpetitproleX
 - [Chester tamarin eating.jpg](https://commons.wikimedia.org/wiki/File:Chester_tamarin_eating.jpg) — CC BY-SA 4.0, Echo Severs
 - [Cotton top tamarin monkey. (12046035746).jpg](https://commons.wikimedia.org/wiki/File:Cotton_top_tamarin_monkey._(12046035746).jpg) — CC0, Bernard Spragg. NZ from Christchurch, New Zealand
 - [Cottontopkaminezoo.jpg](https://commons.wikimedia.org/wiki/File:Cottontopkaminezoo.jpg) — CC BY 3.0, Papakuro
+- [Little monkey (1).jpg](https://commons.wikimedia.org/wiki/File:Little_monkey_(1).jpg) — Public domain, Paolo Neo
+- [MJ ZOO Cotton-top Tamarin.jpg](https://commons.wikimedia.org/wiki/File:MJ_ZOO_Cotton-top_Tamarin.jpg) — CC BY-SA 4.0, 兩斤勘吉
+- [Milwaukee County Zoo August 2022 083 (cotton-top tamarin).jpg](https://commons.wikimedia.org/wiki/File:Milwaukee_County_Zoo_August_2022_083_(cotton-top_tamarin).jpg) — CC BY-SA 4.0, Michael Barera
 
