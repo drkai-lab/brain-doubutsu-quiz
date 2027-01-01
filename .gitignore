@@ -9,3 +9,6 @@ photos/thumbs2/
 photos/sheet*.png
 photos/selected_sheet.png
 photos/selected/*_raw.jpg
+photos/photos.bin
+photos/ueno/
+*.log

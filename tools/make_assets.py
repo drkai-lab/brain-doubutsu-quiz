@@ -3,8 +3,7 @@
 import math, struct
 from PIL import Image, ImageDraw, ImageFont
 
-TEXTS = ["いぬ","ねこ","ぞう","らいおん","ぱんだ","うさぎ","ぶた","かえる","くま","ぺんぎん","きりん","さる",
-         "はどっち？","よくできました！","さいしょから？"]
+TEXTS = ["初級中上0123456789", "ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐゑをんー？！"]
 chars = sorted(set("".join(TEXTS)))
 SIZE = 64
 # NotoSansCJK-Bold.ttc: JP is index 0 in most builds; verify by rendering and checking ink

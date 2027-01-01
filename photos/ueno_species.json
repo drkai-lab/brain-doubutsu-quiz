@@ -1,0 +1,818 @@
+[
+ {
+  "name": "アイアイ",
+  "species": "mammals",
+  "slug": "aye-aye",
+  "scientific": "Daubentonia madagascariensis",
+  "english": "Aye-aye",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/aye-aye/index.html"
+ },
+ {
+  "name": "アオダイショウ",
+  "species": "reptiles",
+  "slug": "japanese-ratsnake",
+  "scientific": "Elaphe climacophora",
+  "english": "Japanese Ratsnake",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-ratsnake/index.html"
+ },
+ {
+  "name": "アカハライモリ",
+  "species": "amphibians",
+  "slug": "japanese-newt",
+  "scientific": "Cynops pyrrhogaster",
+  "english": "Japanese Newt",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-newt/index.html"
+ },
+ {
+  "name": "アジアアロワナ",
+  "species": "fish",
+  "slug": "asian-arowana",
+  "scientific": "Scleropages formosus",
+  "english": "Asian Arowana",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/asian-arowana/index.html"
+ },
+ {
+  "name": "アジアゾウ",
+  "species": "mammals",
+  "slug": "asian-elephant",
+  "scientific": "Elephas maximus",
+  "english": "Asian Elephant",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/asian-elephant/index.html"
+ },
+ {
+  "name": "アズマヒキガエル",
+  "species": "amphibians",
+  "slug": "eastern-japanese-common-toad",
+  "scientific": "Bufo formosus",
+  "english": "Eastern Japanese Common Toad",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/eastern-japanese-common-toad/index.html"
+ },
+ {
+  "name": "アナカタマイマイ",
+  "species": "invertebrate",
+  "slug": "anakatamaimai",
+  "scientific": "Mandarina hirasei",
+  "english": "Land Snail",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/anakatamaimai/index.html"
+ },
+ {
+  "name": "アビシニアコロブス",
+  "species": "mammals",
+  "slug": "white-mantled-black-colobus",
+  "scientific": "Colobus guereza",
+  "english": "White-mantled Black Colobus",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/white-mantled-black-colobus/index.html"
+ },
+ {
+  "name": "アフリカクロトキ",
+  "species": "birds",
+  "slug": "sacred-ibis",
+  "scientific": "Threskiornis aethiopicus",
+  "english": "Sacred Ibis",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/sacred-ibis/index.html"
+ },
+ {
+  "name": "アフリカタテガミヤマアラシ",
+  "species": "mammals",
+  "slug": "crested-porcupine",
+  "scientific": "Hystrix cristata",
+  "english": "Crested Porcupine",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/crested-porcupine/index.html"
+ },
+ {
+  "name": "アメリカドクトカゲ",
+  "species": "reptiles",
+  "slug": "gila-monster",
+  "scientific": "Heloderma suspectum",
+  "english": "Gila Monster",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/gila-monster/index.html"
+ },
+ {
+  "name": "アメリカバイソン",
+  "species": "mammals",
+  "slug": "american-bison",
+  "scientific": "Bison bison",
+  "english": "American Bison",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/american-bison/index.html"
+ },
+ {
+  "name": "アメリカバク",
+  "species": "mammals",
+  "slug": "south-american-tapir",
+  "scientific": "Tapirus terrestris",
+  "english": "South American Tapir",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/south-american-tapir/index.html"
+ },
+ {
+  "name": "アルパカ",
+  "species": "mammals",
+  "slug": "alpaca",
+  "scientific": null,
+  "english": "Alpaca",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/alpaca/index.html"
+ },
+ {
+  "name": "イリエワニ",
+  "species": "reptiles",
+  "slug": "saltwater-crocodile",
+  "scientific": "Crocodylus porosus",
+  "english": "Saltwater Crocodile",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/saltwater-crocodile/index.html"
+ },
+ {
+  "name": "インカアジサシ",
+  "species": "birds",
+  "slug": "inca-tern",
+  "scientific": "Larosterna inca",
+  "english": "Inca Tern",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/inca-tern/index.html"
+ },
+ {
+  "name": "ウマ",
+  "species": "mammals",
+  "slug": "domestic-horse",
+  "scientific": null,
+  "english": "Domestic Horse",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/domestic-horse/index.html"
+ },
+ {
+  "name": "エミュー",
+  "species": "birds",
+  "slug": "emu",
+  "scientific": "Dromaius novaehollandiae",
+  "english": "Emu",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/emu/index.html"
+ },
+ {
+  "name": "エメラルドツリーボア",
+  "species": "reptiles",
+  "slug": "emerald-tree-boa",
+  "scientific": "Corallus caninus",
+  "english": "Emerald Tree Boa",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/emerald-tree-boa/index.html"
+ },
+ {
+  "name": "オオコノハズク",
+  "species": "birds",
+  "slug": "japanese-scops-owl",
+  "scientific": "Otus semitorques",
+  "english": "Japanese Scops-owl",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-scops-owl/index.html"
+ },
+ {
+  "name": "オオサンショウウオ",
+  "species": "amphibians",
+  "slug": "japanese-giant-salamander",
+  "scientific": "Andrias japonicus",
+  "english": "Japanese Giant Salamander",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-giant-salamander/index.html"
+ },
+ {
+  "name": "オオワシ",
+  "species": "birds",
+  "slug": "stellers-sea-eagle",
+  "scientific": "Haliaeetus pelagicus",
+  "english": "Steller's Sea Eagle",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/stellers-sea-eagle/index.html"
+ },
+ {
+  "name": "オガサワラオオコウモリ",
+  "species": "mammals",
+  "slug": "bonin-flying-fox",
+  "scientific": "Pteropus pselaphon",
+  "english": "Bonin Flying Fox",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/bonin-flying-fox/index.html"
+ },
+ {
+  "name": "オグロヅル",
+  "species": "birds",
+  "slug": "black-necked-crane",
+  "scientific": "Grus nigricollis",
+  "english": "Black-necked Crane",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-necked-crane/index.html"
+ },
+ {
+  "name": "オグロプレーリードッグ",
+  "species": "mammals",
+  "slug": "black-tailed-prairie-dog",
+  "scientific": "Cynomys ludovicianus",
+  "english": "Black-tailed Prairie Dog",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-tailed-prairie-dog/index.html"
+ },
+ {
+  "name": "カイウサギ",
+  "species": "mammals",
+  "slug": "domestic-rabbit",
+  "scientific": null,
+  "english": "Domestic Rabbit",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/domestic-rabbit/index.html"
+ },
+ {
+  "name": "カバ",
+  "species": "mammals",
+  "slug": "hippopotamus",
+  "scientific": "Hippopotamus amphibius",
+  "english": "Hippopotamus",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/hippopotamus/index.html"
+ },
+ {
+  "name": "カヤネズミ",
+  "species": "mammals",
+  "slug": "harvest-mouse",
+  "scientific": "Micromys minutus",
+  "english": "Harvest Mouse",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/harvest-mouse/index.html"
+ },
+ {
+  "name": "カラスバト",
+  "species": "birds",
+  "slug": "japanese-wood-pigeon",
+  "scientific": "Columba janthina janthina",
+  "english": "Japanese Wood Pigeon",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-wood-pigeon/index.html"
+ },
+ {
+  "name": "カラスバト（アカガシラカラスバト）",
+  "species": "birds",
+  "slug": "red-headed-wood-pigeon",
+  "scientific": "Columba janthina nitens",
+  "english": "Red-headed Wood Pigeon",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/red-headed-wood-pigeon/index.html"
+ },
+ {
+  "name": "ガラパゴスゾウガメ",
+  "species": "reptiles",
+  "slug": "galapagos-tortoise",
+  "scientific": "Geochelone sp",
+  "english": "Galapagos Tortoise",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/galapagos-tortoise/index.html"
+ },
+ {
+  "name": "キリン",
+  "species": "mammals",
+  "slug": "giraffe",
+  "scientific": "Giraffa camelopardalis",
+  "english": "Giraffe",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/giraffe/index.html"
+ },
+ {
+  "name": "キンケイ",
+  "species": "birds",
+  "slug": "golden-pheasant",
+  "scientific": "Chrysolophus pictus",
+  "english": "Golden Pheasant",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/golden-pheasant/index.html"
+ },
+ {
+  "name": "ギンケイ",
+  "species": "birds",
+  "slug": "lady-amhersts-pheasant",
+  "scientific": "Chrysolophus amherstiae",
+  "english": "Lady Amherst's Pheasant",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/lady-amhersts-pheasant/index.html"
+ },
+ {
+  "name": "クビワオオコウモリ（オリイオオコウモリ）",
+  "species": "mammals",
+  "slug": "ryukyu-flying-fox",
+  "scientific": "Pteropus dasymallus",
+  "english": "Orii's Flying Fox",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/ryukyu-flying-fox/index.html"
+ },
+ {
+  "name": "クビワペッカリー",
+  "species": "mammals",
+  "slug": "collared-peccary",
+  "scientific": "Pecari tajacu",
+  "english": "Collared Peccary",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/collared-peccary/index.html"
+ },
+ {
+  "name": "クマタカ",
+  "species": "birds",
+  "slug": "mountain-hawk-eagle",
+  "scientific": "Nisaetus nipalensis orientalis",
+  "english": "Mountain Hawk-eagle",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/mountain-hawk-eagle/index.html"
+ },
+ {
+  "name": "クロキツネザル",
+  "species": "mammals",
+  "slug": "black-lemur",
+  "scientific": "Eulemur macaco",
+  "english": "Black Lemur",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-lemur/index.html"
+ },
+ {
+  "name": "クロサイ（ヒガシクロサイ）",
+  "species": "mammals",
+  "slug": "eastern-black-rhinoceros",
+  "scientific": "Diceros bicornis michaeli",
+  "english": "Eastern Black Rhinoceros",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/eastern-black-rhinoceros/index.html"
+ },
+ {
+  "name": "クロシロエリマキキツネザル",
+  "species": "mammals",
+  "slug": "black-and-white-ruffed-lemur",
+  "scientific": "Varecia variegata",
+  "english": "Black-and-White Ruffed Lemur",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-and-white-ruffed-lemur/index.html"
+ },
+ {
+  "name": "ケープハイラックス",
+  "species": "mammals",
+  "slug": "cape-hyrax",
+  "scientific": "Procavia capensis",
+  "english": "Cape Hyrax",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/cape-hyrax/index.html"
+ },
+ {
+  "name": "ケープペンギン",
+  "species": "birds",
+  "slug": "african-penguin",
+  "scientific": "Spheniscus demersus",
+  "english": "African Penguin",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/african-penguin/index.html"
+ },
+ {
+  "name": "コサンケイ",
+  "species": "birds",
+  "slug": "edwards-pheasant",
+  "scientific": "Lophura edwardsi",
+  "english": "Lophura edwardsi",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/edwards-pheasant/index.html"
+ },
+ {
+  "name": "コシジロハゲワシ",
+  "species": "birds",
+  "slug": "african-white-backed-vulture",
+  "scientific": "Gyps africanus",
+  "english": "African White-backed Vulture",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/african-white-backed-vulture/index.html"
+ },
+ {
+  "name": "コジュケイ",
+  "species": "birds",
+  "slug": "chinese-bamboo-partridge",
+  "scientific": "Bambusicola thoracicus",
+  "english": "Chinese Bamboo Partridge",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/chinese-bamboo-partridge/index.html"
+ },
+ {
+  "name": "コツメカワウソ",
+  "species": "mammals",
+  "slug": "oriental-small-clawed-otter",
+  "scientific": "Aonyx cinereus",
+  "english": "Oriental Small-clawed Otter",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/oriental-small-clawed-otter/index.html"
+ },
+ {
+  "name": "コハクチョウ",
+  "species": "birds",
+  "slug": "bewicks-swan",
+  "scientific": "Cygnus columbianus bewickii",
+  "english": "Bewick's Swan",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/bewicks-swan/index.html"
+ },
+ {
+  "name": "コビトカバ",
+  "species": "mammals",
+  "slug": "pygmy-hippopotamus",
+  "scientific": "Choeropsis liberiensis",
+  "english": "Pygmy Hippopotamus",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/pygmy-hippopotamus/index.html"
+ },
+ {
+  "name": "コンドル",
+  "species": "birds",
+  "slug": "andean-condor",
+  "scientific": "Vultur gryphus",
+  "english": "Andean Condor",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/andean-condor/index.html"
+ },
+ {
+  "name": "ジェフロイクモザル",
+  "species": "mammals",
+  "slug": "black-handed-spider-monkey",
+  "scientific": "Ateles geoffroyi",
+  "english": "Black-handed Spider Monkey",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/black-handed-spider-monkey/index.html"
+ },
+ {
+  "name": "シジュウカラガン",
+  "species": "birds",
+  "slug": "cackling-goose",
+  "scientific": "Branta hutchinsii leucopareia",
+  "english": "Cackling Goose",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/cackling-goose/index.html"
+ },
+ {
+  "name": "シマスカンク",
+  "species": "mammals",
+  "slug": "striped-skunk",
+  "scientific": "Mephitis mephitis",
+  "english": "Striped Skunk",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/striped-skunk/index.html"
+ },
+ {
+  "name": "ショウガラゴ",
+  "species": "mammals",
+  "slug": "lesser-bushbaby",
+  "scientific": "Galago senegalensis",
+  "english": "Lesser Bushbaby",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/lesser-bushbaby/index.html"
+ },
+ {
+  "name": "シラコバト",
+  "species": "birds",
+  "slug": "eurasian-collared-dove",
+  "scientific": "Streptopelia decaocto",
+  "english": "Eurasian Collared-dove",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/eurasian-collared-dove/index.html"
+ },
+ {
+  "name": "シロテテナガザル",
+  "species": "mammals",
+  "slug": "white-handed-gibbon",
+  "scientific": "Hylobates lar",
+  "english": "White-handed Gibbon",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/white-handed-gibbon/index.html"
+ },
+ {
+  "name": "シロフクロウ",
+  "species": "birds",
+  "slug": "snowy-owl",
+  "scientific": "Bubo scandiacus",
+  "english": "Snowy Owl",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/snowy-owl/index.html"
+ },
+ {
+  "name": "スンダスローロリス",
+  "species": "mammals",
+  "slug": "greater-slow-loris",
+  "scientific": "Nycticebus coucang",
+  "english": "Greater Slow Loris",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/greater-slow-loris/index.html"
+ },
+ {
+  "name": "ゼニガタアザラシ",
+  "species": "mammals",
+  "slug": "harbor-seal",
+  "scientific": "Phoca vitulina stejnegeri",
+  "english": "Harbor Seal",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/harbor-seal/index.html"
+ },
+ {
+  "name": "ダルマガエル（トウキョウダルマガエル）",
+  "species": "amphibians",
+  "slug": "tokyo-daruma-pond-frog",
+  "scientific": "Pelophylax porosus porosus",
+  "english": "Tokyo Daruma Pond Frog",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/tokyo-daruma-pond-frog/index.html"
+ },
+ {
+  "name": "タンチョウ",
+  "species": "birds",
+  "slug": "red-crowned-crane",
+  "scientific": "Grus japonensis",
+  "english": "Red-crowned Crane",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/red-crowned-crane/index.html"
+ },
+ {
+  "name": "ツキノワグマ（ニホンツキノワグマ）",
+  "species": "mammals",
+  "slug": "japanese-black-bear",
+  "scientific": "Ursus thibetanus japonicus",
+  "english": "Japanese Black Bear",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-black-bear/index.html"
+ },
+ {
+  "name": "ツチブタ",
+  "species": "mammals",
+  "slug": "aardvark",
+  "scientific": "Orycteropus afer",
+  "english": "Aardvark",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/aardvark/index.html"
+ },
+ {
+  "name": "デマレルーセットオオコウモリ",
+  "species": "mammals",
+  "slug": "leschenaults-rousette",
+  "scientific": "Rousettus leschenaultii",
+  "english": "Leschenault's Rousette",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/leschenaults-rousette/index.html"
+ },
+ {
+  "name": "テンジクネズミ（モルモット）",
+  "species": "mammals",
+  "slug": "domestic-guinea-pig",
+  "scientific": null,
+  "english": "Domestic Guinea Pig",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/domestic-guinea-pig/index.html"
+ },
+ {
+  "name": "トウキョウサンショウウオ",
+  "species": "amphibians",
+  "slug": "tokyo-salamander",
+  "scientific": "Hynobius tokyoensis",
+  "english": "Tokyo Salamander",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/tokyo-salamander/index.html"
+ },
+ {
+  "name": "トラ（スマトラトラ）",
+  "species": "mammals",
+  "slug": "sumatran-tiger",
+  "scientific": "Panthera tigris sumatrae",
+  "english": "Sumatran Tiger",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/sumatran-tiger/index.html"
+ },
+ {
+  "name": "ニシアフリカコガタワニ",
+  "species": "reptiles",
+  "slug": "west-african-dwarf-crocodile",
+  "scientific": "Osteolaemus tetraspis",
+  "english": "West African Dwarf Crocodile",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/west-african-dwarf-crocodile/index.html"
+ },
+ {
+  "name": "ニシゴリラ（ニシローランドゴリラ）",
+  "species": "mammals",
+  "slug": "western-lowland-gorilla",
+  "scientific": null,
+  "english": "Western Lowland Gorilla",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/western-lowland-gorilla/index.html"
+ },
+ {
+  "name": "ヒガシニホンアマガエル",
+  "species": "amphibians",
+  "slug": "japanese-tree-frog",
+  "scientific": "Dryophytes leopardus",
+  "english": "East Japan Tree Frog",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-tree-frog/index.html"
+ },
+ {
+  "name": "ニホンイシガメ",
+  "species": "reptiles",
+  "slug": "japanese-pond-turtle",
+  "scientific": "Mauremys japonica",
+  "english": "Japanese Pond Turtle",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-pond-turtle/index.html"
+ },
+ {
+  "name": "ニホンカモシカ",
+  "species": "mammals",
+  "slug": "japanese-serow",
+  "scientific": "Capricornis crispus",
+  "english": "Japanese Serow",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-serow/index.html"
+ },
+ {
+  "name": "ニホンコウノトリ",
+  "species": "birds",
+  "slug": "oriental-white-stork",
+  "scientific": "Ciconia boyciana",
+  "english": "Oriental White Stork",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/oriental-white-stork/index.html"
+ },
+ {
+  "name": "ニホンザル（ホンドザル）",
+  "species": "mammals",
+  "slug": "japanese-macaque",
+  "scientific": null,
+  "english": "Japanese Macaque",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-macaque/index.html"
+ },
+ {
+  "name": "ニホンリス",
+  "species": "mammals",
+  "slug": "japanese-squirrel",
+  "scientific": "Sciurus lis",
+  "english": "Japanese Squirrel",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/japanese-squirrel/index.html"
+ },
+ {
+  "name": "ハシビロコウ",
+  "species": "birds",
+  "slug": "shoebill",
+  "scientific": "Balaeniceps rex",
+  "english": "Shoebill",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/shoebill/index.html"
+ },
+ {
+  "name": "ハダカデバネズミ",
+  "species": "mammals",
+  "slug": "naked-mole-rat",
+  "scientific": "Heterocephalus glaber",
+  "english": "Naked Mole-rat",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/naked-mole-rat/index.html"
+ },
+ {
+  "name": "パラワンコクジャク",
+  "species": "birds",
+  "slug": "palawan-peacock-pheasant",
+  "scientific": "Polyplectron napoleonis",
+  "english": "Palawan Peacock Pheasant",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/palawan-peacock-pheasant/index.html"
+ },
+ {
+  "name": "ハリモグラ",
+  "species": "mammals",
+  "slug": "short-beaked-echidna",
+  "scientific": "Tachyglossus aculeatus",
+  "english": "Short-beaked Echidna",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/short-beaked-echidna/index.html"
+ },
+ {
+  "name": "ビルマニシキヘビ",
+  "species": "reptiles",
+  "slug": "burmese-python",
+  "scientific": "Python bivittatus",
+  "english": "Burmese Python",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/burmese-python/index.html"
+ },
+ {
+  "name": "フクロウ",
+  "species": "birds",
+  "slug": "ural-owl",
+  "scientific": "Strix uralensis",
+  "english": "Ural Owl",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/ural-owl/index.html"
+ },
+ {
+  "name": "フサオネズミカンガルー",
+  "species": "mammals",
+  "slug": "brush-tailed-rat-kangaroo",
+  "scientific": "Bettongia penicillata",
+  "english": "Brush-tailed Rat Kangaroo",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/brush-tailed-rat-kangaroo/index.html"
+ },
+ {
+  "name": "ブラッザグエノン",
+  "species": "mammals",
+  "slug": "de-brazzas-monkey",
+  "scientific": "Cercopithecus neglectus",
+  "english": "De Brazza's Monkey",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/de-brazzas-monkey/index.html"
+ },
+ {
+  "name": "ベニイロフラミンゴ",
+  "species": "birds",
+  "slug": "american-flamingo",
+  "scientific": "Phoenicopterus ruber",
+  "english": "American Flamingo",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/american-flamingo/index.html"
+ },
+ {
+  "name": "ベニジュケイ",
+  "species": "birds",
+  "slug": "temmincks-tragopan",
+  "scientific": "Tragopan temminckii",
+  "english": "Temminck's Tragopan",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/temmincks-tragopan/index.html"
+ },
+ {
+  "name": "ヘビクイワシ",
+  "species": "birds",
+  "slug": "secretarybird",
+  "scientific": "Sagittarius serpentarius",
+  "english": "Secretarybird",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/secretarybird/index.html"
+ },
+ {
+  "name": "ホウシャガメ",
+  "species": "reptiles",
+  "slug": "radiated-tortoise",
+  "scientific": "Astrochelys radiata",
+  "english": "Radiated Tortoise",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/radiated-tortoise/index.html"
+ },
+ {
+  "name": "ホオアカトキ",
+  "species": "birds",
+  "slug": "northern-bald-ibis",
+  "scientific": "Geronticus eremita",
+  "english": "Northern Bald Ibis",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/northern-bald-ibis/index.html"
+ },
+ {
+  "name": "ホオカザリヅル",
+  "species": "birds",
+  "slug": "wattled-crane",
+  "scientific": "Bugeranus carunculatus",
+  "english": "Wattled Crane",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/wattled-crane/index.html"
+ },
+ {
+  "name": "ホッキョクグマ",
+  "species": "mammals",
+  "slug": "polar-bear",
+  "scientific": "Ursus maritimus",
+  "english": "Polar Bear",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/polar-bear/index.html"
+ },
+ {
+  "name": "マヌルネコ",
+  "species": "mammals",
+  "slug": "pallas-cat",
+  "scientific": "Otocolobus manul",
+  "english": "Pallas' Cat",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/pallas-cat/index.html"
+ },
+ {
+  "name": "マレーガビアル",
+  "species": "reptiles",
+  "slug": "false-gharial",
+  "scientific": "Tomistoma schlegelii",
+  "english": "False Gharial",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/false-gharial/index.html"
+ },
+ {
+  "name": "ミヤコカナヘビ",
+  "species": "reptiles",
+  "slug": "miyako-grass-lizard",
+  "scientific": "Takydromus toyamai",
+  "english": "Miyako Grass Lizard",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/miyako-grass-lizard/index.html"
+ },
+ {
+  "name": "ミヤコドリ",
+  "species": "birds",
+  "slug": "eurasian-oystercatcher",
+  "scientific": "Haematopus ostralegus",
+  "english": "Eurasian Oystercatcher",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/eurasian-oystercatcher/index.html"
+ },
+ {
+  "name": "ヤギ",
+  "species": "mammals",
+  "slug": "goat",
+  "scientific": null,
+  "english": "Goat",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/goat/index.html"
+ },
+ {
+  "name": "ヨーロッパヘビトカゲ",
+  "species": "reptiles",
+  "slug": "european-glass-lizard",
+  "scientific": "Pseudopus apodus",
+  "english": "European Glass Lizard",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/european-glass-lizard/index.html"
+ },
+ {
+  "name": "ユーラシアカワウソ",
+  "species": "mammals",
+  "slug": "eurasian-otter",
+  "scientific": "Lutra lutra",
+  "english": "Eurasian Otter",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/eurasian-otter/index.html"
+ },
+ {
+  "name": "ライチョウ",
+  "species": "birds",
+  "slug": "rock-ptarmigan",
+  "scientific": "Lagopus muta japonica",
+  "english": "Rock Ptarmigan",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/rock-ptarmigan/index.html"
+ },
+ {
+  "name": "ルリカケス",
+  "species": "birds",
+  "slug": "lidths-jay",
+  "scientific": "Garrulus lidthi",
+  "english": "Lidth's Jay",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/lidths-jay/index.html"
+ },
+ {
+  "name": "レッサースローロリス",
+  "species": "mammals",
+  "slug": "lesser-slow-loris",
+  "scientific": "Nycticebus pygmaeus",
+  "english": "Pygmy Slow Loris",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/lesser-slow-loris/index.html"
+ },
+ {
+  "name": "レッサーパンダ（シセンレッサーパンダ）",
+  "species": "mammals",
+  "slug": "styans-red-panda",
+  "scientific": "Ailurus fulgens refulgens",
+  "english": null,
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/styans-red-panda/index.html"
+ },
+ {
+  "name": "ワオキツネザル",
+  "species": "mammals",
+  "slug": "ring-tailed-lemur",
+  "scientific": "Lemur catta",
+  "english": "Ring-tailed Lemur",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/ring-tailed-lemur/index.html"
+ },
+ {
+  "name": "ワタボウシタマリン",
+  "species": "mammals",
+  "slug": "cotton-top-tamarin",
+  "scientific": "Oedipomidas oedipus",
+  "english": "Cotton-top Tamarin",
+  "url": "https://www.tokyo-zoo.net/ueno/encyclopedia/cotton-top-tamarin/index.html"
+ }
+]

@@ -1,4 +1,4 @@
-/* どうぶつクイズ for SHARP Brain PW-SH5 (Windows CE 6.0, ARM926EJ-S)
+/* どうぶつくいず for SHARP Brain PW-SH5 (Windows CE 6.0, ARM926EJ-S)
  *
  * Two big animals are shown; tap the one matching the picture/name at the
  * top. Correct = huge red circle + "pinpon", wrong = huge blue X + "bubu".
@@ -19,17 +19,11 @@
 
 #define DW 854
 #define DH 480
-#define NANIMALS 12
 #define NQUESTIONS 10
-
-static const char *animal_names[NANIMALS] = {
-    "いぬ", "ねこ", "ぞう", "らいおん", "ぱんだ", "うさぎ",
-    "ぶた", "かえる", "くま", "ぺんぎん", "きりん", "さる"
-};
-#include "photos.h" /* PD/CC0 animal photos, 192x192 RGB565 */
+#include "species.h" /* Ueno Zoo species (hiragana names) + photo index */
 
 /* ---------------- game state ---------------- */
-enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3 };
+enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3, PHASE_LEVEL = 4 };
 enum { SOUND_NONE = 0, SOUND_PINPON = 1, SOUND_BUBU = 2 };
 
 typedef struct {
@@ -43,6 +37,7 @@ typedef struct {
     int phase;
     int last_correct;
     int score;
+    int level;
 } Game;
 
 static uint32_t rnd(Game *g)
@@ -54,20 +49,26 @@ static uint32_t rnd(Game *g)
 }
 static int rnd_below(Game *g, int n) { return (int)(rnd(g) % (uint32_t)n); }
 
-static void new_game(Game *g, uint32_t seed)
+static void new_game(Game *g, uint32_t seed, int level)
 {
     int pool[NANIMALS], i, j, run_side = -1, run_len = 0;
     g->rng = seed ? seed : 0x1234567u;
-    for (i = 0; i < NANIMALS; i++) pool[i] = i;
-    for (i = NANIMALS - 1; i > 0; i--) { /* shuffle */
-        j = rnd_below(g, i + 1);
-        int t = pool[i]; pool[i] = pool[j]; pool[j] = t;
+    {
+        int np = 0;
+        for (i = 0; i < NANIMALS; i++)
+            if (photo_count[i] > 0 && species_tier[i] == level) pool[np++] = i;
+        /* shuffle only the usable pool; targets come from pool[0..9] */
+        for (i = np - 1; i > 0; i--) {
+            j = rnd_below(g, i + 1);
+            int t = pool[i]; pool[i] = pool[j]; pool[j] = t;
+        }
+        for (i = np; i < NANIMALS; i++) pool[i] = pool[i % np];
     }
     for (i = 0; i < NQUESTIONS; i++) {
         int o;
         g->target[i] = pool[i];
-        do { o = rnd_below(g, NANIMALS); }
-        while (o == g->target[i] || (i > 0 && o == g->other[i - 1] && g->target[i] == g->target[i - 1]));
+        do { o = pool[rnd_below(g, NANIMALS)]; }
+        while (o == g->target[i]);
         g->other[i] = o;
         int side = rnd_below(g, 2);
         if (side == run_side && run_len >= 3) side ^= 1; /* avoid long runs */
@@ -76,6 +77,7 @@ static void new_game(Game *g, uint32_t seed)
         g->photo_target[i] = rnd_below(g, photo_count[g->target[i]]);
         g->photo_other[i] = rnd_below(g, photo_count[o]);
     }
+    g->level = level;
     g->qindex = 0;
     g->phase = PHASE_QUESTION;
     g->last_correct = 0;
@@ -94,10 +96,18 @@ static int game_tap(Game *g, int x, int y)
         g->phase = PHASE_FEEDBACK;
         return g->last_correct ? SOUND_PINPON : SOUND_BUBU;
     }
-    if (g->phase == PHASE_END) {
-        if (x >= 90 && x < 764 && y >= 230 && y < 420) {
-            new_game(g, rnd(g) ^ 0x51ab3u);
+    if (g->phase == PHASE_LEVEL) {
+        int lv;
+        for (lv = 0; lv < 3; lv++) {
+            int bx = 67 + lv * 260;
+            if (x >= bx && x < bx + 220 && y >= 190 && y < 390)
+                new_game(g, rnd(g) ^ 0x51ab3u, lv);
         }
+        return SOUND_NONE;
+    }
+    if (g->phase == PHASE_END) {
+        if (x >= 90 && x < 764 && y >= 230 && y < 420)
+            g->phase = PHASE_LEVEL;
     }
     return SOUND_NONE;
 }
@@ -120,6 +130,7 @@ static uint32_t *fb;
 static int fb_w, fb_h;
 
 #define RGB(r, g, b) (0xff000000u | ((uint32_t)(r) << 16) | ((uint32_t)(g) << 8) | (uint32_t)(b))
+#define C_WHITE RGB(255, 255, 255)
 static int SX(int x) { return x * fb_w / DW; }
 static int SY(int y) { return y * fb_h / DH; }
 
@@ -309,239 +320,52 @@ static void draw_text_centered(const char *s, int cx, int y, int size, uint32_t 
     draw_text(s, cx - text_width(s, size) / 2, y, size, c);
 }
 
-/* ---------------- animals ----------------
- * Local coordinates: -100..100 around (cx,cy), s = half size in design px.
- * Big simple faces, readable at a glance for a 2-year-old. */
-static int AX, AY, AS;
-static int lx(int v) { return AX + v * AS / 100; }
-static int ly(int v) { return AY + v * AS / 100; }
-static int ls(int v) { return v * AS / 100; }
-static void a_ellipse(int x, int y, int rx, int ry, uint32_t c)
-{ fill_ellipse_d(lx(x), ly(y), ls(rx), ls(ry), c); }
-static void a_circle(int x, int y, int r, uint32_t c)
-{ fill_circle_d(lx(x), ly(y), ls(r), c); }
-static void a_tri(int x1, int y1, int x2, int y2, int x3, int y3, uint32_t c)
-{ int p[6] = {lx(x1), ly(y1), lx(x2), ly(y2), lx(x3), ly(y3)}; fill_poly_d(p, 3, c); }
-static void a_line(int x1, int y1, int x2, int y2, int t, uint32_t c)
-{ thick_line_d(lx(x1), ly(y1), lx(x2), ly(y2), ls(t), c); }
-static void a_arc(int x, int y, int r, int t, int dir, uint32_t c)
-{ arc_d(lx(x), ly(y), ls(r), ls(t), dir, c); }
-
-#define C_BLACK  RGB(40, 32, 28)
-#define C_WHITE  RGB(255, 255, 255)
-#define C_PINK   RGB(255, 150, 170)
-#define C_CHEEK  RGB(255, 170, 175)
-#define C_OUTLINE RGB(90, 60, 45)
-
-static void eyes(int dx, int y, int r)
+/* ---------------- photos (photos.bin beside the exe) ----------------
+ * Raw 320x320 RGB565 photos (PD/CC0/CC BY/CC BY-SA, Wikimedia Commons).
+ * Header 16 bytes: "DBQZ", u32 species, u32 photo_size, u32 total.
+ * Only the two photos on screen are loaded, so the data file can
+ * approach 1GB without loading it into memory. */
+#define PHOTO_SIZE 320
+#define BIN_HEADER 16
+static uint16_t photo_buf[2][PHOTO_SIZE * PHOTO_SIZE];
+static int photo_cache_animal[2] = {-1, -1};
+static int photo_cache_idx[2] = {-1, -1};
+static int photo_cache_lru;
+#ifdef HOST_PREVIEW
+#include <stdio.h>
+static int load_photo_raw(int animal, int idx, uint16_t *dst)
 {
-    a_circle(-dx, y, r, C_BLACK);
-    a_circle(dx, y, r, C_BLACK);
-    a_circle(-dx + r / 3, y - r / 3, r / 3 + 1, C_WHITE);
-    a_circle(dx + r / 3, y - r / 3, r / 3 + 1, C_WHITE);
+    FILE *f = fopen("photos/photos.bin", "rb");
+    long off;
+    if (!f) f = fopen("build/photos.bin", "rb");
+    if (!f) return 0;
+    off = BIN_HEADER + (long)(photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE * 2;
+    if (fseek(f, off, SEEK_SET) != 0) { fclose(f); return 0; }
+    if (fread(dst, 2, PHOTO_SIZE * PHOTO_SIZE, f) != PHOTO_SIZE * PHOTO_SIZE) { fclose(f); return 0; }
+    fclose(f);
+    return 1;
 }
-static void cheeks(int dx, int y, int r)
+#else
+static int load_photo_raw(int animal, int idx, uint16_t *dst);
+#endif
+static const uint16_t *get_photo(int animal, int idx)
 {
-    a_ellipse(-dx, y, r, r * 2 / 3, C_CHEEK);
-    a_ellipse(dx, y, r, r * 2 / 3, C_CHEEK);
-}
-
-static void draw_animal(int id, int cx, int cy, int s)
-{
-    AX = cx; AY = cy; AS = s;
-    switch (id) {
-    case 0: { /* dog */
-        uint32_t fur = RGB(214, 164, 96), dark = RGB(146, 96, 52);
-        a_ellipse(-72, -18, 30, 58, dark);            /* floppy ears */
-        a_ellipse(72, -18, 30, 58, dark);
-        a_ellipse(0, 0, 78, 72, C_OUTLINE);
-        a_ellipse(0, 0, 74, 68, fur);
-        a_ellipse(0, 34, 42, 32, RGB(255, 240, 214)); /* muzzle */
-        eyes(34, -16, 10);
-        a_ellipse(0, 18, 16, 11, C_BLACK);             /* nose */
-        a_arc(0, 26, 22, 6, 1, C_BLACK);
-        a_ellipse(0, 58, 13, 16, C_PINK);              /* tongue */
-        cheeks(56, 22, 13);
-        break; }
-    case 1: { /* cat */
-        uint32_t fur = RGB(245, 166, 64);
-        a_tri(-70, -38, -62, -96, -18, -64, fur);      /* ears */
-        a_tri(70, -38, 62, -96, 18, -64, fur);
-        a_tri(-60, -50, -56, -82, -30, -62, C_PINK);
-        a_tri(60, -50, 56, -82, 30, -62, C_PINK);
-        a_ellipse(0, 4, 78, 70, C_OUTLINE);
-        a_ellipse(0, 4, 74, 66, fur);
-        a_line(-16, -58, -16, -40, 7, RGB(200, 120, 40)); /* stripes */
-        a_line(0, -62, 0, -42, 7, RGB(200, 120, 40));
-        a_line(16, -58, 16, -40, 7, RGB(200, 120, 40));
-        eyes(34, -8, 10);
-        a_tri(-9, 18, 9, 18, 0, 30, C_PINK);           /* nose */
-        a_arc(-11, 30, 12, 5, 1, C_BLACK);
-        a_arc(11, 30, 12, 5, 1, C_BLACK);
-        a_line(-46, 24, -88, 16, 4, C_BLACK);          /* whiskers */
-        a_line(-46, 36, -86, 40, 4, C_BLACK);
-        a_line(46, 24, 88, 16, 4, C_BLACK);
-        a_line(46, 36, 86, 40, 4, C_BLACK);
-        cheeks(54, 30, 12);
-        break; }
-    case 2: { /* elephant */
-        uint32_t skin = RGB(160, 175, 200), inner = RGB(205, 190, 210);
-        a_ellipse(-74, -4, 34, 52, skin);              /* big ears */
-        a_ellipse(74, -4, 34, 52, skin);
-        a_ellipse(-74, -4, 22, 38, inner);
-        a_ellipse(74, -4, 22, 38, inner);
-        a_ellipse(0, -6, 66, 64, RGB(90, 100, 125));
-        a_ellipse(0, -6, 62, 60, skin);
-        eyes(32, -26, 9);
-        a_line(0, 2, 0, 62, 30, skin);                 /* trunk */
-        a_line(0, 62, 14, 76, 26, skin);
-        a_tri(-34, 34, -20, 34, -28, 58, C_WHITE);     /* tusks */
-        a_tri(34, 34, 20, 34, 28, 58, C_WHITE);
-        cheeks(48, 8, 12);
-        break; }
-    case 3: { /* lion */
-        uint32_t mane = RGB(222, 120, 40), face = RGB(250, 205, 130);
-        int i;
-        for (i = 0; i < 12; i++) {                     /* scalloped mane */
-            static const int mx[12] = {0,44,76,88,76,44,0,-44,-76,-88,-76,-44};
-            static const int my[12] = {-88,-76,-44,0,44,76,88,76,44,0,-44,-76};
-            a_circle(mx[i], my[i], 30, mane);
+    int slot;
+    if (photo_count[animal] <= 0) return 0;
+    if (idx >= photo_count[animal]) idx = 0;
+    for (slot = 0; slot < 2; slot++)
+        if (photo_cache_animal[slot] == animal && photo_cache_idx[slot] == idx) {
+            photo_cache_lru = slot ^ 1;
+            return photo_buf[slot];
         }
-        a_circle(0, 0, 88, mane);
-        a_circle(-52, -52, 18, face);                  /* ears */
-        a_circle(52, -52, 18, face);
-        a_ellipse(0, 2, 64, 60, face);
-        eyes(30, -14, 10);
-        a_ellipse(0, 24, 30, 22, RGB(255, 240, 214));
-        a_tri(-12, 12, 12, 12, 0, 26, RGB(160, 70, 60));
-        a_arc(0, 24, 18, 6, 1, C_BLACK);
-        cheeks(48, 18, 12);
-        break; }
-    case 4: { /* panda */
-        a_circle(-58, -58, 26, C_BLACK);               /* ears */
-        a_circle(58, -58, 26, C_BLACK);
-        a_ellipse(0, 2, 78, 72, RGB(120, 120, 120));
-        a_ellipse(0, 2, 74, 68, C_WHITE);
-        a_ellipse(-34, -14, 20, 26, C_BLACK);          /* eye patches */
-        a_ellipse(34, -14, 20, 26, C_BLACK);
-        a_circle(-34, -14, 8, C_WHITE);
-        a_circle(34, -14, 8, C_WHITE);
-        a_circle(-34, -14, 5, C_BLACK);
-        a_circle(34, -14, 5, C_BLACK);
-        a_ellipse(0, 22, 12, 8, C_BLACK);
-        a_arc(0, 28, 18, 6, 1, C_BLACK);
-        cheeks(54, 24, 12);
-        break; }
-    case 5: { /* rabbit */
-        a_ellipse(-34, -72, 20, 52, C_WHITE);          /* long ears */
-        a_ellipse(34, -72, 20, 52, C_WHITE);
-        a_ellipse(-34, -72, 10, 38, C_PINK);
-        a_ellipse(34, -72, 10, 38, C_PINK);
-        a_ellipse(0, 16, 72, 62, RGB(170, 160, 165));
-        a_ellipse(0, 16, 68, 58, C_WHITE);
-        eyes(32, 2, 10);
-        a_tri(-8, 30, 8, 30, 0, 40, C_PINK);
-        a_arc(0, 38, 16, 5, 1, C_BLACK);
-        fill_rect_d(lx(-11), ly(50), lx(11), ly(68), C_WHITE); /* teeth */
-        a_line(0, 50, 0, 68, 3, RGB(170, 160, 165));
-        cheeks(50, 34, 13);
-        break; }
-    case 6: { /* pig */
-        uint32_t skin = RGB(255, 183, 197), deep = RGB(244, 130, 160);
-        a_tri(-66, -40, -58, -84, -20, -60, skin);
-        a_tri(66, -40, 58, -84, 20, -60, skin);
-        a_tri(-58, -50, -53, -72, -32, -58, deep);
-        a_tri(58, -50, 53, -72, 32, -58, deep);
-        a_ellipse(0, 2, 78, 70, RGB(200, 110, 135));
-        a_ellipse(0, 2, 74, 66, skin);
-        eyes(36, -20, 10);
-        a_ellipse(0, 26, 30, 22, deep);                /* snout */
-        a_ellipse(-11, 26, 6, 9, RGB(170, 70, 100));
-        a_ellipse(11, 26, 6, 9, RGB(170, 70, 100));
-        cheeks(56, 22, 12);
-        break; }
-    case 7: { /* frog */
-        uint32_t skin = RGB(110, 200, 90);
-        a_circle(-42, -58, 26, skin);                  /* eye bumps */
-        a_circle(42, -58, 26, skin);
-        a_ellipse(0, 10, 82, 64, RGB(60, 140, 60));
-        a_ellipse(0, 10, 78, 60, skin);
-        a_circle(-42, -58, 18, C_WHITE);
-        a_circle(42, -58, 18, C_WHITE);
-        a_circle(-42, -56, 9, C_BLACK);
-        a_circle(42, -56, 9, C_BLACK);
-        a_circle(-39, -60, 3, C_WHITE);
-        a_circle(45, -60, 3, C_WHITE);
-        a_arc(0, 6, 52, 8, 1, RGB(40, 100, 40));       /* wide smile */
-        cheeks(58, 34, 14);
-        break; }
-    case 8: { /* bear */
-        uint32_t fur = RGB(150, 100, 62), tan = RGB(232, 196, 150);
-        a_circle(-58, -56, 26, fur);
-        a_circle(58, -56, 26, fur);
-        a_circle(-58, -56, 13, tan);
-        a_circle(58, -56, 13, tan);
-        a_ellipse(0, 2, 78, 72, C_OUTLINE);
-        a_ellipse(0, 2, 74, 68, fur);
-        a_ellipse(0, 34, 40, 30, tan);
-        eyes(34, -16, 10);
-        a_ellipse(0, 20, 15, 10, C_BLACK);
-        a_arc(0, 28, 20, 6, 1, C_BLACK);
-        cheeks(56, 22, 12);
-        break; }
-    case 9: { /* penguin */
-        uint32_t body = RGB(52, 64, 96);
-        a_ellipse(0, 0, 74, 84, RGB(30, 38, 60));
-        a_ellipse(0, 0, 70, 80, body);
-        a_ellipse(0, 14, 52, 62, C_WHITE);             /* face/belly */
-        eyes(26, -30, 9);
-        a_tri(-14, -8, 14, -8, 0, 12, RGB(250, 160, 40)); /* beak */
-        cheeks(44, -2, 11);
-        a_ellipse(-30, 76, 18, 9, RGB(250, 160, 40));  /* feet */
-        a_ellipse(30, 76, 18, 9, RGB(250, 160, 40));
-        break; }
-    case 10: { /* giraffe */
-        uint32_t fur = RGB(250, 205, 90), spot = RGB(190, 120, 50);
-        a_line(-30, -58, -36, -92, 10, fur);           /* ossicones */
-        a_line(30, -58, 36, -92, 10, fur);
-        a_circle(-37, -95, 12, spot);
-        a_circle(37, -95, 12, spot);
-        a_ellipse(-68, -48, 22, 13, fur);              /* ears */
-        a_ellipse(68, -48, 22, 13, fur);
-        a_ellipse(0, 0, 70, 76, RGB(190, 140, 60));
-        a_ellipse(0, 0, 66, 72, fur);
-        a_circle(-44, -34, 13, spot);                  /* spots */
-        a_circle(48, -20, 11, spot);
-        a_circle(-52, 18, 10, spot);
-        a_circle(30, -52, 9, spot);
-        eyes(32, -18, 10);
-        a_ellipse(0, 42, 40, 30, RGB(255, 236, 190));  /* muzzle */
-        a_ellipse(-14, 38, 6, 9, spot);
-        a_ellipse(14, 38, 6, 9, spot);
-        a_arc(0, 48, 18, 6, 1, C_BLACK);
-        cheeks(54, 24, 11);
-        break; }
-    default: { /* monkey */
-        uint32_t fur = RGB(146, 96, 60), tan = RGB(245, 214, 170);
-        a_circle(-76, -6, 24, fur);                    /* ears */
-        a_circle(76, -6, 24, fur);
-        a_circle(-76, -6, 12, tan);
-        a_circle(76, -6, 12, tan);
-        a_ellipse(0, 0, 74, 72, C_OUTLINE);
-        a_ellipse(0, 0, 70, 68, fur);
-        a_circle(-30, -18, 34, tan);                   /* face */
-        a_circle(30, -18, 34, tan);
-        a_ellipse(0, 30, 46, 36, tan);
-        eyes(30, -18, 10);
-        a_ellipse(-9, 26, 5, 7, RGB(160, 110, 70));    /* nostrils */
-        a_ellipse(9, 26, 5, 7, RGB(160, 110, 70));
-        a_arc(0, 34, 24, 7, 1, C_BLACK);
-        cheeks(52, 22, 11);
-        break; }
-    }
+    slot = photo_cache_lru;
+    if (!load_photo_raw(animal, idx, photo_buf[slot])) return 0;
+    photo_cache_animal[slot] = animal;
+    photo_cache_idx[slot] = idx;
+    photo_cache_lru = slot ^ 1;
+    return photo_buf[slot];
 }
 
-/* ---------------- photos ---------------- */
 static uint32_t photo_sample(const uint16_t *img, int fx, int fy) /* fx,fy: 8.8 fixed */
 {
     int x0 = fx >> 8, y0 = fy >> 8, tx = fx & 255, ty = fy & 255;
@@ -559,7 +383,14 @@ static uint32_t photo_sample(const uint16_t *img, int fx, int fy) /* fx,fy: 8.8 
 }
 static void draw_photo(int animal, int idx, int cx, int cy, int size)
 {
-    const uint16_t *img = photo_data + (photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE;
+    const uint16_t *img = get_photo(animal, idx);
+    if (!img) { /* data file missing: name panel instead of a photo */
+        int half = size / 2;
+        round_rect_d(cx - half - 8, cy - half - 8, cx + half + 8, cy + half + 8, size / 8 + 8, C_WHITE);
+        round_rect_d(cx - half, cy - half, cx + half, cy + half, size / 8, RGB(200, 200, 200));
+        draw_text_centered(animal_names[animal], cx, cy - 20, 40, RGB(70, 50, 40));
+        return;
+    }
     int half = size / 2, rad = size / 8, dx, dy;
     round_rect_d(cx - half - 8, cy - half - 8, cx + half + 8, cy + half + 8, rad + 8, C_WHITE);
     for (dy = -half; dy < half; dy++)
@@ -578,10 +409,7 @@ static void draw_photo(int animal, int idx, int cx, int cy, int size)
 /* big=1: main choice (photo 330px / illustration), big=0: question pill */
 static void draw_choice(int animal, int photo_idx, int cx, int cy, int big)
 {
-    if (photo_idx < photo_count[animal])
-        draw_photo(animal, photo_idx, cx, cy, big ? 330 : 80);
-    else
-        draw_animal(animal, cx, cy, big ? 178 : 40);
+    draw_photo(animal, photo_idx, cx, cy, big ? 330 : 80);
 }
 
 /* ---------------- screens ---------------- */
@@ -598,6 +426,37 @@ static void render(Game *g, uint32_t *buf, int w, int h)
     fb = buf; fb_w = w; fb_h = h;
     fill_rect_d(0, 0, DW, DH, RGB(255, 248, 230));     /* cream */
 
+    if (g->phase == PHASE_LEVEL) {
+        static const char *lv_name[3] = {"初級", "中級", "上級"};
+        static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
+        int lv;
+        draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
+        draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
+        for (lv = 0; lv < 3; lv++) {
+            int bx = 67 + lv * 260;
+            round_rect_d(bx, 200, bx + 220, 390, 40, RGB(190, 170, 150));
+            round_rect_d(bx, 190, bx + 220, 380, 40, lv_c[lv]);
+            draw_text_centered(lv_name[lv], bx + 110, 258, 72, C_WHITE);
+        }
+        draw_exit_button();
+        return;
+    }
+
+    if (g->phase == PHASE_LEVEL) {
+        static const char *lv_name[3] = {"初級", "中級", "上級"};
+        static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
+        int lv;
+        draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
+        draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
+        for (lv = 0; lv < 3; lv++) {
+            int bx = 67 + lv * 260;
+            round_rect_d(bx, 200, bx + 220, 390, 40, RGB(190, 170, 150));
+            round_rect_d(bx, 190, bx + 220, 380, 40, lv_c[lv]);
+            draw_text_centered(lv_name[lv], bx + 110, 258, 72, C_WHITE);
+        }
+        draw_exit_button();
+        return;
+    }
     if (g->phase == PHASE_END) {
         static const int conf_x[14] = {60,150,250,360,480,590,700,800,110,300,540,760,200,650};
         static const int conf_y[14] = {40,90,36,80,44,92,40,86,150,170,160,150,420,425};
@@ -605,7 +464,20 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         int i;
         for (i = 0; i < 14; i++)
             fill_circle_d(conf_x[i], conf_y[i], 13, conf_c[i % 4]);
-        draw_text_centered("よくできました！", DW / 2, 64, 68, RGB(230, 90, 60));
+        draw_text_centered("よくできました！", DW / 2, 36, 64, RGB(230, 90, 60));
+        {
+            char line[64];
+            /* "10もんちゅう Xもん せいかい！" built without printf */
+            const char *pre = "10もんちゅう ";
+            const char *post = "もん せいかい！";
+            int n = 0;
+            while (*pre) line[n++] = *pre++;
+            if (g->score >= 10) line[n++] = '1';
+            line[n++] = (char)('0' + g->score % 10);
+            while (*post) line[n++] = *post++;
+            line[n] = 0;
+            draw_text_centered(line, DW / 2, 122, 44, RGB(70, 50, 40));
+        }
         round_rect_d(90, 240, 764, 420, 70, RGB(190, 110, 30));   /* button shadow */
         round_rect_d(90, 230, 764, 410, 70, RGB(250, 150, 40));
         draw_text_centered("さいしょから？", DW / 2, 284, 72, C_WHITE);
@@ -627,16 +499,18 @@ static void render(Game *g, uint32_t *buf, int w, int h)
     /* question pill overlay at the top center */
     {
         int t = g->target[g->qindex];
-        char label[64];
-        int lw, pill_w, pill_x;
+        char label[96];
+        int lw, pill_w, pill_x, fs = 58;
         strcpy(label, animal_names[t]);
         strcat(label, "はどっち？");
-        lw = text_width(label, 58);
+        while (fs > 24 && text_width(label, fs) > 560) fs -= 2;
+        lw = text_width(label, fs);
         pill_w = lw + 130;
+        if (pill_w > 760) pill_w = 760;
         pill_x = (DW - pill_w) / 2;
         round_rect_d(pill_x, 8, pill_x + pill_w, 100, 44, RGB(255, 255, 255));
         draw_choice(t, g->photo_target[g->qindex], pill_x + 52, 54, 0);
-        draw_text(label, pill_x + 108, 24, 58, RGB(70, 50, 40));
+        draw_text(label, pill_x + 108, 54 - fs / 2, fs, RGB(70, 50, 40));
     }
 
     /* progress dots */
@@ -657,22 +531,40 @@ static void render(Game *g, uint32_t *buf, int w, int h)
             ring_d(DW / 2, 240, 226, 66, C_WHITE);     /* halo */
             ring_d(DW / 2, 240, 226, 50, RGB(235, 40, 50)); /* huge maru */
         } else {
+            int cs = g->correct_side[g->qindex];
+            int left_a = cs == 0 ? g->target[g->qindex] : g->other[g->qindex];
+            int right_a = cs == 1 ? g->target[g->qindex] : g->other[g->qindex];
             thick_line_d(212, 28, 642, 452, 80, C_WHITE);
             thick_line_d(642, 28, 212, 452, 80, C_WHITE);
             thick_line_d(212, 28, 642, 452, 60, RGB(40, 90, 220)); /* huge batsu */
             thick_line_d(642, 28, 212, 452, 60, RGB(40, 90, 220));
+            /* names under both photos so the child learns them */
+            {
+                int side;
+                for (side = 0; side < 2; side++) {
+                    const char *nm = animal_names[side ? right_a : left_a];
+                    int cx = side ? 640 : 213, fs = 44, w;
+                    while (fs > 22 && text_width(nm, fs) > 330) fs -= 2;
+                    w = text_width(nm, fs) + 36;
+                    round_rect_d(cx - w / 2, 398, cx + w / 2, 398 + fs + 18, 24, C_WHITE);
+                    draw_text_centered(nm, cx, 407, fs, RGB(40, 60, 160));
+                }
+            }
         }
     }
     if (g->phase == PHASE_LOCKED) blend_gray(200);
-    {   /* version "1.3" drawn with segments (no ASCII glyphs embedded) */
+    {   /* version "2.0" drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
-        thick_line_d(802, 454, 802, 472, 4, vc);                    /* 1 */
-        fill_circle_d(814, 470, 3, vc);                             /* . */
-        thick_line_d(824, 454, 838, 454, 4, vc);                    /* 2 top */
-        thick_line_d(838, 454, 838, 463, 4, vc);
-        thick_line_d(824, 463, 838, 463, 4, vc);
-        thick_line_d(838, 463, 838, 472, 4, vc);
-        thick_line_d(824, 472, 838, 472, 4, vc);
+        thick_line_d(790, 454, 804, 454, 4, vc);                    /* 2 */
+        thick_line_d(804, 454, 804, 463, 4, vc);
+        thick_line_d(790, 463, 804, 463, 4, vc);
+        thick_line_d(790, 463, 790, 472, 4, vc);
+        thick_line_d(790, 472, 804, 472, 4, vc);
+        fill_circle_d(812, 470, 3, vc);                             /* . */
+        thick_line_d(822, 454, 836, 454, 4, vc);                    /* 0 */
+        thick_line_d(822, 472, 836, 472, 4, vc);
+        thick_line_d(822, 454, 822, 472, 4, vc);
+        thick_line_d(836, 454, 836, 472, 4, vc);
     }
     draw_exit_button();
 }
@@ -698,7 +590,8 @@ int main(void)
 {
     Game g;
     int i, seen[NANIMALS] = {0};
-    new_game(&g, 20270101u);
+    new_game(&g, 20270101u, 0);
+    render(&g, host_fb, DW, DH); /* level screen is rendered in main flow below */
     for (i = 0; i < NQUESTIONS; i++) {
         if (g.target[i] == g.other[i]) { printf("FAIL same pair q%d\n", i); return 1; }
         seen[g.target[i]]++;
@@ -729,15 +622,20 @@ int main(void)
     }
     if (g.phase != PHASE_END) { printf("FAIL not end after 10, phase=%d q=%d\n", g.phase, g.qindex); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/end.ppm");
-    /* restart via big button */
+    /* restart via big button -> level select, then pick 上級 */
     game_tap(&g, DW / 2, 320);
-    if (g.phase != PHASE_QUESTION || g.qindex != 0) { printf("FAIL restart\n"); return 1; }
-    /* animal sheet: all 12 */
+    if (g.phase != PHASE_LEVEL) { printf("FAIL restart to level\n"); return 1; }
+    render(&g, host_fb, DW, DH); save_ppm("preview/level.ppm");
+    game_tap(&g, 67 + 2 * 260 + 110, 290);
+    if (g.phase != PHASE_QUESTION || g.qindex != 0 || g.level != 2) { printf("FAIL level pick\n"); return 1; }
+    for (i = 0; i < NQUESTIONS; i++)
+        if (species_tier[g.target[i]] != 2) { printf("FAIL tier q%d\n", i); return 1; }
+    /* animal sheet: first 12 species */
     {
         int a;
         fb = host_fb; fb_w = DW; fb_h = DH;
         fill_rect_d(0, 0, DW, DH, RGB(255, 248, 230));
-        for (a = 0; a < NANIMALS; a++) {
+        for (a = 0; a < 12; a++) {
             int cx = 107 + (a % 4) * 213, cy = 72 + (a / 4) * 160;
             draw_photo(a, 0, cx, cy, 124);
             draw_text_centered(animal_names[a], cx, cy + 68, 26, RGB(70, 50, 40));
@@ -751,6 +649,30 @@ int main(void)
 /* ---------------- Windows CE front-end ---------------- */
 #include <windows.h>
 #include <mmsystem.h>
+
+static int load_photo_raw(int animal, int idx, uint16_t *dst)
+{
+    WCHAR path[MAX_PATH];
+    DWORD n = GetModuleFileNameW(NULL, path, MAX_PATH);
+    HANDLE fh;
+    DWORD got = 0, want = PHOTO_SIZE * PHOTO_SIZE * 2;
+    LONG off;
+    if (!n) return 0;
+    while (n > 0 && path[n - 1] != L'\\') n--;
+    lstrcpyW(path + n, L"photos.bin");
+    fh = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, NULL,
+                     OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
+    if (fh == INVALID_HANDLE_VALUE) return 0;
+    off = BIN_HEADER + (LONG)(photo_offset[animal] + idx) * PHOTO_SIZE * PHOTO_SIZE * 2;
+    if (SetFilePointer(fh, off, NULL, FILE_BEGIN) == INVALID_SET_FILE_POINTER) {
+        CloseHandle(fh); return 0;
+    }
+    if (!ReadFile(fh, dst, want, &got, NULL) || got != want) {
+        CloseHandle(fh); return 0;
+    }
+    CloseHandle(fh);
+    return 1;
+}
 
 static Game game;
 static HWND hwnd_main;
@@ -892,7 +814,8 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE hPrev, LPWSTR cmd, int show)
     if (!dib || !dib_bits) return 1;
     SelectObject(mem_dc, dib);
 
-    new_game(&game, GetTickCount() ^ 0x51ab3u);
+    new_game(&game, GetTickCount() ^ 0x51ab3u, 0);
+    game.phase = PHASE_LEVEL;
     SetForegroundWindow(hwnd_main);
     go_fullscreen();
     redraw();

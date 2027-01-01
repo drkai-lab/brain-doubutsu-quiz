@@ -10,5 +10,5 @@ with zipfile.ZipFile(out, 'w', zipfile.ZIP_DEFLATED) as z:
             z.write(p, os.path.relpath(p, src) + '/')
         for f in sorted(files):
             p = os.path.join(root, f)
-            z.write(p, os.path.relpath(p, src))
+            z.write(p, os.path.relpath(p, src), compress_type=zipfile.ZIP_STORED if f=='photos.bin' else zipfile.ZIP_DEFLATED)
 print('wrote', out)
