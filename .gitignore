@@ -12,3 +12,6 @@ photos/selected/*_raw.jpg
 photos/photos.bin
 photos/ueno/
 *.log
+dist_fish/
+photos/oarai/
+photos/photos_fish.bin

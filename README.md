@@ -64,3 +64,12 @@ make zip        # 配布ZIPを作成（日本語フォルダ名の文字化け�
 
 MIT License（Copyright (c) 2027 AppWizz Kai）。詳細は [LICENSE](LICENSE) を見てください。
 同梱の exeopener は [third_party/exeopener-LICENSE.txt](third_party/exeopener-LICENSE.txt) のとおり MIT License です。
+
+## おさかなクイズ（大洗水族館）
+
+同じ仕組みで、アクアワールド茨城県大洗水族館の魚類版「おさかなクイズ」もあります。
+公式サメ一覧56種と展示魚25種の合計81種から、パブリックドメイン／CC0の写真が
+集まった53種・527枚を出題します（写真はすべてパブリックドメイン／CC0、
+出典は [PHOTO_CREDITS_FISH.md](PHOTO_CREDITS_FISH.md)）。
+[Releases](../../releases) の `brain-osakana-quiz-pwsh5.zip`（約26MB）を展開し、
+「アプリ／おさかなクイズ」をmicroSDカードに入れてください。

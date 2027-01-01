@@ -1,0 +1,681 @@
+[
+ {
+  "name": "アブラボウズ",
+  "slug": "erilepis-zonifer",
+  "scientific": "Erilepis zonifer",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "イロカエルアンコウ",
+  "slug": "antennarius-striatus",
+  "scientific": "Antennarius striatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "エゾメバル",
+  "slug": "sebastes-taczanowskii",
+  "scientific": "Sebastes taczanowskii",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "オールドワイフ",
+  "slug": "enoplosus-armatus",
+  "scientific": "Enoplosus armatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "カクレクマノミ",
+  "slug": "amphiprion-ocellaris",
+  "scientific": "Amphiprion ocellaris",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "カナガシラ",
+  "slug": "lepidotrigla-microptera",
+  "scientific": "Lepidotrigla microptera",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "キツネメバル",
+  "slug": "sebastes-vulpes",
+  "scientific": "Sebastes vulpes",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "キンメダイ",
+  "slug": "beryx-splendens",
+  "scientific": "Beryx splendens",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "クロソイ",
+  "slug": "sebastes-schlegelii",
+  "scientific": "Sebastes schlegelii",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ケムシカジカ",
+  "slug": "hemitripterus-villosus",
+  "scientific": "Hemitripterus villosus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "コガネガレイ",
+  "slug": "limanda-aspera",
+  "scientific": "Limanda aspera",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "サメガレイ",
+  "slug": "clidoderma-asperrimum",
+  "scientific": "Clidoderma asperrimum",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "シマゾイ",
+  "slug": "sebastes-trivittatus",
+  "scientific": "Sebastes trivittatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "スケトウダラ",
+  "slug": "gadus-chalcogrammus",
+  "scientific": "Gadus chalcogrammus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ホッケ",
+  "slug": "pleurogrammus-azonus",
+  "scientific": "Pleurogrammus azonus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "マイワシ",
+  "slug": "sardinops-melanostictus",
+  "scientific": "Sardinops melanostictus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "マンボウ",
+  "slug": "mola-mola",
+  "scientific": "Mola mola",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ムラソイ",
+  "slug": "sebastes-pachycephalus",
+  "scientific": "Sebastes pachycephalus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ユメカサゴ",
+  "slug": "helicolenus-hilgendorfii",
+  "scientific": "Helicolenus hilgendorfii",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "タイリクバラタナゴ",
+  "slug": "rhodeus-ocellatus",
+  "scientific": "Rhodeus ocellatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "タモロコ",
+  "slug": "gnathopogon-elongatus",
+  "scientific": "Gnathopogon elongatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ドジョウ",
+  "slug": "misgurnus-anguillicaudatus",
+  "scientific": "Misgurnus anguillicaudatus",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ミナミメダカ",
+  "slug": "oryzias-latipes",
+  "scientific": "Oryzias latipes",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "モツゴ",
+  "slug": "pseudorasbora-parva",
+  "scientific": "Pseudorasbora parva",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "メガネカスベ",
+  "slug": "raja-pulchra",
+  "scientific": "Raja pulchra",
+  "english": null,
+  "group": "fish"
+ },
+ {
+  "name": "ノコギリザメ",
+  "slug": "pristiophorus-japonicus",
+  "scientific": "Pristiophorus japonicus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/pristiophorus-japonicus/"
+ },
+ {
+  "name": "コロザメ",
+  "slug": "squatina-nebulosa",
+  "scientific": "Squatina nebulosa",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/squatina-nebulosa/"
+ },
+ {
+  "name": "カスザメ",
+  "slug": "squatina-japonica",
+  "scientific": "Squatina japonica",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/squatina-japonica/"
+ },
+ {
+  "name": "ヒゲツノザメ",
+  "slug": "cirrhigaleus-barbifer",
+  "scientific": "Cirrhigaleus barbifer",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/cirrhigaleus-barbifer/"
+ },
+ {
+  "name": "フトツノザメ",
+  "slug": "squalus-mitsukurii",
+  "scientific": "Squalus mitsukurii",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/squalus-mitsukurii/"
+ },
+ {
+  "name": "アブラツノザメ",
+  "slug": "squalus-suckleyi",
+  "scientific": "Squalus suckleyi",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/squalus-suckleyi/"
+ },
+ {
+  "name": "シロシュモクザメ",
+  "slug": "sphyrna-zygaena",
+  "scientific": "Sphyrna zygaena",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/sphyrna-zygaena/"
+ },
+ {
+  "name": "アカシュモクザメ",
+  "slug": "sphyrna-lewini",
+  "scientific": "Sphyrna lewini",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/sphyrna-lewini/"
+ },
+ {
+  "name": "カマストガリザメ",
+  "slug": "carcharhinus-limbatus",
+  "scientific": "Carcharhinus limbatus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharhinus-limbatus/"
+ },
+ {
+  "name": "ネムリブカ",
+  "slug": "triaenodon-obesus",
+  "scientific": "Triaenodon obesus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/triaenodon-obesus/"
+ },
+ {
+  "name": "レモンザメ",
+  "slug": "negaprion-acutidens",
+  "scientific": "Negaprion acutidens",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/negaprion-acutidens/"
+ },
+ {
+  "name": "ツマグロ",
+  "slug": "carcharhinus-melanopterus",
+  "scientific": "Carcharhinus melanopterus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharhinus-melanopterus/"
+ },
+ {
+  "name": "スミツキザメ",
+  "slug": "carcharhinus-tjutjot",
+  "scientific": "Carcharhinus tjutjot",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharhinus-tjutjot/"
+ },
+ {
+  "name": "ハナザメ",
+  "slug": "carcharhinus-brevipinna",
+  "scientific": "Carcharhinus brevipinna",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharhinus-brevipinna/"
+ },
+ {
+  "name": "クロヘリメジロザメ",
+  "slug": "carcharhinus-brachyurus",
+  "scientific": "Carcharhinus brachyurus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharhinus-brachyurus/"
+ },
+ {
+  "name": "ドチザメ",
+  "slug": "triakis-scyllium",
+  "scientific": "Triakis scyllium",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/triakis-scyllium/"
+ },
+ {
+  "name": "ホシザメ",
+  "slug": "mustelus-manazo",
+  "scientific": "Mustelus manazo",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/mustelus-manazo/"
+ },
+ {
+  "name": "シロザメ",
+  "slug": "mustelus-griseus",
+  "scientific": "Mustelus griseus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/mustelus-griseus/"
+ },
+ {
+  "name": "エイラクブカ",
+  "slug": "hemitriakis-japanica",
+  "scientific": "Hemitriakis japanica",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/hemitriakis-japanica/"
+ },
+ {
+  "name": "タイワンザメ",
+  "slug": "proscyllium-habereri",
+  "scientific": "Proscyllium habereri",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/proscyllium-habereri/"
+ },
+ {
+  "name": "バンデッドサンドキャットシャーク",
+  "slug": "atelomycterus-fasciatus",
+  "scientific": "Atelomycterus fasciatus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/atelomycterus-fasciatus/"
+ },
+ {
+  "name": "ストライプドキャットシャーク",
+  "slug": "poroderma-africanum",
+  "scientific": "Poroderma africanum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/poroderma-africanum/"
+ },
+ {
+  "name": "ブラウンシャイシャーク",
+  "slug": "haploblepharus-fuscus",
+  "scientific": "Haploblepharus fuscus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/haploblepharus-fuscus/"
+ },
+ {
+  "name": "スモールスポッテッドキャットシャーク",
+  "slug": "scyliorhinus-canicula",
+  "scientific": "Scyliorhinus canicula",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/scyliorhinus-canicula/"
+ },
+ {
+  "name": "トラザメ",
+  "slug": "scyliorhinus-torazame",
+  "scientific": "Scyliorhinus torazame",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/scyliorhinus-torazame/"
+ },
+ {
+  "name": "スウェルシャーク",
+  "slug": "cephaloscyllium-ventriosum",
+  "scientific": "Cephaloscyllium ventriosum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/cephaloscyllium-ventriosum/"
+ },
+ {
+  "name": "ナヌカザメ",
+  "slug": "cephaloscyllium-umbratile",
+  "scientific": "Cephaloscyllium umbratile",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/cephaloscyllium-umbratile/"
+ },
+ {
+  "name": "ニホンヤモリザメ",
+  "slug": "galeus-nipponensis",
+  "scientific": "Galeus nipponensis",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/galeus-nipponensis/"
+ },
+ {
+  "name": "イモリザメ",
+  "slug": "paramaturus-pilosus",
+  "scientific": "Paramaturus pilosus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/paramaturus-pilosus/"
+ },
+ {
+  "name": "オーストラリアンマーブルキャットシャーク",
+  "slug": "atelomycterus-macleayi",
+  "scientific": "Atelomycterus macleayi",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/atelomycterus-macleayi/"
+ },
+ {
+  "name": "サンゴトラザメ",
+  "slug": "atelomycterus-marmoratus",
+  "scientific": "Atelomycterus marmoratus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/atelomycterus-marmoratus/"
+ },
+ {
+  "name": "バリキャットシャーク",
+  "slug": "atelomycterus-baliensis",
+  "scientific": "Atelomycterus baliensis",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/atelomycterus-baliensis/"
+ },
+ {
+  "name": "シロワニ",
+  "slug": "carcharias-taurus",
+  "scientific": "Carcharias taurus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/carcharias-taurus/"
+ },
+ {
+  "name": "ブラインドシャーク",
+  "slug": "brachaelurus-waddi",
+  "scientific": "Brachaelurus waddi",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/brachaelurus-waddi/"
+ },
+ {
+  "name": "トラフザメ",
+  "slug": "stegostoma-fasciatum",
+  "scientific": "Stegostoma fasciatum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/stegostoma-fasciatum/"
+ },
+ {
+  "name": "ナースシャーク",
+  "slug": "ginglymostoma-cirratum",
+  "scientific": "Ginglymostoma cirratum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/ginglymostoma-cirratum/"
+ },
+ {
+  "name": "ショートテールナースシャーク",
+  "slug": "pseudoginglymostoma-brevicaudatum",
+  "scientific": "Pseudoginglymostoma brevicaudatum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/pseudoginglymostoma-brevicaudatum/"
+ },
+ {
+  "name": "エポレットシャーク",
+  "slug": "hemiscyllium-ocellatum",
+  "scientific": "Hemiscyllium ocellatum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/hemiscyllium-ocellatum/"
+ },
+ {
+  "name": "イヌザメ",
+  "slug": "chiloscyllium-punctatum",
+  "scientific": "Chiloscyllium punctatum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/chiloscyllium-punctatum/"
+ },
+ {
+  "name": "テンジクザメ（シロボシテンジク）",
+  "slug": "chiloscyllium-plagiosum",
+  "scientific": "Chiloscyllium plagiosum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/chiloscyllium-plagiosum/"
+ },
+ {
+  "name": "シマザメ",
+  "slug": "chiloscyllium-griseum",
+  "scientific": "Chiloscyllium griseum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/chiloscyllium-griseum/"
+ },
+ {
+  "name": "アラビアンカーペットシャーク",
+  "slug": "chiloscyllium-arabicum",
+  "scientific": "Chiloscyllium arabicum",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/chiloscyllium-arabicum/"
+ },
+ {
+  "name": "ノーザンウォビゴング",
+  "slug": "orectolobus-wardi",
+  "scientific": "Orectolobus wardi",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/orectolobus-wardi/"
+ },
+ {
+  "name": "スポッテッドウォビゴング",
+  "slug": "orectolobus-maculatus",
+  "scientific": "Orectolobus maculatus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/orectolobus-maculatus/"
+ },
+ {
+  "name": "オオセ",
+  "slug": "orectolobus-japonicus",
+  "scientific": "Orectolobus japonicus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/orectolobus-japonicus/"
+ },
+ {
+  "name": "タッセルドウォビゴング",
+  "slug": "eucrossorhinus-dasypogon",
+  "scientific": "Eucrossorhinus dasypogon",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/eucrossorhinus-dasypogon/"
+ },
+ {
+  "name": "シマネコザメ",
+  "slug": "heterodontus-zebra",
+  "scientific": "Heterodontus zebra",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/heterodontus-zebra/"
+ },
+ {
+  "name": "ポートジャクソンシャーク",
+  "slug": "heterodontus-portusjacksoni",
+  "scientific": "Heterodontus portusjacksoni",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/heterodontus-portusjacksoni/"
+ },
+ {
+  "name": "ネコザメ",
+  "slug": "heterodontus-japonicus",
+  "scientific": "Heterodontus japonicus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/heterodontus-japonicus/"
+ },
+ {
+  "name": "クレステッドブルヘッドシャーク",
+  "slug": "heteodontus-galeatus",
+  "scientific": "Heteodontus galeatus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/heteodontus-galeatus/"
+ },
+ {
+  "name": "ホーンシャーク",
+  "slug": "heterodontus-francisci",
+  "scientific": "Heterodontus francisci",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/heterodontus-francisci/"
+ },
+ {
+  "name": "イタチザメ",
+  "slug": "galeocerdo-cuvier",
+  "scientific": "Galeocerdo cuvier",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/galeocerdo-cuvier/"
+ },
+ {
+  "name": "オオテンジクザメ",
+  "slug": "nebrius-ferrugineus",
+  "scientific": "Nebrius ferrugineus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/nebrius-ferrugineus/"
+ },
+ {
+  "name": "スペックルドカーペットシャーク",
+  "slug": "%e3%82%b9%e3%83%9a%e3%83%83%e3%82%af%e3%83%ab%e3%83%89%e3%82%ab%e3%83%bc%e3%83%9a%e3%83%83%e3%83%88%e3%82%b7%e3%83%a3%e3%83%bc%e3%82%af",
+  "scientific": "Orectolobus maculatus",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/%e3%82%b9%e3%83%9a%e3%83%83%e3%82%af%e3%83%ab%e3%83%89%e3%82%ab%e3%83%bc%e3%83%9a%e3%83%83%e3%83%88%e3%82%b7%e3%83%a3%e3%83%bc%e3%82%af/"
+ },
+ {
+  "name": "サラワクスウェルシャーク",
+  "slug": "cephaloscyllium-sarawakensis",
+  "scientific": "Cephaloscyllium sarawakensis",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/cephaloscyllium-sarawakensis/"
+ },
+ {
+  "name": "オーストラリアンスウェルシャーク",
+  "slug": "cephaloschyllium-laticeps",
+  "scientific": "Cephaloschyllium laticeps",
+  "english": null,
+  "group": "shark",
+  "shown": false,
+  "url": "https://www.aquaworld-oarai.com/shark-list/cephaloschyllium-laticeps/"
+ }
+]

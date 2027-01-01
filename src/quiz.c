@@ -20,7 +20,11 @@
 #define DW 854
 #define DH 480
 #define NQUESTIONS 10
+#ifdef APP_FISH
+#include "species_fish.h" /* Oarai Aquarium fish + photo index */
+#else
 #include "species.h" /* Ueno Zoo species (hiragana names) + photo index */
+#endif
 
 /* ---------------- game state ---------------- */
 enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3, PHASE_LEVEL = 4 };
@@ -350,7 +354,11 @@ static int photo_cache_lru;
 #include <stdio.h>
 static int read_bin(long off, void *dst, long len)
 {
+    #ifdef APP_FISH
+    FILE *f = fopen("photos/photos_fish.bin", "rb");
+#else
     FILE *f = fopen("photos/photos.bin", "rb");
+#endif
     if (!f) f = fopen("build/photos.bin", "rb");
     if (!f) return 0;
     if (fseek(f, off, SEEK_SET) != 0 || fread(dst, 1, len, f) != (size_t)len) {
@@ -468,7 +476,11 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         static const char *lv_name[3] = {"初級", "中級", "上級"};
         static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
         int lv;
+        #ifdef APP_FISH
+        draw_text_centered("おさかなくいず", DW / 2, 40, 72, RGB(40, 120, 200));
+#else
         draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
+#endif
         draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
         for (lv = 0; lv < 3; lv++) {
             int bx = 67 + lv * 260;
@@ -484,7 +496,11 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         static const char *lv_name[3] = {"初級", "中級", "上級"};
         static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
         int lv;
+        #ifdef APP_FISH
+        draw_text_centered("おさかなくいず", DW / 2, 40, 72, RGB(40, 120, 200));
+#else
         draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
+#endif
         draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
         for (lv = 0; lv < 3; lv++) {
             int bx = 67 + lv * 260;
@@ -591,8 +607,16 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         }
     }
     if (g->phase == PHASE_LOCKED) blend_gray(200);
-    {   /* version "2.1" drawn with segments (no ASCII glyphs embedded) */
+    {   /* version drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
+#ifdef APP_FISH
+        thick_line_d(797, 454, 797, 472, 4, vc);                    /* 1 */
+        fill_circle_d(812, 470, 3, vc);                             /* . */
+        thick_line_d(822, 454, 836, 454, 4, vc);                    /* 0 */
+        thick_line_d(822, 472, 836, 472, 4, vc);
+        thick_line_d(822, 454, 822, 472, 4, vc);
+        thick_line_d(836, 454, 836, 472, 4, vc);
+#else
         thick_line_d(790, 454, 804, 454, 4, vc);                    /* 2 */
         thick_line_d(804, 454, 804, 463, 4, vc);
         thick_line_d(790, 463, 804, 463, 4, vc);
@@ -600,6 +624,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         thick_line_d(790, 472, 804, 472, 4, vc);
         fill_circle_d(812, 470, 3, vc);                             /* . */
         thick_line_d(829, 454, 829, 472, 4, vc);                    /* 1 */
+#endif
     }
     draw_exit_button();
 }
