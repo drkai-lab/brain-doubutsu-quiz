@@ -73,8 +73,8 @@ static void new_game(Game *g, uint32_t seed)
         if (side == run_side && run_len >= 3) side ^= 1; /* avoid long runs */
         if (side == run_side) run_len++; else { run_side = side; run_len = 1; }
         g->correct_side[i] = side;
-        g->photo_target[i] = rnd_below(g, photo_count[g->target[i]] + 1);
-        g->photo_other[i] = rnd_below(g, photo_count[o] + 1);
+        g->photo_target[i] = rnd_below(g, photo_count[g->target[i]]);
+        g->photo_other[i] = rnd_below(g, photo_count[o]);
     }
     g->qindex = 0;
     g->phase = PHASE_QUESTION;
@@ -644,6 +644,16 @@ static void render(Game *g, uint32_t *buf, int w, int h)
             thick_line_d(642, 28, 212, 452, 60, RGB(40, 90, 220));
         }
     }
+    {   /* version "1.2" drawn with segments (no ASCII glyphs embedded) */
+        uint32_t vc = RGB(150, 135, 115);
+        thick_line_d(802, 454, 802, 472, 4, vc);                    /* 1 */
+        fill_circle_d(814, 470, 3, vc);                             /* . */
+        thick_line_d(824, 454, 838, 454, 4, vc);                    /* 2 top */
+        thick_line_d(838, 454, 838, 463, 4, vc);
+        thick_line_d(824, 463, 838, 463, 4, vc);
+        thick_line_d(824, 463, 824, 472, 4, vc);
+        thick_line_d(824, 472, 838, 472, 4, vc);
+    }
     draw_exit_button();
 }
 
@@ -726,9 +736,12 @@ static DWORD corner_down_tick;
 typedef BOOL (WINAPI *SHFullScreen_t)(HWND, DWORD);
 static SHFullScreen_t pSHFullScreen;
 
+static HWND taskbar_wnd;
 static void go_fullscreen(void)
 {
-    SetWindowPos(hwnd_main, HWND_TOPMOST, 0, 0, scr_w, scr_h, SWP_SHOWWINDOW);
+    if (!taskbar_wnd) taskbar_wnd = FindWindowW(L"HHTaskBar", NULL);
+    if (taskbar_wnd) ShowWindow(taskbar_wnd, SW_HIDE);
+    SetWindowPos(hwnd_main, HWND_TOPMOST, 0, 0, scr_w, scr_h, SWP_SHOWWINDOW | SWP_FRAMECHANGED);
     if (!pSHFullScreen) {
         HMODULE m = LoadLibraryW(L"aygshell.dll");
         if (m) pSHFullScreen = (SHFullScreen_t)GetProcAddressW(m, L"SHFullScreen");
@@ -781,6 +794,12 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         return 0;
     }
     case WM_TIMER:
+        if (wp == 2) {
+            static int fs_tries;
+            go_fullscreen();
+            if (++fs_tries >= 5) KillTimer(hwnd, 2);
+            return 0;
+        }
         KillTimer(hwnd, 1);
         game_feedback_done(&game);
         redraw();
@@ -792,6 +811,7 @@ static LRESULT CALLBACK WndProc(HWND hwnd, UINT msg, WPARAM wp, LPARAM lp)
         if (LOWORD(wp) != WA_INACTIVE) go_fullscreen();
         return 0;
     case WM_DESTROY:
+        if (taskbar_wnd) ShowWindow(taskbar_wnd, SW_SHOW);
         if (pSHFullScreen)
             pSHFullScreen(hwnd, 1 /*SHFS_SHOWTASKBAR*/ | 4 /*SHFS_SHOWSIPBUTTON*/ | 16 /*SHFS_SHOWSTARTICON*/);
         PostQuitMessage(0);
@@ -843,6 +863,7 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE hPrev, LPWSTR cmd, int show)
     SetForegroundWindow(hwnd_main);
     go_fullscreen();
     redraw();
+    SetTimer(hwnd_main, 2, 700, NULL); /* re-assert fullscreen x5 */
 
     while (GetMessageW(&msg, NULL, 0, 0) > 0) {
         TranslateMessage(&msg);
