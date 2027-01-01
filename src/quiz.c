@@ -20,14 +20,17 @@
 #define DW 854
 #define DH 480
 #define NQUESTIONS 10
-#ifdef APP_FISH
+#include "species.h" /* Ueno Zoo species + photo index */
 #include "species_fish.h" /* Oarai Aquarium fish + photo index */
-#else
-#include "species.h" /* Ueno Zoo species (hiragana names) + photo index */
-#endif
+/* mode 0 = animal quiz, 1 = fish quiz */
+static int sp_n(int mode) { return mode ? F_N : A_N; }
+static const char *sp_name(int mode, int i) { return mode ? F_names[i] : A_names[i]; }
+static int sp_count(int mode, int i) { return mode ? F_count[i] : A_count[i]; }
+static int sp_offset(int mode, int i) { return mode ? F_offset[i] : A_offset[i]; }
+static int sp_tier(int mode, int i) { return mode ? F_tier[i] : A_tier[i]; }
 
 /* ---------------- game state ---------------- */
-enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3, PHASE_LEVEL = 4 };
+enum { PHASE_QUESTION = 0, PHASE_FEEDBACK = 1, PHASE_END = 2, PHASE_LOCKED = 3, PHASE_LEVEL = 4, PHASE_MENU = 5 };
 enum { SOUND_NONE = 0, SOUND_PINPON = 1, SOUND_BUBU = 2 };
 
 typedef struct {
@@ -42,6 +45,7 @@ typedef struct {
     int last_correct;
     int score;
     int level;
+    int mode; /* 0 animal, 1 fish */
 } Game;
 
 static uint32_t rnd(Game *g)
@@ -53,34 +57,35 @@ static uint32_t rnd(Game *g)
 }
 static int rnd_below(Game *g, int n) { return (int)(rnd(g) % (uint32_t)n); }
 
-static void new_game(Game *g, uint32_t seed, int level)
+static void new_game(Game *g, uint32_t seed, int mode, int level)
 {
-    int pool[NANIMALS], i, j, run_side = -1, run_len = 0;
+    int pool[128], i, j, run_side = -1, run_len = 0;
     g->rng = seed ? seed : 0x1234567u;
     {
         int np = 0;
-        for (i = 0; i < NANIMALS; i++)
-            if (photo_count[i] > 0 && species_tier[i] == level) pool[np++] = i;
+        for (i = 0; i < sp_n(mode); i++)
+            if (sp_count(mode, i) > 0 && sp_tier(mode, i) == level) pool[np++] = i;
         /* shuffle only the usable pool; targets come from pool[0..9] */
         for (i = np - 1; i > 0; i--) {
             j = rnd_below(g, i + 1);
             int t = pool[i]; pool[i] = pool[j]; pool[j] = t;
         }
-        for (i = np; i < NANIMALS; i++) pool[i] = pool[i % np];
+        for (i = np; i < 128; i++) pool[i] = pool[i % np];
     }
     for (i = 0; i < NQUESTIONS; i++) {
         int o;
         g->target[i] = pool[i];
-        do { o = pool[rnd_below(g, NANIMALS)]; }
+        do { o = pool[rnd_below(g, 128)]; }
         while (o == g->target[i]);
         g->other[i] = o;
         int side = rnd_below(g, 2);
         if (side == run_side && run_len >= 3) side ^= 1; /* avoid long runs */
         if (side == run_side) run_len++; else { run_side = side; run_len = 1; }
         g->correct_side[i] = side;
-        g->photo_target[i] = rnd_below(g, photo_count[g->target[i]]);
-        g->photo_other[i] = rnd_below(g, photo_count[o]);
+        g->photo_target[i] = rnd_below(g, sp_count(mode, g->target[i]));
+        g->photo_other[i] = rnd_below(g, sp_count(mode, o));
     }
+    g->mode = mode;
     g->level = level;
     g->qindex = 0;
     g->phase = PHASE_QUESTION;
@@ -100,18 +105,25 @@ static int game_tap(Game *g, int x, int y)
         g->phase = PHASE_FEEDBACK;
         return g->last_correct ? SOUND_PINPON : SOUND_BUBU;
     }
+    if (g->phase == PHASE_MENU) {
+        if (y >= 190 && y < 390) {
+            if (x >= 67 && x < 407) { g->mode = 0; g->phase = PHASE_LEVEL; }
+            else if (x >= 447 && x < 787) { g->mode = 1; g->phase = PHASE_LEVEL; }
+        }
+        return SOUND_NONE;
+    }
     if (g->phase == PHASE_LEVEL) {
         int lv;
         for (lv = 0; lv < 3; lv++) {
             int bx = 67 + lv * 260;
             if (x >= bx && x < bx + 220 && y >= 190 && y < 390)
-                new_game(g, rnd(g) ^ 0x51ab3u, lv);
+                new_game(g, rnd(g) ^ 0x51ab3u, g->mode, lv);
         }
         return SOUND_NONE;
     }
     if (g->phase == PHASE_END) {
         if (x >= 90 && x < 764 && y >= 230 && y < 420)
-            g->phase = PHASE_LEVEL;
+            g->phase = PHASE_MENU;
     }
     return SOUND_NONE;
 }
@@ -352,14 +364,9 @@ static int photo_cache_idx[2] = {-1, -1};
 static int photo_cache_lru;
 #ifdef HOST_PREVIEW
 #include <stdio.h>
-static int read_bin(long off, void *dst, long len)
+static int read_bin(int mode, long off, void *dst, long len)
 {
-    #ifdef APP_FISH
-    FILE *f = fopen("photos/photos_fish.bin", "rb");
-#else
-    FILE *f = fopen("photos/photos.bin", "rb");
-#endif
-    if (!f) f = fopen("build/photos.bin", "rb");
+    FILE *f = fopen(mode ? "photos/photos_fish.bin" : "photos/photos.bin", "rb");
     if (!f) return 0;
     if (fseek(f, off, SEEK_SET) != 0 || fread(dst, 1, len, f) != (size_t)len) {
         fclose(f); return 0;
@@ -368,15 +375,15 @@ static int read_bin(long off, void *dst, long len)
     return 1;
 }
 #else
-static int read_bin(long off, void *dst, long len);
+static int read_bin(int mode, long off, void *dst, long len);
 #endif
-static const uint8_t *get_photo(int animal, int idx)
+static const uint8_t *get_photo(int mode, int animal, int idx)
 {
     int slot;
-    if (photo_count[animal] <= 0) return 0;
-    if (idx >= photo_count[animal]) idx = 0;
+    if (sp_count(mode, animal) <= 0) return 0;
+    if (idx >= sp_count(mode, animal)) idx = 0;
     for (slot = 0; slot < 2; slot++)
-        if (photo_cache_animal[slot] == animal && photo_cache_idx[slot] == idx) {
+        if (photo_cache_animal[slot] == animal + mode * 1000 && photo_cache_idx[slot] == idx) {
             photo_cache_lru = slot ^ 1;
             return photo_buf[slot];
         }
@@ -385,10 +392,10 @@ static const uint8_t *get_photo(int animal, int idx)
         uint32_t ent[2];
         int w, h, comp;
         unsigned char *dec;
-        if (!read_bin(BIN_HEADER + (long)(photo_offset[animal] + idx) * 8, ent, 8))
+        if (!read_bin(mode, BIN_HEADER + (long)(sp_offset(mode, animal) + idx) * 8, ent, 8))
             return 0;
         if (ent[1] > sizeof(jpeg_buf)) return 0;
-        if (!read_bin(ent[0], jpeg_buf, ent[1])) return 0;
+        if (!read_bin(mode, ent[0], jpeg_buf, ent[1])) return 0;
         dec = stbi_load_from_memory(jpeg_buf, ent[1], &w, &h, &comp, 3);
         if (!dec) return 0;
         if (w == PHOTO_SIZE && h == PHOTO_SIZE)
@@ -404,7 +411,7 @@ static const uint8_t *get_photo(int animal, int idx)
         }
         stbi_image_free(dec);
     }
-    photo_cache_animal[slot] = animal;
+    photo_cache_animal[slot] = animal + mode * 1000;
     photo_cache_idx[slot] = idx;
     photo_cache_lru = slot ^ 1;
     return photo_buf[slot];
@@ -427,14 +434,14 @@ static uint32_t photo_sample(const uint8_t *img, int fx, int fy) /* fx,fy: 8.8 f
            + p01[2] * (256 - tx) * ty + p11[2] * tx * ty) >> 16;
     return RGB(r, gg, b);
 }
-static void draw_photo(int animal, int idx, int cx, int cy, int size)
+static void draw_photo(int mode, int animal, int idx, int cx, int cy, int size)
 {
-    const uint8_t *img = get_photo(animal, idx);
+    const uint8_t *img = get_photo(mode, animal, idx);
     if (!img) { /* data file missing: name panel instead of a photo */
         int half = size / 2;
         round_rect_d(cx - half - 8, cy - half - 8, cx + half + 8, cy + half + 8, size / 8 + 8, C_WHITE);
         round_rect_d(cx - half, cy - half, cx + half, cy + half, size / 8, RGB(200, 200, 200));
-        draw_text_centered(animal_names[animal], cx, cy - 20, 40, RGB(70, 50, 40));
+        draw_text_centered(sp_name(mode, animal), cx, cy - 20, 40, RGB(70, 50, 40));
         return;
     }
     int half = size / 2, rad = size / 8, dx, dy;
@@ -453,9 +460,9 @@ static void draw_photo(int animal, int idx, int cx, int cy, int size)
         }
 }
 /* big=1: main choice (photo 330px / illustration), big=0: question pill */
-static void draw_choice(int animal, int photo_idx, int cx, int cy, int big)
+static void draw_choice(int mode, int animal, int photo_idx, int cx, int cy, int big)
 {
-    draw_photo(animal, photo_idx, cx, cy, big ? 330 : 80);
+    draw_photo(mode, animal, photo_idx, cx, cy, big ? 330 : 80);
 }
 
 /* ---------------- screens ---------------- */
@@ -472,15 +479,25 @@ static void render(Game *g, uint32_t *buf, int w, int h)
     fb = buf; fb_w = w; fb_h = h;
     fill_rect_d(0, 0, DW, DH, RGB(255, 248, 230));     /* cream */
 
+    if (g->phase == PHASE_MENU) {
+        draw_text_centered("どっちであそぶ？", DW / 2, 40, 64, RGB(70, 50, 40));
+        round_rect_d(67, 200, 407, 390, 40, RGB(190, 170, 150));
+        round_rect_d(67, 190, 407, 380, 40, RGB(250, 150, 60));
+        draw_text_centered("どうぶつ", 237, 232, 64, C_WHITE);
+        draw_text_centered("くいず", 237, 306, 64, C_WHITE);
+        round_rect_d(447, 200, 787, 390, 40, RGB(190, 170, 150));
+        round_rect_d(447, 190, 787, 380, 40, RGB(60, 160, 220));
+        draw_text_centered("おさかな", 617, 232, 64, C_WHITE);
+        draw_text_centered("くいず", 617, 306, 64, C_WHITE);
+        draw_exit_button();
+        return;
+    }
     if (g->phase == PHASE_LEVEL) {
         static const char *lv_name[3] = {"初級", "中級", "上級"};
         static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
         int lv;
-        #ifdef APP_FISH
-        draw_text_centered("おさかなくいず", DW / 2, 40, 72, RGB(40, 120, 200));
-#else
-        draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
-#endif
+                draw_text_centered(g->mode ? "おさかなくいず" : "どうぶつくいず",
+                           DW / 2, 40, 72, g->mode ? RGB(40, 120, 200) : RGB(230, 90, 60));
         draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
         for (lv = 0; lv < 3; lv++) {
             int bx = 67 + lv * 260;
@@ -492,15 +509,25 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         return;
     }
 
+    if (g->phase == PHASE_MENU) {
+        draw_text_centered("どっちであそぶ？", DW / 2, 40, 64, RGB(70, 50, 40));
+        round_rect_d(67, 200, 407, 390, 40, RGB(190, 170, 150));
+        round_rect_d(67, 190, 407, 380, 40, RGB(250, 150, 60));
+        draw_text_centered("どうぶつ", 237, 232, 64, C_WHITE);
+        draw_text_centered("くいず", 237, 306, 64, C_WHITE);
+        round_rect_d(447, 200, 787, 390, 40, RGB(190, 170, 150));
+        round_rect_d(447, 190, 787, 380, 40, RGB(60, 160, 220));
+        draw_text_centered("おさかな", 617, 232, 64, C_WHITE);
+        draw_text_centered("くいず", 617, 306, 64, C_WHITE);
+        draw_exit_button();
+        return;
+    }
     if (g->phase == PHASE_LEVEL) {
         static const char *lv_name[3] = {"初級", "中級", "上級"};
         static const uint32_t lv_c[3] = {RGB(90, 200, 110), RGB(250, 170, 40), RGB(235, 80, 90)};
         int lv;
-        #ifdef APP_FISH
-        draw_text_centered("おさかなくいず", DW / 2, 40, 72, RGB(40, 120, 200));
-#else
-        draw_text_centered("どうぶつくいず", DW / 2, 40, 72, RGB(230, 90, 60));
-#endif
+                draw_text_centered(g->mode ? "おさかなくいず" : "どうぶつくいず",
+                           DW / 2, 40, 72, g->mode ? RGB(40, 120, 200) : RGB(230, 90, 60));
         draw_text_centered("どれにする？", DW / 2, 128, 44, RGB(70, 50, 40));
         for (lv = 0; lv < 3; lv++) {
             int bx = 67 + lv * 260;
@@ -544,9 +571,9 @@ static void render(Game *g, uint32_t *buf, int w, int h)
     fill_rect_d(DW / 2, 0, DW, DH, RGB(255, 238, 190));
     {
         int cs = g->correct_side[g->qindex];
-        draw_choice(cs == 0 ? g->target[g->qindex] : g->other[g->qindex],
+        draw_choice(g->mode, cs == 0 ? g->target[g->qindex] : g->other[g->qindex],
                     cs == 0 ? g->photo_target[g->qindex] : g->photo_other[g->qindex], 213, 284, 1);
-        draw_choice(cs == 1 ? g->target[g->qindex] : g->other[g->qindex],
+        draw_choice(g->mode, cs == 1 ? g->target[g->qindex] : g->other[g->qindex],
                     cs == 1 ? g->photo_target[g->qindex] : g->photo_other[g->qindex], 640, 284, 1);
     }
 
@@ -555,7 +582,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         int t = g->target[g->qindex];
         char label[96];
         int lw, pill_w, pill_x, fs = 58;
-        strcpy(label, animal_names[t]);
+        strcpy(label, sp_name(g->mode, t));
         strcat(label, "はどっち？");
         while (fs > 24 && text_width(label, fs) > 560) fs -= 2;
         lw = text_width(label, fs);
@@ -563,7 +590,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         if (pill_w > 760) pill_w = 760;
         pill_x = (DW - pill_w) / 2;
         round_rect_d(pill_x, 8, pill_x + pill_w, 100, 44, RGB(255, 255, 255));
-        draw_choice(t, g->photo_target[g->qindex], pill_x + 52, 54, 0);
+        draw_choice(g->mode, t, g->photo_target[g->qindex], pill_x + 52, 54, 0);
         draw_text(label, pill_x + 108, 54 - fs / 2, fs, RGB(70, 50, 40));
     }
 
@@ -596,7 +623,7 @@ static void render(Game *g, uint32_t *buf, int w, int h)
             {
                 int side;
                 for (side = 0; side < 2; side++) {
-                    const char *nm = animal_names[side ? right_a : left_a];
+                    const char *nm = sp_name(g->mode, side ? right_a : left_a);
                     int cx = side ? 640 : 213, fs = 44, w;
                     while (fs > 22 && text_width(nm, fs) > 330) fs -= 2;
                     w = text_width(nm, fs) + 36;
@@ -607,24 +634,17 @@ static void render(Game *g, uint32_t *buf, int w, int h)
         }
     }
     if (g->phase == PHASE_LOCKED) blend_gray(200);
-    {   /* version drawn with segments (no ASCII glyphs embedded) */
+    {   /* version "3.0" drawn with segments (no ASCII glyphs embedded) */
         uint32_t vc = RGB(150, 135, 115);
-#ifdef APP_FISH
-        thick_line_d(797, 454, 797, 472, 4, vc);                    /* 1 */
+        thick_line_d(790, 454, 804, 454, 4, vc);                    /* 3 */
+        thick_line_d(790, 463, 804, 463, 4, vc);
+        thick_line_d(790, 472, 804, 472, 4, vc);
+        thick_line_d(804, 454, 804, 472, 4, vc);
         fill_circle_d(812, 470, 3, vc);                             /* . */
         thick_line_d(822, 454, 836, 454, 4, vc);                    /* 0 */
         thick_line_d(822, 472, 836, 472, 4, vc);
         thick_line_d(822, 454, 822, 472, 4, vc);
         thick_line_d(836, 454, 836, 472, 4, vc);
-#else
-        thick_line_d(790, 454, 804, 454, 4, vc);                    /* 2 */
-        thick_line_d(804, 454, 804, 463, 4, vc);
-        thick_line_d(790, 463, 804, 463, 4, vc);
-        thick_line_d(790, 463, 790, 472, 4, vc);
-        thick_line_d(790, 472, 804, 472, 4, vc);
-        fill_circle_d(812, 470, 3, vc);                             /* . */
-        thick_line_d(829, 454, 829, 472, 4, vc);                    /* 1 */
-#endif
     }
     draw_exit_button();
 }
@@ -649,8 +669,8 @@ static void save_ppm(const char *path)
 int main(void)
 {
     Game g;
-    int i, seen[NANIMALS] = {0};
-    new_game(&g, 20270101u, 0);
+    int i, seen[128] = {0};
+    new_game(&g, 20270101u, 1, 0);
     render(&g, host_fb, DW, DH); /* level screen is rendered in main flow below */
     for (i = 0; i < NQUESTIONS; i++) {
         if (g.target[i] == g.other[i]) { printf("FAIL same pair q%d\n", i); return 1; }
@@ -682,14 +702,18 @@ int main(void)
     }
     if (g.phase != PHASE_END) { printf("FAIL not end after 10, phase=%d q=%d\n", g.phase, g.qindex); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/end.ppm");
-    /* restart via big button -> level select, then pick 上級 */
+    /* restart via big button -> menu, pick fish, then 上級 */
     game_tap(&g, DW / 2, 320);
-    if (g.phase != PHASE_LEVEL) { printf("FAIL restart to level\n"); return 1; }
+    if (g.phase != PHASE_MENU) { printf("FAIL restart to menu\n"); return 1; }
+    render(&g, host_fb, DW, DH); save_ppm("preview/menu.ppm");
+    game_tap(&g, 617, 290);
+    if (g.phase != PHASE_LEVEL || g.mode != 1) { printf("FAIL menu fish\n"); return 1; }
     render(&g, host_fb, DW, DH); save_ppm("preview/level.ppm");
     game_tap(&g, 67 + 2 * 260 + 110, 290);
     if (g.phase != PHASE_QUESTION || g.qindex != 0 || g.level != 2) { printf("FAIL level pick\n"); return 1; }
     for (i = 0; i < NQUESTIONS; i++)
-        if (species_tier[g.target[i]] != 2) { printf("FAIL tier q%d\n", i); return 1; }
+        if (sp_tier(g.mode, g.target[i]) != 2) { printf("FAIL tier q%d\n", i); return 1; }
+    render(&g, host_fb, DW, DH); save_ppm("preview/fish_question.ppm");
     /* animal sheet: first 12 species */
     {
         int a;
@@ -697,8 +721,8 @@ int main(void)
         fill_rect_d(0, 0, DW, DH, RGB(255, 248, 230));
         for (a = 0; a < 12; a++) {
             int cx = 107 + (a % 4) * 213, cy = 72 + (a / 4) * 160;
-            draw_photo(a, 0, cx, cy, 124);
-            draw_text_centered(animal_names[a], cx, cy + 68, 26, RGB(70, 50, 40));
+            draw_photo(0, a, 0, cx, cy, 124);
+            draw_text_centered(sp_name(0, a), cx, cy + 68, 26, RGB(70, 50, 40));
         }
         save_ppm("preview/animals.ppm");
     }
@@ -710,7 +734,7 @@ int main(void)
 #include <windows.h>
 #include <mmsystem.h>
 
-static int read_bin(long off, void *dst, long len)
+static int read_bin(int mode, long off, void *dst, long len)
 {
     WCHAR path[MAX_PATH];
     DWORD n = GetModuleFileNameW(NULL, path, MAX_PATH);
@@ -718,7 +742,7 @@ static int read_bin(long off, void *dst, long len)
     DWORD got = 0;
     if (!n) return 0;
     while (n > 0 && path[n - 1] != L'\\') n--;
-    lstrcpyW(path + n, L"photos.bin");
+    lstrcpyW(path + n, mode ? L"photos_fish.bin" : L"photos.bin");
     fh = CreateFileW(path, GENERIC_READ, FILE_SHARE_READ, NULL,
                      OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, NULL);
     if (fh == INVALID_HANDLE_VALUE) return 0;
@@ -870,8 +894,8 @@ int WINAPI WinMain(HINSTANCE hInst, HINSTANCE hPrev, LPWSTR cmd, int show)
     if (!dib || !dib_bits) return 1;
     SelectObject(mem_dc, dib);
 
-    new_game(&game, GetTickCount() ^ 0x51ab3u, 0);
-    game.phase = PHASE_LEVEL;
+    new_game(&game, GetTickCount() ^ 0x51ab3u, 0, 0);
+    game.phase = PHASE_MENU;
     SetForegroundWindow(hwnd_main);
     go_fullscreen();
     redraw();

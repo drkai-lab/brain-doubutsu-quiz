@@ -2,11 +2,11 @@ CEGCC ?= $(HOME)/workspace/tools/cegcc/cegcc/bin/arm-mingw32ce-gcc
 
 all: build/AppMain_.exe
 
-build/AppMain_.exe: src/quiz.c src/glyphs.h src/sounds.h src/species.h
+build/AppMain_.exe: src/quiz.c src/glyphs.h src/sounds.h src/species.h src/species_fish.h
 	mkdir -p build
 	$(CEGCC) -Wall -Wextra -O2 -march=armv5tej -mcpu=arm926ej-s -static -s -o $@ src/quiz.c
 
-preview: src/quiz.c src/glyphs.h src/species.h
+preview: src/quiz.c src/glyphs.h src/species.h src/species_fish.h
 	mkdir -p preview
 	gcc -O2 -Wall -Wextra -DHOST_PREVIEW -o preview/quiz_host src/quiz.c
 	./preview/quiz_host
@@ -20,6 +20,8 @@ package: build/AppMain_.exe
 	cp third_party/exeopener.exe "dist/アプリ/どうぶつクイズ/AppMain.exe"
 	cp build/AppMain_.exe "dist/アプリ/どうぶつクイズ/AppMain_.exe"
 	cp photos/photos.bin "dist/アプリ/どうぶつクイズ/photos.bin"
+	cp photos/photos_fish.bin "dist/アプリ/どうぶつクイズ/photos_fish.bin"
+	cp PHOTO_CREDITS_FISH.md dist/PHOTO_CREDITS_FISH.md
 	cp PHOTO_CREDITS.md dist/PHOTO_CREDITS.md
 	cp docs/README.txt dist/README.txt
 	touch "dist/アプリ/どうぶつクイズ/index.din" "dist/アプリ/どうぶつクイズ/AppMain.cfg" "dist/アプリ/どうぶつクイズ/AppMain_.cfg"
